@@ -1,0 +1,36 @@
+:root {
+  --ink-void: #0b0f13;
+  --ink-panel: rgba(18, 26, 30, 0.86);
+  --ink-line: rgba(216, 171, 90, 0.28);
+  --ink-gold: #d8ab5a;
+  --ink-jade: #5fae9a;
+  --ink-paper: #e8e2d4;
+  --ink-muted: #8fa0a8;
+  --ink-blood: #c0563f;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ink-void);
+  color: var(--ink-paper);
+  font-family: 'Noto Serif SC', 'Songti SC', 'SimSun', Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+.panel {
+  background: var(--ink-panel);
+  border: 1px solid var(--ink-line);
+  border-radius: 14px;
+  backdrop-filter: blur(14px);
+}

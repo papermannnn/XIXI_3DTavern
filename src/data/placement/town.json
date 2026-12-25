@@ -1,0 +1,31 @@
+{
+  "scene_id": "town",
+  "label": "Foothill Market",
+  "kind": "venue",
+  "shell": null,
+  "floor": null,
+  "spawn": {
+    "x": 8.35,
+    "z": 34,
+    "yaw": 0
+  },
+  "bounds": {
+    "minX": -42,
+    "maxX": 42,
+    "minZ": -90,
+    "maxZ": 44
+  },
+  "tables": [],
+  "seats": [],
+  "props": [],
+  "lanterns": [],
+  "beams": [],
+  "tableware": [],
+  "anchors": {
+    "door": [
+      8.35,
+      0,
+      34
+    ]
+  }
+}

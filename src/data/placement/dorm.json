@@ -1,0 +1,1501 @@
+{
+  "scene_id": "dorm",
+  "label": "Dormitory · Cave Dwelling",
+  "kind": "venue",
+  "shell": null,
+  "floor": "SM_floor_dorm_L0",
+  "spawn": {
+    "x": 0,
+    "z": 9.4,
+    "yaw": 0
+  },
+  "bounds": {
+    "minX": -6.55,
+    "maxX": 6.55,
+    "minZ": -6.35,
+    "maxZ": 9.65
+  },
+  "tables": [
+    {
+      "key": "room_38",
+      "label": "演示居所",
+      "kind": "round",
+      "center": [
+        -4.1,
+        0,
+        -5.32
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_56",
+      "label": "4人间 O",
+      "kind": "round",
+      "center": [
+        4.1,
+        0,
+        -5.32
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_1",
+      "label": "4人间 A",
+      "kind": "round",
+      "center": [
+        -4.1,
+        0,
+        -2.55
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_2",
+      "label": "4人间 B",
+      "kind": "round",
+      "center": [
+        4.1,
+        0,
+        -2.55
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_3",
+      "label": "4人间 C",
+      "kind": "round",
+      "center": [
+        -4.1,
+        0,
+        0.22
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_4",
+      "label": "4人间 D",
+      "kind": "round",
+      "center": [
+        4.1,
+        0,
+        0.22
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_5",
+      "label": "2人间 A",
+      "kind": "round",
+      "center": [
+        -4.1,
+        0,
+        2.98
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_6",
+      "label": "2人间 B",
+      "kind": "round",
+      "center": [
+        4.1,
+        0,
+        2.98
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_7",
+      "label": "2人间 C",
+      "kind": "round",
+      "center": [
+        -4.1,
+        0,
+        5.75
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_8",
+      "label": "2人间 D",
+      "kind": "round",
+      "center": [
+        4.1,
+        0,
+        5.75
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_9",
+      "label": "单人间 A",
+      "kind": "round",
+      "center": [
+        -4.1,
+        0,
+        8.52
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    },
+    {
+      "key": "room_10",
+      "label": "单人间 B",
+      "kind": "round",
+      "center": [
+        4.1,
+        0,
+        8.52
+      ],
+      "asset": "",
+      "footprint": [
+        5,
+        2.5
+      ]
+    }
+  ],
+  "seats": [
+    {
+      "seatKey": "bed:38:0",
+      "zone": "table",
+      "tableKey": "room_38",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -3.05,
+        0,
+        -6.17
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:38:1",
+      "zone": "table",
+      "tableKey": "room_38",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -5.02,
+        0,
+        -6.17
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:56:0",
+      "zone": "table",
+      "tableKey": "room_56",
+      "asset": "SM_bed_L0",
+      "pos": [
+        3.05,
+        0,
+        -6.17
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:56:1",
+      "zone": "table",
+      "tableKey": "room_56",
+      "asset": "SM_bed_L0",
+      "pos": [
+        5.02,
+        0,
+        -6.17
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:56:2",
+      "zone": "table",
+      "tableKey": "room_56",
+      "asset": "SM_bed_L0",
+      "pos": [
+        3.05,
+        0,
+        -4.47
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:56:3",
+      "zone": "table",
+      "tableKey": "room_56",
+      "asset": "SM_bed_L0",
+      "pos": [
+        5.02,
+        0,
+        -4.47
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:1:0",
+      "zone": "table",
+      "tableKey": "room_1",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -3.05,
+        0,
+        -3.4
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:1:1",
+      "zone": "table",
+      "tableKey": "room_1",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -5.02,
+        0,
+        -3.4
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:1:2",
+      "zone": "table",
+      "tableKey": "room_1",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -3.05,
+        0,
+        -1.7
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:1:3",
+      "zone": "table",
+      "tableKey": "room_1",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -5.02,
+        0,
+        -1.7
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:2:0",
+      "zone": "table",
+      "tableKey": "room_2",
+      "asset": "SM_bed_L0",
+      "pos": [
+        3.05,
+        0,
+        -3.4
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:2:1",
+      "zone": "table",
+      "tableKey": "room_2",
+      "asset": "SM_bed_L0",
+      "pos": [
+        5.02,
+        0,
+        -3.4
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:2:2",
+      "zone": "table",
+      "tableKey": "room_2",
+      "asset": "SM_bed_L0",
+      "pos": [
+        3.05,
+        0,
+        -1.7
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:2:3",
+      "zone": "table",
+      "tableKey": "room_2",
+      "asset": "SM_bed_L0",
+      "pos": [
+        5.02,
+        0,
+        -1.7
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:3:0",
+      "zone": "table",
+      "tableKey": "room_3",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -3.05,
+        0,
+        -0.63
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:3:1",
+      "zone": "table",
+      "tableKey": "room_3",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -5.02,
+        0,
+        -0.63
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:3:2",
+      "zone": "table",
+      "tableKey": "room_3",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -3.05,
+        0,
+        1.07
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:3:3",
+      "zone": "table",
+      "tableKey": "room_3",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -5.02,
+        0,
+        1.07
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:4:0",
+      "zone": "table",
+      "tableKey": "room_4",
+      "asset": "SM_bed_L0",
+      "pos": [
+        3.05,
+        0,
+        -0.63
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:4:1",
+      "zone": "table",
+      "tableKey": "room_4",
+      "asset": "SM_bed_L0",
+      "pos": [
+        5.02,
+        0,
+        -0.63
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:4:2",
+      "zone": "table",
+      "tableKey": "room_4",
+      "asset": "SM_bed_L0",
+      "pos": [
+        3.05,
+        0,
+        1.07
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:4:3",
+      "zone": "table",
+      "tableKey": "room_4",
+      "asset": "SM_bed_L0",
+      "pos": [
+        5.02,
+        0,
+        1.07
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:5:0",
+      "zone": "table",
+      "tableKey": "room_5",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -3.05,
+        0,
+        2.13
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:5:1",
+      "zone": "table",
+      "tableKey": "room_5",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -5.02,
+        0,
+        2.13
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:6:0",
+      "zone": "table",
+      "tableKey": "room_6",
+      "asset": "SM_bed_L0",
+      "pos": [
+        3.05,
+        0,
+        2.13
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:6:1",
+      "zone": "table",
+      "tableKey": "room_6",
+      "asset": "SM_bed_L0",
+      "pos": [
+        5.02,
+        0,
+        2.13
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:7:0",
+      "zone": "table",
+      "tableKey": "room_7",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -3.05,
+        0,
+        4.9
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:7:1",
+      "zone": "table",
+      "tableKey": "room_7",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -5.02,
+        0,
+        4.9
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:8:0",
+      "zone": "table",
+      "tableKey": "room_8",
+      "asset": "SM_bed_L0",
+      "pos": [
+        3.05,
+        0,
+        4.9
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:8:1",
+      "zone": "table",
+      "tableKey": "room_8",
+      "asset": "SM_bed_L0",
+      "pos": [
+        5.02,
+        0,
+        4.9
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:9:0",
+      "zone": "table",
+      "tableKey": "room_9",
+      "asset": "SM_bed_L0",
+      "pos": [
+        -4.15,
+        0,
+        8.52
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.45,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "bed:10:0",
+      "zone": "table",
+      "tableKey": "room_10",
+      "asset": "SM_bed_L0",
+      "pos": [
+        4.15,
+        0,
+        8.52
+      ],
+      "yaw": 0,
+      "seatY": 0.45,
+      "topY": 0.55
+    }
+  ],
+  "props": [
+    {
+      "asset": "SM_dorm_corridor_shell_L0",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "note": "山腹洞廊岩壁与12门洞"
+    },
+    {
+      "asset": "SM_dorm_end_L0",
+      "pos": [
+        0,
+        0,
+        -6.86
+      ],
+      "yaw": 0,
+      "note": "尽头月洞端墙"
+    },
+    {
+      "asset": "SM_dorm_rug_L0",
+      "pos": [
+        0,
+        0.012,
+        1.6
+      ],
+      "yaw": 0,
+      "note": "洞廊靛蓝长毯"
+    },
+    {
+      "asset": "SM_dorm_curtain_indigo_L0",
+      "pos": [
+        -1.77,
+        2.27,
+        -5.32
+      ],
+      "yaw": -1.5708,
+      "note": "演示居所 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        -1.84,
+        2.63,
+        -5.32
+      ],
+      "yaw": -1.5708,
+      "anchor": "room_38",
+      "note": "演示居所 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        -6.74,
+        1.64,
+        -5.32
+      ],
+      "yaw": -1.5708,
+      "note": "演示居所 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_teal_L0",
+      "pos": [
+        1.77,
+        2.27,
+        -5.32
+      ],
+      "yaw": 1.5708,
+      "note": "4人间 O 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        1.84,
+        2.63,
+        -5.32
+      ],
+      "yaw": 1.5708,
+      "anchor": "room_56",
+      "note": "4人间 O 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        6.74,
+        1.64,
+        -5.32
+      ],
+      "yaw": 1.5708,
+      "note": "4人间 O 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_teal_L0",
+      "pos": [
+        -1.77,
+        2.27,
+        -2.55
+      ],
+      "yaw": -1.5708,
+      "note": "4人间 A 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        -1.84,
+        2.63,
+        -2.55
+      ],
+      "yaw": -1.5708,
+      "anchor": "room_1",
+      "note": "4人间 A 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        -6.74,
+        1.64,
+        -2.55
+      ],
+      "yaw": -1.5708,
+      "note": "4人间 A 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_cloth_L0",
+      "pos": [
+        1.77,
+        2.27,
+        -2.55
+      ],
+      "yaw": 1.5708,
+      "note": "4人间 B 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        1.84,
+        2.63,
+        -2.55
+      ],
+      "yaw": 1.5708,
+      "anchor": "room_2",
+      "note": "4人间 B 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        6.74,
+        1.64,
+        -2.55
+      ],
+      "yaw": 1.5708,
+      "note": "4人间 B 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_cloth_L0",
+      "pos": [
+        -1.77,
+        2.27,
+        0.22
+      ],
+      "yaw": -1.5708,
+      "note": "4人间 C 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        -1.84,
+        2.63,
+        0.22
+      ],
+      "yaw": -1.5708,
+      "anchor": "room_3",
+      "note": "4人间 C 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        -6.74,
+        1.64,
+        0.22
+      ],
+      "yaw": -1.5708,
+      "note": "4人间 C 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_indigo_L0",
+      "pos": [
+        1.77,
+        2.27,
+        0.22
+      ],
+      "yaw": 1.5708,
+      "note": "4人间 D 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        1.84,
+        2.63,
+        0.22
+      ],
+      "yaw": 1.5708,
+      "anchor": "room_4",
+      "note": "4人间 D 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        6.74,
+        1.64,
+        0.22
+      ],
+      "yaw": 1.5708,
+      "note": "4人间 D 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_indigo_L0",
+      "pos": [
+        -1.77,
+        2.27,
+        2.98
+      ],
+      "yaw": -1.5708,
+      "note": "2人间 A 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        -1.84,
+        2.63,
+        2.98
+      ],
+      "yaw": -1.5708,
+      "anchor": "room_5",
+      "note": "2人间 A 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        -6.74,
+        1.64,
+        2.98
+      ],
+      "yaw": -1.5708,
+      "note": "2人间 A 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_teal_L0",
+      "pos": [
+        1.77,
+        2.27,
+        2.98
+      ],
+      "yaw": 1.5708,
+      "note": "2人间 B 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        1.84,
+        2.63,
+        2.98
+      ],
+      "yaw": 1.5708,
+      "anchor": "room_6",
+      "note": "2人间 B 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        6.74,
+        1.64,
+        2.98
+      ],
+      "yaw": 1.5708,
+      "note": "2人间 B 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_teal_L0",
+      "pos": [
+        -1.77,
+        2.27,
+        5.75
+      ],
+      "yaw": -1.5708,
+      "note": "2人间 C 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        -1.84,
+        2.63,
+        5.75
+      ],
+      "yaw": -1.5708,
+      "anchor": "room_7",
+      "note": "2人间 C 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        -6.74,
+        1.64,
+        5.75
+      ],
+      "yaw": -1.5708,
+      "note": "2人间 C 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_cloth_L0",
+      "pos": [
+        1.77,
+        2.27,
+        5.75
+      ],
+      "yaw": 1.5708,
+      "note": "2人间 D 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        1.84,
+        2.63,
+        5.75
+      ],
+      "yaw": 1.5708,
+      "anchor": "room_8",
+      "note": "2人间 D 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        6.74,
+        1.64,
+        5.75
+      ],
+      "yaw": 1.5708,
+      "note": "2人间 D 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_cloth_L0",
+      "pos": [
+        -1.77,
+        2.27,
+        8.52
+      ],
+      "yaw": -1.5708,
+      "note": "单人间 A 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        -1.84,
+        2.63,
+        8.52
+      ],
+      "yaw": -1.5708,
+      "anchor": "room_9",
+      "note": "单人间 A 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        -6.74,
+        1.64,
+        8.52
+      ],
+      "yaw": -1.5708,
+      "note": "单人间 A 壁龛"
+    },
+    {
+      "asset": "SM_dorm_curtain_indigo_L0",
+      "pos": [
+        1.77,
+        2.27,
+        8.52
+      ],
+      "yaw": 1.5708,
+      "note": "单人间 B 束帘"
+    },
+    {
+      "asset": "SM_dorm_doorplate_L0",
+      "pos": [
+        1.84,
+        2.63,
+        8.52
+      ],
+      "yaw": 1.5708,
+      "anchor": "room_10",
+      "note": "单人间 B 门牌"
+    },
+    {
+      "asset": "SM_dorm_niche_L0",
+      "pos": [
+        6.74,
+        1.64,
+        8.52
+      ],
+      "yaw": 1.5708,
+      "note": "单人间 B 壁龛"
+    },
+    {
+      "asset": "SM_dorm_lantern_L0",
+      "pos": [
+        0,
+        3.55,
+        -5.32
+      ],
+      "yaw": 0,
+      "note": "洞廊小吊灯"
+    },
+    {
+      "asset": "SM_dorm_lantern_L0",
+      "pos": [
+        0,
+        3.55,
+        -2.55
+      ],
+      "yaw": 0,
+      "note": "洞廊小吊灯"
+    },
+    {
+      "asset": "SM_dorm_lantern_L0",
+      "pos": [
+        0,
+        3.55,
+        0.22
+      ],
+      "yaw": 0,
+      "note": "洞廊小吊灯"
+    },
+    {
+      "asset": "SM_dorm_lantern_L0",
+      "pos": [
+        0,
+        3.55,
+        2.98
+      ],
+      "yaw": 0,
+      "note": "洞廊小吊灯"
+    },
+    {
+      "asset": "SM_dorm_lantern_L0",
+      "pos": [
+        0,
+        3.55,
+        5.75
+      ],
+      "yaw": 0,
+      "note": "洞廊小吊灯"
+    },
+    {
+      "asset": "SM_dorm_lantern_L0",
+      "pos": [
+        0,
+        3.55,
+        8.52
+      ],
+      "yaw": 0,
+      "note": "洞廊小吊灯"
+    }
+  ],
+  "lanterns": [],
+  "beams": [],
+  "tableware": [],
+  "anchors": {
+    "room_38": [
+      -1.84,
+      2.63,
+      -5.32
+    ],
+    "room_56": [
+      1.84,
+      2.63,
+      -5.32
+    ],
+    "room_1": [
+      -1.84,
+      2.63,
+      -2.55
+    ],
+    "room_2": [
+      1.84,
+      2.63,
+      -2.55
+    ],
+    "room_3": [
+      -1.84,
+      2.63,
+      0.22
+    ],
+    "room_4": [
+      1.84,
+      2.63,
+      0.22
+    ],
+    "room_5": [
+      -1.84,
+      2.63,
+      2.98
+    ],
+    "room_6": [
+      1.84,
+      2.63,
+      2.98
+    ],
+    "room_7": [
+      -1.84,
+      2.63,
+      5.75
+    ],
+    "room_8": [
+      1.84,
+      2.63,
+      5.75
+    ],
+    "room_9": [
+      -1.84,
+      2.63,
+      8.52
+    ],
+    "room_10": [
+      1.84,
+      2.63,
+      8.52
+    ]
+  },
+  "anchorStand": {
+    "room_38": [
+      -0.65,
+      -5.32
+    ],
+    "room_56": [
+      0.65,
+      -5.32
+    ],
+    "room_1": [
+      -0.65,
+      -2.55
+    ],
+    "room_2": [
+      0.65,
+      -2.55
+    ],
+    "room_3": [
+      -0.65,
+      0.22
+    ],
+    "room_4": [
+      0.65,
+      0.22
+    ],
+    "room_5": [
+      -0.65,
+      2.98
+    ],
+    "room_6": [
+      0.65,
+      2.98
+    ],
+    "room_7": [
+      -0.65,
+      5.75
+    ],
+    "room_8": [
+      0.65,
+      5.75
+    ],
+    "room_9": [
+      -0.65,
+      8.52
+    ],
+    "room_10": [
+      0.65,
+      8.52
+    ]
+  },
+  "colliders": [
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": -6.705,
+      "maxZ": -5.895,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": -4.745,
+      "maxZ": -3.935,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": -3.935,
+      "maxZ": -3.125,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": -1.975,
+      "maxZ": -1.165,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": -1.165,
+      "maxZ": -0.355,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": 0.795,
+      "maxZ": 1.605,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": 1.595,
+      "maxZ": 2.405,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": 3.555,
+      "maxZ": 4.365,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": 4.365,
+      "maxZ": 5.175,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": 6.325,
+      "maxZ": 7.135,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": 7.135,
+      "maxZ": 7.945,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -2.15,
+      "maxX": -1.89,
+      "minZ": 9.095,
+      "maxZ": 9.905,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": -6.95,
+      "maxX": -2,
+      "minZ": -6.805,
+      "maxZ": -6.605,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": -6.95,
+      "maxX": -2,
+      "minZ": -4.035,
+      "maxZ": -3.835,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": -6.95,
+      "maxX": -2,
+      "minZ": -1.265,
+      "maxZ": -1.065,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": -6.95,
+      "maxX": -2,
+      "minZ": 1.505,
+      "maxZ": 1.705,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": -6.95,
+      "maxX": -2,
+      "minZ": 4.265,
+      "maxZ": 4.465,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": -6.95,
+      "maxX": -2,
+      "minZ": 7.035,
+      "maxZ": 7.235,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": -6.95,
+      "maxX": -2,
+      "minZ": 9.805,
+      "maxZ": 10.005,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": -6.705,
+      "maxZ": -5.895,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": -4.745,
+      "maxZ": -3.935,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": -3.935,
+      "maxZ": -3.125,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": -1.975,
+      "maxZ": -1.165,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": -1.165,
+      "maxZ": -0.355,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": 0.795,
+      "maxZ": 1.605,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": 1.595,
+      "maxZ": 2.405,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": 3.555,
+      "maxZ": 4.365,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": 4.365,
+      "maxZ": 5.175,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": 6.325,
+      "maxZ": 7.135,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": 7.135,
+      "maxZ": 7.945,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 1.89,
+      "maxX": 2.15,
+      "minZ": 9.095,
+      "maxZ": 9.905,
+      "label": "dorm-corridor-wall"
+    },
+    {
+      "minX": 2,
+      "maxX": 6.95,
+      "minZ": -6.805,
+      "maxZ": -6.605,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": 2,
+      "maxX": 6.95,
+      "minZ": -4.035,
+      "maxZ": -3.835,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": 2,
+      "maxX": 6.95,
+      "minZ": -1.265,
+      "maxZ": -1.065,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": 2,
+      "maxX": 6.95,
+      "minZ": 1.505,
+      "maxZ": 1.705,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": 2,
+      "maxX": 6.95,
+      "minZ": 4.265,
+      "maxZ": 4.465,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": 2,
+      "maxX": 6.95,
+      "minZ": 7.035,
+      "maxZ": 7.235,
+      "label": "dorm-partition"
+    },
+    {
+      "minX": 2,
+      "maxX": 6.95,
+      "minZ": 9.805,
+      "maxZ": 10.005,
+      "label": "dorm-partition"
+    }
+  ],
+  "extraAssets": [
+    "SM_dorm_sleeper_L0",
+    "SM_dorm_shoes_L0"
+  ]
+}

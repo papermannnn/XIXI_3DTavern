@@ -1,0 +1,517 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender",
+  "scene_id": "tavern_hall",
+  "assets": [
+    {
+      "asset_key": "SM_floor_L0",
+      "file": "gltf/SM_floor_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        27.6,
+        0.2,
+        19.894
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_wood",
+        "M_wood_light",
+        "M_stone"
+      ],
+      "triangles": 5888,
+      "vertices": 3920,
+      "note": "木地板+门槛石"
+    },
+    {
+      "asset_key": "SM_wall_back_L0",
+      "file": "gltf/SM_wall_back_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        27.64,
+        7.4,
+        0.39
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_stone",
+        "M_wood",
+        "M_plaster"
+      ],
+      "triangles": 1332,
+      "vertices": 728,
+      "note": "后墙 26m"
+    },
+    {
+      "asset_key": "SM_wall_side_L0",
+      "file": "gltf/SM_wall_side_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        19.84,
+        7.4,
+        0.39
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_stone",
+        "M_wood",
+        "M_plaster"
+      ],
+      "triangles": 1156,
+      "vertices": 632,
+      "note": "侧墙 17.8m"
+    },
+    {
+      "asset_key": "SM_wall_front_L0",
+      "file": "gltf/SM_wall_front_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        27.64,
+        7.4,
+        0.39
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_stone",
+        "M_wood",
+        "M_plaster",
+        "M_lacquer",
+        "M_gold"
+      ],
+      "triangles": 1884,
+      "vertices": 1032,
+      "note": "前墙带门洞"
+    },
+    {
+      "asset_key": "SM_ceiling_L0",
+      "file": "gltf/SM_ceiling_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        27.6,
+        0.58,
+        19.8
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood"
+      ],
+      "triangles": 848,
+      "vertices": 464,
+      "note": "顶棚+椽+檩"
+    },
+    {
+      "asset_key": "SM_beam_L0",
+      "file": "gltf/SM_beam_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        25.2,
+        0.98,
+        0.46
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark"
+      ],
+      "triangles": 264,
+      "vertices": 144,
+      "note": "横梁 25.2m"
+    },
+    {
+      "asset_key": "SM_door_L0",
+      "file": "gltf/SM_door_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        4.1,
+        4.16,
+        0.46
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_stone",
+        "M_wood",
+        "M_bronze"
+      ],
+      "triangles": 1164,
+      "vertices": 664,
+      "note": "双扇木门 3.4×3.95"
+    },
+    {
+      "asset_key": "SM_window_L0",
+      "file": "gltf/SM_window_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        3.0,
+        3.2286,
+        0.5124
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood",
+        "M_glass"
+      ],
+      "triangles": 628,
+      "vertices": 344,
+      "note": "格子窗 2.4×3.0"
+    },
+    {
+      "asset_key": "SM_stairs_L0",
+      "file": "gltf/SM_stairs_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        5.4238,
+        2.4899,
+        3.28
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark"
+      ],
+      "triangles": 1144,
+      "vertices": 624,
+      "note": "六级台阶"
+    },
+    {
+      "asset_key": "SM_hearth_L0",
+      "file": "gltf/SM_hearth_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        4.1529,
+        7.2,
+        2.5993
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone",
+        "M_wood",
+        "M_dark",
+        "M_ember",
+        "M_iron"
+      ],
+      "triangles": 2860,
+      "vertices": 1566,
+      "note": "石砌壁炉"
+    },
+    {
+      "asset_key": "SM_board_L0",
+      "file": "gltf/SM_board_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        2.2,
+        2.4035,
+        0.4942
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood",
+        "M_straw",
+        "M_paper",
+        "M_ink",
+        "M_bronze"
+      ],
+      "triangles": 1040,
+      "vertices": 600,
+      "note": "告示板"
+    },
+    {
+      "asset_key": "SM_bar_counter_L0",
+      "file": "gltf/SM_bar_counter_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        8.74,
+        1.13,
+        1.098
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_lacquer",
+        "M_iron",
+        "M_bronze"
+      ],
+      "triangles": 1084,
+      "vertices": 592,
+      "note": "吧台 8.4×1.1"
+    },
+    {
+      "asset_key": "SM_bar_backbar_L0",
+      "file": "gltf/SM_bar_backbar_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        8.6,
+        2.4352,
+        0.575
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_lacquer",
+        "M_bronze",
+        "M_dark",
+        "M_jade",
+        "M_iron",
+        "M_glass",
+        "M_terracotta",
+        "M_paper"
+      ],
+      "triangles": 4988,
+      "vertices": 2684,
+      "note": "后柜+酒架+酒瓶"
+    },
+    {
+      "asset_key": "SM_bar_shelf_L0",
+      "file": "gltf/SM_bar_shelf_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        2.6,
+        1.103,
+        0.29
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_jade",
+        "M_iron",
+        "M_glass",
+        "M_terracotta",
+        "M_bronze",
+        "M_lacquer"
+      ],
+      "triangles": 1404,
+      "vertices": 756,
+      "note": "壁挂酒架"
+    },
+    {
+      "asset_key": "SM_stool_L0",
+      "file": "gltf/SM_stool_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.3081,
+        0.7009,
+        0.3215
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_seat",
+        "M_dark",
+        "M_wood",
+        "M_iron"
+      ],
+      "triangles": 532,
+      "vertices": 284,
+      "note": "吧凳 坐高0.70"
+    },
+    {
+      "asset_key": "SM_chair_L0",
+      "file": "gltf/SM_chair_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.46,
+        0.974,
+        0.46
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_seat",
+        "M_dark",
+        "M_wood"
+      ],
+      "triangles": 616,
+      "vertices": 336,
+      "note": "单椅 坐高0.46"
+    },
+    {
+      "asset_key": "SM_table_pair_L0",
+      "file": "gltf/SM_table_pair_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        1.26,
+        0.752,
+        0.86
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark"
+      ],
+      "triangles": 484,
+      "vertices": 264,
+      "note": "双人桌 1.2×0.8"
+    },
+    {
+      "asset_key": "SM_table_round_L0",
+      "file": "gltf/SM_table_round_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        1.2854,
+        0.755,
+        1.2854
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark"
+      ],
+      "triangles": 424,
+      "vertices": 224,
+      "note": "圆桌 Ø1.2"
+    },
+    {
+      "asset_key": "SM_tableware_L0",
+      "file": "gltf/SM_tableware_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.3614,
+        0.24,
+        0.3781
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_jade",
+        "M_bronze",
+        "M_paper"
+      ],
+      "triangles": 380,
+      "vertices": 200,
+      "note": "壶+杯+托盘"
+    },
+    {
+      "asset_key": "SM_lantern_L0",
+      "file": "gltf/SM_lantern_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.344,
+        3.145,
+        0.376
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_bronze",
+        "M_iron",
+        "M_lamp",
+        "M_fire",
+        "M_cloth",
+        "M_gold"
+      ],
+      "triangles": 624,
+      "vertices": 340,
+      "note": "灯笼 挂高4.5"
+    },
+    {
+      "asset_key": "SM_barrel_L0",
+      "file": "gltf/SM_barrel_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.584,
+        1.045,
+        0.584
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood_light",
+        "M_iron",
+        "M_wood",
+        "M_bronze"
+      ],
+      "triangles": 408,
+      "vertices": 216,
+      "note": "酒桶"
+    },
+    {
+      "asset_key": "SM_jar_L0",
+      "file": "gltf/SM_jar_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.45,
+        0.825,
+        0.441
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_terracotta",
+        "M_paper_warm",
+        "M_straw",
+        "M_paper"
+      ],
+      "triangles": 292,
+      "vertices": 154,
+      "note": "酒坛"
+    },
+    {
+      "asset_key": "SM_rug_L0",
+      "file": "gltf/SM_rug_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        5.0,
+        0.035,
+        4.58
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_cloth_deep",
+        "M_gold",
+        "M_cloth",
+        "M_paper_warm"
+      ],
+      "triangles": 336,
+      "vertices": 224,
+      "note": "地毯"
+    },
+    {
+      "asset_key": "SM_plaque_L0",
+      "file": "gltf/SM_plaque_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        3.4,
+        0.86,
+        0.12
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_lacquer",
+        "M_gold"
+      ],
+      "triangles": 396,
+      "vertices": 216,
+      "note": "匾额"
+    },
+    {
+      "asset_key": "SM_tavern_hall_shell_L0",
+      "file": "gltf/SM_tavern_hall_shell_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        27.64,
+        7.51,
+        19.914
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_wood",
+        "M_wood_light",
+        "M_stone",
+        "M_dark",
+        "M_plaster",
+        "M_lacquer",
+        "M_gold",
+        "M_bronze",
+        "M_glass"
+      ],
+      "triangles": 17196,
+      "vertices": 10136,
+      "note": "建筑壳合批（地板/墙/顶/门/窗）"
+    }
+  ]
+}

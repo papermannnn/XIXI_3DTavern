@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender",
+  "scene_id": "beast",
+  "assets": [
+    {
+      "asset_key": "SM_beast_quad_L0",
+      "file": "gltf/SM_beast_quad_L0.glb",
+      "scene_id": "beast",
+      "size_m": [
+        0.365,
+        0.7436,
+        1.1409
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_fur",
+        "M_fur_dark",
+        "M_horn",
+        "M_eye"
+      ],
+      "triangles": 836,
+      "vertices": 474,
+      "note": "四足灵兽 狐/犬形 总高0.75 总长1.15 体宽0.34 四脚着地"
+    },
+    {
+      "asset_key": "SM_beast_bird_L0",
+      "file": "gltf/SM_beast_bird_L0.glb",
+      "scene_id": "beast",
+      "size_m": [
+        0.2982,
+        1.05,
+        0.9423
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_fur",
+        "M_fur_dark",
+        "M_horn",
+        "M_eye"
+      ],
+      "triangles": 738,
+      "vertices": 421,
+      "note": "禽类灵兽 鹤形 总高1.05 体长0.55 两脚着地"
+    }
+  ]
+}

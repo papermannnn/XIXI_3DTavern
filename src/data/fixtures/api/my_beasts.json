@@ -1,0 +1,7 @@
+{
+  "code": 200,
+  "message": "deprecated: the backend has no GET /my/beasts collection; use /my/beast-garden",
+  "data": {
+    "beasts": []
+  }
+}

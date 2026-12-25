@@ -1,0 +1,503 @@
+{
+  "meta": {
+    "version": "0.1",
+    "generated_at": "2026-12-18",
+    "source": [
+      "doc/19-英文实例开工决策记录.md",
+      "doc/20-英文实例契约.md",
+      "doc/21-英文实例P1任务板.md"
+    ],
+    "note": "本会话无 team_task_create 工具；此 JSON 可由任务系统直接导入。状态本轮全部 todo。",
+    "brand": {
+      "status": "pending",
+      "placeholder": "{{PRODUCT_NAME}}",
+      "tagline": "A xianxia tavern chronicle",
+      "announcement_voice": "in-world eyebrow + plain body"
+    }
+  },
+  "phases": [
+    {
+      "id": "P1a",
+      "name": "接线",
+      "goal": "让已有译文与英文投影真正上屏，API 层零中文",
+      "tasks": [
+        {
+          "id": "P1a-1",
+          "title": "新馆统一取值层 field_en || tm[zh] || zh",
+          "scope": [
+            "xianxia-tavern-3d/src/composables/**",
+            "xianxia-tavern-3d/src/api/**"
+          ],
+          "depends_on": [],
+          "acceptance": "同一实体 DOM/3D/面板同值；中文只作回退诊断",
+          "estimate": "M",
+          "risk": "回退顺序错会露中文",
+          "status": "todo"
+        },
+        {
+          "id": "P1a-2",
+          "title": "后端独立序列化层：玩家可见实体全量英文投影",
+          "scope": [
+            "the-backend(英文分支) game-packs/xianxia/backend/plugins/xianxia/services/**"
+          ],
+          "depends_on": [
+            "U5"
+          ],
+          "acceptance": "API JSON CJK=0（UGC 除外）；中文馆行为不变；不改共享 to_dict",
+          "estimate": "M-L",
+          "risk": "漂移/误改共享投影",
+          "status": "blocked"
+        },
+        {
+          "id": "P1a-3",
+          "title": "英文内容包拆分 411KB → 领域 chunk",
+          "scope": [
+            "the-backend(英文分支) frontend-v2/src/locales/**",
+            "the-backend(英文分支) frontend-v2/tools/check-bundles.mjs"
+          ],
+          "depends_on": [],
+          "acceptance": "单 chunk ≤250KB；构建绿灯；懒加载路径正确",
+          "estimate": "S",
+          "risk": "懒加载断链",
+          "status": "todo"
+        },
+        {
+          "id": "P1a-4",
+          "title": ".en.json 纳入 manifest / 漂移门禁",
+          "scope": [
+            "the-backend(英文分支) content_manifest",
+            "the-backend(英文分支) tools/check_pack_divergence.py"
+          ],
+          "depends_on": [
+            "P1a-2"
+          ],
+          "acceptance": "新增中文无译文即红灯；orphan=0",
+          "estimate": "S",
+          "risk": "门禁误伤旧内容",
+          "status": "todo"
+        },
+        {
+          "id": "P1a-5",
+          "title": "隐藏面 prompt 输入面清单 + 离线扫描",
+          "scope": [
+            "the-backend(英文分支) prompt builders",
+            "xianxia-tavern-3d/tools/i18n/**"
+          ],
+          "depends_on": [],
+          "acceptance": "T3 实体不出现在构建后的 system/user prompt",
+          "estimate": "M",
+          "risk": "隐藏实为前端隐藏",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "P1b",
+      "name": "补译",
+      "goal": "T1 字段静态覆盖 100%，盲区纳入构建",
+      "tasks": [
+        {
+          "id": "P1b-0",
+          "title": "批次安全工具：重算未译列表 + 抽样 + 切片错位检测",
+          "scope": [
+            "the-backend/tools/i18n/**",
+            "xianxia-tavern-3d/tools/i18n/**"
+          ],
+          "depends_on": [],
+          "acceptance": "每批有抽样报告与 hash 对照",
+          "estimate": "S",
+          "risk": "无",
+          "status": "todo"
+        },
+        {
+          "id": "P1b-1",
+          "title": "dungeons 掉落名+描述 1,756",
+          "scope": [
+            "the-backend/tools/i18n/tm.json(英文分支工作副本)"
+          ],
+          "depends_on": [
+            "P1b-0"
+          ],
+          "acceptance": "掉落字段 100%，0 抽检错配",
+          "estimate": "L",
+          "risk": "切片错位（858 事故）",
+          "status": "todo"
+        },
+        {
+          "id": "P1b-2",
+          "title": "环境危害/风物志 70",
+          "scope": [
+            "同上"
+          ],
+          "depends_on": [
+            "P1b-1"
+          ],
+          "acceptance": "字段 100%",
+          "estimate": "S",
+          "risk": "语域",
+          "status": "todo"
+        },
+        {
+          "id": "P1b-3",
+          "title": "宗门 93",
+          "scope": [
+            "同上"
+          ],
+          "depends_on": [
+            "P1b-1"
+          ],
+          "acceptance": "报告 100%；v1 不下发",
+          "estimate": "M",
+          "risk": "T3 隐藏面可延后",
+          "status": "todo"
+        },
+        {
+          "id": "P1b-4",
+          "title": "materials 77",
+          "scope": [
+            "同上"
+          ],
+          "depends_on": [
+            "P1b-1"
+          ],
+          "acceptance": "100%",
+          "estimate": "S",
+          "risk": "无",
+          "status": "todo"
+        },
+        {
+          "id": "P1b-5",
+          "title": "world/regions/spirit_roots/crafting 134（T2 翻后编辑）",
+          "scope": [
+            "同上"
+          ],
+          "depends_on": [
+            "P1b-4"
+          ],
+          "acceptance": "100% 且过 glossary",
+          "estimate": "M",
+          "risk": "长文翻译腔",
+          "status": "todo"
+        },
+        {
+          "id": "P1b-6",
+          "title": "盲区 646：菜单 301 / seed 175 / 任务 170",
+          "scope": [
+            "the-backend/tools/i18n/**",
+            "the-backend(英文分支) seed/常量"
+          ],
+          "depends_on": [
+            "P1b-0"
+          ],
+          "acceptance": "盲区纳入构建报告且 100%",
+          "estimate": "L",
+          "risk": "漏扫/常量抽取失败",
+          "status": "todo"
+        },
+        {
+          "id": "P1b-7",
+          "title": "12-15 新增未译 145 去重补译",
+          "scope": [
+            "同上"
+          ],
+          "depends_on": [
+            "P1b-0"
+          ],
+          "acceptance": "新增 0 缺口",
+          "estimate": "S",
+          "risk": "与 1/4/5 重叠",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "P1c",
+      "name": "旧馆前端包裹",
+      "goal": "英文态前端源码/运行态零中文（白名单除外）",
+      "tasks": [
+        {
+          "id": "P1c-1",
+          "title": "tm 已有译文裸串包 tt() 1,229",
+          "scope": [
+            "the-backend(英文分支) frontend-v2/src/plugins/**"
+          ],
+          "depends_on": [
+            "U5"
+          ],
+          "acceptance": "英文态可见；0 新增翻译",
+          "estimate": "M",
+          "risk": "包裹错位/插值",
+          "status": "blocked"
+        },
+        {
+          "id": "P1c-2",
+          "title": "tt() 未命中补译 197",
+          "scope": [
+            "同上",
+            "tm 工作副本"
+          ],
+          "depends_on": [
+            "P1c-1"
+          ],
+          "acceptance": "命中率 100%",
+          "estimate": "S",
+          "risk": "s1 新组件语义",
+          "status": "todo"
+        },
+        {
+          "id": "P1c-3",
+          "title": "插值拼接改 ttf() 2,287",
+          "scope": [
+            "同上"
+          ],
+          "depends_on": [
+            "P1c-1"
+          ],
+          "acceptance": "无中文拼接；语序正确",
+          "estimate": "L",
+          "risk": "机器猜语序",
+          "status": "todo"
+        },
+        {
+          "id": "P1c-4",
+          "title": "公告 732 / 条款 60 英文原创",
+          "scope": [
+            "the-backend(英文分支) constants/updateLog.ts",
+            "constants/legal.ts"
+          ],
+          "depends_on": [
+            "U1"
+          ],
+          "acceptance": "英文原创（B8）",
+          "estimate": "M",
+          "risk": "口径/合规",
+          "status": "todo"
+        },
+        {
+          "id": "P1c-5",
+          "title": "管理端 10,005 处保持中文（只登记）",
+          "scope": [
+            "—"
+          ],
+          "depends_on": [],
+          "acceptance": "不动；扫描白名单登记",
+          "estimate": "S",
+          "risk": "误伤",
+          "status": "todo"
+        }
+      ]
+    },
+    {
+      "id": "P1d",
+      "name": "新馆本地与 3D",
+      "goal": "新馆玩家可见零中文、3D 英文可读",
+      "tasks": [
+        {
+          "id": "P1d-1",
+          "title": "本地中文 + 菜单英文化 230 条",
+          "scope": [
+            "xianxia-tavern-3d/src/data/menu.ts",
+            "src/scene/**",
+            "src/api/**"
+          ],
+          "depends_on": [],
+          "acceptance": "check_cjk 玩家可见=0",
+          "estimate": "M",
+          "risk": "3D 文案与数据耦合",
+          "status": "todo"
+        },
+        {
+          "id": "P1d-2",
+          "title": "3D 英文排版器 + 缩写表",
+          "scope": [
+            "src/scene/world/shopSign.ts",
+            "src/scene/venues/details.ts",
+            "src/scene/world/props.ts",
+            "src/scene/hall-gallery.ts"
+          ],
+          "depends_on": [
+            "U1"
+          ],
+          "acceptance": "G8：≥40px、无裁切、竖幌可读",
+          "estimate": "M",
+          "risk": "长名裁切",
+          "status": "todo"
+        },
+        {
+          "id": "P1d-3",
+          "title": "中文正则改结构化 category code",
+          "scope": [
+            "src/scene/world/quarters.ts",
+            "src/scene/world/beast.ts"
+          ],
+          "depends_on": [],
+          "acceptance": "门面/模型不依赖中文名",
+          "estimate": "S",
+          "risk": "影响门面选择",
+          "status": "todo"
+        },
+        {
+          "id": "P1d-4",
+          "title": "姓名规则与枚举 code",
+          "scope": [
+            "src/components/CharacterPanel.vue",
+            "src/api/**"
+          ],
+          "depends_on": [],
+          "acceptance": "英文名 2–24 可用；UGC 中文可展示",
+          "estimate": "S",
+          "risk": "与后端校验不一致",
+          "status": "todo"
+        },
+        {
+          "id": "P1d-5",
+          "title": "fixtures/mock/probe 英文化",
+          "scope": [
+            "src/data/fixtures/**",
+            "tools/mock-server/**",
+            "tools/probe/**"
+          ],
+          "depends_on": [
+            "P1d-1"
+          ],
+          "acceptance": "英文验收不假绿；断言同步",
+          "estimate": "M",
+          "risk": "测试大面积变红",
+          "status": "todo"
+        },
+        {
+          "id": "P1d-6",
+          "title": "错误兜底英文 / error_code 映射",
+          "scope": [
+            "src/api/client.ts",
+            "src/api/scenes.ts"
+          ],
+          "depends_on": [
+            "P1a-2"
+          ],
+          "acceptance": "失败提示无中文；不吞错",
+          "estimate": "S",
+          "risk": "错误信息丢失",
+          "status": "todo"
+        }
+      ]
+    }
+  ],
+  "low_cost_first": [
+    {
+      "rank": 1,
+      "task": "1,229 条 tm 已有裸串包 tt()",
+      "size": "1,229 site",
+      "benefit": "零新增翻译，立刻提升英文可见度",
+      "prerequisite": "英文分支",
+      "evidence": "覆盖率 + DOM 抽样"
+    },
+    {
+      "rank": 2,
+      "task": "197 条 tt 未命中补译",
+      "size": "197 site",
+      "benefit": "消除包了仍中文",
+      "prerequisite": "glossary",
+      "evidence": "命中率 100%"
+    },
+    {
+      "rank": 3,
+      "task": "dungeons 掉落 1,756",
+      "size": "1,756",
+      "benefit": "补最大单块缺口 83%",
+      "prerequisite": "P1b-0 + 预算",
+      "evidence": "抽样 + 报告"
+    },
+    {
+      "rank": 4,
+      "task": "英文包 411KB → chunk",
+      "size": "1 chunk",
+      "benefit": "解除构建红灯",
+      "prerequisite": "无",
+      "evidence": "构建日志"
+    },
+    {
+      "rank": 5,
+      "task": "新馆 230 条 + 菜单",
+      "size": "230",
+      "benefit": "游客/离线全英文",
+      "prerequisite": "无",
+      "evidence": "check_cjk + 截图"
+    },
+    {
+      "rank": 6,
+      "task": "3D 英文排版规则",
+      "size": "1 渲染器",
+      "benefit": "避免 24px/裁切",
+      "prerequisite": "品牌名",
+      "evidence": "G8 快照"
+    },
+    {
+      "rank": 7,
+      "task": "新馆统一取值层",
+      "size": "1 层",
+      "benefit": "已有英文资料上屏",
+      "prerequisite": "回退顺序",
+      "evidence": "值一致性测试"
+    }
+  ],
+  "blocked": [
+    {
+      "id": "U1",
+      "item": "产品英文名/品牌",
+      "affects": [
+        "P1c-4",
+        "P1d-2"
+      ],
+      "unblock": "用户定名"
+    },
+    {
+      "id": "U2",
+      "item": "服务器/域名/部署授权",
+      "affects": [
+        "上线"
+      ],
+      "unblock": "用户授权"
+    },
+    {
+      "id": "U3",
+      "item": "T3 预算上限",
+      "affects": [
+        "P1b 批量",
+        "P2 抽样"
+      ],
+      "unblock": "用户给上限"
+    },
+    {
+      "id": "U4",
+      "item": "glossary 4 处统一裁决",
+      "affects": [
+        "P1b",
+        "P1c 术语一致"
+      ],
+      "unblock": "用户/编辑复核"
+    },
+    {
+      "id": "U5",
+      "item": "是否进入实际翻译/后端英文分支",
+      "affects": [
+        "P1a-2",
+        "P1b",
+        "P1c",
+        "P1d-5"
+      ],
+      "unblock": "用户确认"
+    }
+  ],
+  "next": [
+    "P1d-1",
+    "P1a-1",
+    "P1c-1"
+  ],
+  "round_status": {
+    "code_changed": false,
+    "translations_run": false,
+    "abyss_tavern_touched": false,
+    "note": "本轮只建板与骨架"
+  }
+}

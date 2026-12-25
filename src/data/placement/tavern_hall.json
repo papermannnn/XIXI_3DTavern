@@ -1,0 +1,837 @@
+{
+  "scene_id": "tavern_hall",
+  "label": "Xianxia Tavern · Great Hall",
+  "kind": "interior",
+  "shell": "SM_tavern_hall_shell_L0",
+  "spawn": {
+    "x": 0,
+    "z": 6.4,
+    "yaw": 0
+  },
+  "bounds": {
+    "minX": -12.4,
+    "maxX": 12.4,
+    "minZ": -7,
+    "maxZ": 9.9
+  },
+  "tables": [
+    {
+      "key": "table_a",
+      "label": "双人桌 A",
+      "kind": "pair",
+      "center": [
+        -2.6,
+        0,
+        0.4
+      ],
+      "asset": "SM_table_pair_L0",
+      "footprint": [
+        1.26,
+        0.86
+      ]
+    },
+    {
+      "key": "table_b",
+      "label": "双人桌 B",
+      "kind": "pair",
+      "center": [
+        2.6,
+        0,
+        0.4
+      ],
+      "asset": "SM_table_pair_L0",
+      "footprint": [
+        1.26,
+        0.86
+      ]
+    },
+    {
+      "key": "table_c",
+      "label": "圆桌 C",
+      "kind": "round",
+      "center": [
+        -1.9,
+        0,
+        2.9
+      ],
+      "asset": "SM_table_round_L0",
+      "footprint": [
+        1.28,
+        1.28
+      ]
+    },
+    {
+      "key": "table_d",
+      "label": "圆桌 D",
+      "kind": "round",
+      "center": [
+        1.9,
+        0,
+        2.9
+      ],
+      "asset": "SM_table_round_L0",
+      "footprint": [
+        1.28,
+        1.28
+      ]
+    }
+  ],
+  "seats": [
+    {
+      "seatKey": "bar_1",
+      "zone": "bar",
+      "tableKey": null,
+      "asset": "SM_stool_L0",
+      "pos": [
+        -3.15,
+        0,
+        -3.02
+      ],
+      "yaw": 0,
+      "seatY": 0.7,
+      "topY": 1.13
+    },
+    {
+      "seatKey": "bar_2",
+      "zone": "bar",
+      "tableKey": null,
+      "asset": "SM_stool_L0",
+      "pos": [
+        -1.89,
+        0,
+        -3.02
+      ],
+      "yaw": 0,
+      "seatY": 0.7,
+      "topY": 1.13
+    },
+    {
+      "seatKey": "bar_3",
+      "zone": "bar",
+      "tableKey": null,
+      "asset": "SM_stool_L0",
+      "pos": [
+        -0.63,
+        0,
+        -3.02
+      ],
+      "yaw": 0,
+      "seatY": 0.7,
+      "topY": 1.13
+    },
+    {
+      "seatKey": "bar_4",
+      "zone": "bar",
+      "tableKey": null,
+      "asset": "SM_stool_L0",
+      "pos": [
+        0.63,
+        0,
+        -3.02
+      ],
+      "yaw": 0,
+      "seatY": 0.7,
+      "topY": 1.13
+    },
+    {
+      "seatKey": "bar_5",
+      "zone": "bar",
+      "tableKey": null,
+      "asset": "SM_stool_L0",
+      "pos": [
+        1.89,
+        0,
+        -3.02
+      ],
+      "yaw": 0,
+      "seatY": 0.7,
+      "topY": 1.13
+    },
+    {
+      "seatKey": "bar_6",
+      "zone": "bar",
+      "tableKey": null,
+      "asset": "SM_stool_L0",
+      "pos": [
+        3.15,
+        0,
+        -3.02
+      ],
+      "yaw": 0,
+      "seatY": 0.7,
+      "topY": 1.13
+    },
+    {
+      "seatKey": "table_a_1",
+      "zone": "table",
+      "tableKey": "table_a",
+      "asset": "SM_chair_L0",
+      "pos": [
+        -3.55,
+        0,
+        0.4
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.46,
+      "topY": 0.752
+    },
+    {
+      "seatKey": "table_a_2",
+      "zone": "table",
+      "tableKey": "table_a",
+      "asset": "SM_chair_L0",
+      "pos": [
+        -1.65,
+        0,
+        0.4
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.46,
+      "topY": 0.752
+    },
+    {
+      "seatKey": "table_b_1",
+      "zone": "table",
+      "tableKey": "table_b",
+      "asset": "SM_chair_L0",
+      "pos": [
+        1.65,
+        0,
+        0.4
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.46,
+      "topY": 0.752
+    },
+    {
+      "seatKey": "table_b_2",
+      "zone": "table",
+      "tableKey": "table_b",
+      "asset": "SM_chair_L0",
+      "pos": [
+        3.55,
+        0,
+        0.4
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.46,
+      "topY": 0.752
+    },
+    {
+      "seatKey": "table_c_1",
+      "zone": "table",
+      "tableKey": "table_c",
+      "asset": "SM_chair_L0",
+      "pos": [
+        -1.9,
+        0,
+        3.85
+      ],
+      "yaw": 0,
+      "seatY": 0.46,
+      "topY": 0.755
+    },
+    {
+      "seatKey": "table_c_2",
+      "zone": "table",
+      "tableKey": "table_c",
+      "asset": "SM_chair_L0",
+      "pos": [
+        -2.85,
+        0,
+        2.9
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.46,
+      "topY": 0.755
+    },
+    {
+      "seatKey": "table_c_3",
+      "zone": "table",
+      "tableKey": "table_c",
+      "asset": "SM_chair_L0",
+      "pos": [
+        -1.9,
+        0,
+        1.95
+      ],
+      "yaw": -3.1416,
+      "seatY": 0.46,
+      "topY": 0.755
+    },
+    {
+      "seatKey": "table_c_4",
+      "zone": "table",
+      "tableKey": "table_c",
+      "asset": "SM_chair_L0",
+      "pos": [
+        -0.95,
+        0,
+        2.9
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.46,
+      "topY": 0.755
+    },
+    {
+      "seatKey": "table_d_1",
+      "zone": "table",
+      "tableKey": "table_d",
+      "asset": "SM_chair_L0",
+      "pos": [
+        1.9,
+        0,
+        3.85
+      ],
+      "yaw": 0,
+      "seatY": 0.46,
+      "topY": 0.755
+    },
+    {
+      "seatKey": "table_d_2",
+      "zone": "table",
+      "tableKey": "table_d",
+      "asset": "SM_chair_L0",
+      "pos": [
+        0.95,
+        0,
+        2.9
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.46,
+      "topY": 0.755
+    },
+    {
+      "seatKey": "table_d_3",
+      "zone": "table",
+      "tableKey": "table_d",
+      "asset": "SM_chair_L0",
+      "pos": [
+        1.9,
+        0,
+        1.95
+      ],
+      "yaw": -3.1416,
+      "seatY": 0.46,
+      "topY": 0.755
+    },
+    {
+      "seatKey": "table_d_4",
+      "zone": "table",
+      "tableKey": "table_d",
+      "asset": "SM_chair_L0",
+      "pos": [
+        2.85,
+        0,
+        2.9
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.46,
+      "topY": 0.755
+    }
+  ],
+  "props": [
+    {
+      "asset": "SM_bar_counter_L0",
+      "pos": [
+        0,
+        0,
+        -3.7
+      ],
+      "yaw": 3.141592653589793,
+      "anchor": "bar",
+      "footprint": [
+        8.74,
+        1.1
+      ],
+      "note": "吧台 8.74×1.13×1.10"
+    },
+    {
+      "asset": "SM_bar_backbar_L0",
+      "pos": [
+        0,
+        0,
+        -7.08
+      ],
+      "yaw": 3.141592653589793,
+      "anchor": "bar",
+      "footprint": [
+        8.6,
+        0.58
+      ],
+      "note": "后柜+酒架+33 瓶"
+    },
+    {
+      "asset": "SM_plaque_L0",
+      "pos": [
+        0,
+        0,
+        -7.28
+      ],
+      "yaw": 3.141592653589793,
+      "note": "匾额（几何在 3.5m）"
+    },
+    {
+      "asset": "SM_bar_shelf_L0",
+      "pos": [
+        -7,
+        1.12,
+        -7.24
+      ],
+      "note": "西侧壁挂酒架"
+    },
+    {
+      "asset": "SM_bar_shelf_L0",
+      "pos": [
+        7.6,
+        1.12,
+        -7.24
+      ],
+      "note": "东侧壁挂酒架"
+    },
+    {
+      "asset": "SM_hearth_L0",
+      "pos": [
+        -10.4,
+        0,
+        -6.55
+      ],
+      "anchor": "hearth",
+      "footprint": [
+        4.15,
+        2.6
+      ],
+      "note": "石砌壁炉+烟囱（炉口朝 +Z）"
+    },
+    {
+      "asset": "SM_board_L0",
+      "pos": [
+        11.9,
+        0,
+        6.9
+      ],
+      "yaw": 1.5708,
+      "anchor": "board",
+      "footprint": [
+        2.2,
+        0.5
+      ],
+      "note": "告示板"
+    },
+    {
+      "asset": "SM_barrel_L0",
+      "pos": [
+        6,
+        0,
+        -6.7
+      ],
+      "footprint": [
+        0.58,
+        0.58
+      ]
+    },
+    {
+      "asset": "SM_barrel_L0",
+      "pos": [
+        6.9,
+        0,
+        -6.5
+      ],
+      "footprint": [
+        0.58,
+        0.58
+      ]
+    },
+    {
+      "asset": "SM_barrel_L0",
+      "pos": [
+        -11.9,
+        0,
+        7.9
+      ],
+      "footprint": [
+        0.58,
+        0.58
+      ]
+    },
+    {
+      "asset": "SM_jar_L0",
+      "pos": [
+        -11.9,
+        0,
+        8.9
+      ],
+      "footprint": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "asset": "SM_jar_L0",
+      "pos": [
+        -11.2,
+        0,
+        9.2
+      ],
+      "footprint": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "asset": "SM_jar_L0",
+      "pos": [
+        11.9,
+        0,
+        -6.5
+      ],
+      "footprint": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "asset": "SM_jar_L0",
+      "pos": [
+        11.4,
+        0,
+        -6.9
+      ],
+      "footprint": [
+        0.45,
+        0.45
+      ]
+    },
+    {
+      "asset": "SM_hall_column_L0",
+      "pos": [
+        -4.9,
+        0,
+        4.7
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.8,
+        0.8
+      ],
+      "note": "入口框景左柱"
+    },
+    {
+      "asset": "SM_hall_column_L0",
+      "pos": [
+        4.9,
+        0,
+        4.7
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.8,
+        0.8
+      ],
+      "note": "入口框景右柱"
+    },
+    {
+      "asset": "SM_hall_entry_beam_L0",
+      "pos": [
+        0,
+        4.1,
+        4.7
+      ],
+      "yaw": 0,
+      "note": "入口横梁与匾额"
+    },
+    {
+      "asset": "SM_hall_bar_canopy_L0",
+      "pos": [
+        0,
+        5.65,
+        -3.7
+      ],
+      "yaw": 0,
+      "note": "吧台木格雨棚与吊灯"
+    },
+    {
+      "asset": "SM_hall_runner_L0",
+      "pos": [
+        0,
+        0.012,
+        1.6
+      ],
+      "yaw": 0,
+      "note": "入口到中庭的靛蓝长毯"
+    },
+    {
+      "asset": "SM_hall_banner_L0",
+      "pos": [
+        -12.48,
+        3.75,
+        0.1
+      ],
+      "yaw": -1.5708,
+      "note": "左壁青绿挂幡"
+    },
+    {
+      "asset": "SM_hall_banner_L0",
+      "pos": [
+        10.15,
+        6.66,
+        -6.8
+      ],
+      "yaw": 3.141592653589793,
+      "note": "东廊下北墙青绿挂幡"
+    },
+    {
+      "asset": "SM_hall_kettle_bench_L0",
+      "pos": [
+        -7.65,
+        0,
+        -5.35
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.08,
+        0.7
+      ],
+      "note": "炉边温酒器"
+    },
+    {
+      "asset": "SM_hall_firewood_L0",
+      "pos": [
+        -7.5,
+        0,
+        -6.45
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.6,
+        0.9
+      ],
+      "note": "炉边柴堆"
+    },
+    {
+      "asset": "SM_tea_screen_jade_L0",
+      "pos": [
+        -12.1,
+        0,
+        2.6
+      ],
+      "yaw": 1.5708,
+      "anchor": "window",
+      "footprint": [
+        0.65,
+        2.7
+      ],
+      "note": "左窗青绿茶屏"
+    },
+    {
+      "asset": "SM_hall_column_L0",
+      "pos": [
+        -3.6,
+        0,
+        9.2
+      ],
+      "yaw": 0,
+      "anchor": "door",
+      "footprint": [
+        0.8,
+        0.8
+      ],
+      "note": "入口门柱"
+    },
+    {
+      "asset": "SM_hall_column_L0",
+      "pos": [
+        3.6,
+        0,
+        9.2
+      ],
+      "yaw": 0,
+      "anchor": "door",
+      "footprint": [
+        0.8,
+        0.8
+      ],
+      "note": "入口门柱"
+    }
+  ],
+  "lanterns": [
+    [
+      -7.2,
+      0,
+      -2.6
+    ],
+    [
+      7.2,
+      0,
+      -2.6
+    ],
+    [
+      -7.2,
+      0,
+      0.8
+    ],
+    [
+      7.2,
+      0,
+      0.8
+    ],
+    [
+      -7.2,
+      0,
+      4.2
+    ],
+    [
+      7.2,
+      0,
+      4.2
+    ]
+  ],
+  "beams": [
+    [
+      0,
+      0,
+      -4.6
+    ],
+    [
+      0,
+      0,
+      -1
+    ],
+    [
+      0,
+      0,
+      2.6
+    ],
+    [
+      0,
+      0,
+      6.2
+    ]
+  ],
+  "tableware": [
+    {
+      "pos": [
+        -2.6,
+        0.752,
+        0.4
+      ],
+      "yaw": 0.4
+    },
+    {
+      "pos": [
+        2.6,
+        0.752,
+        0.4
+      ],
+      "yaw": -0.3
+    },
+    {
+      "pos": [
+        -1.9,
+        0.755,
+        2.9
+      ],
+      "yaw": 1.1
+    },
+    {
+      "pos": [
+        1.9,
+        0.755,
+        2.9
+      ],
+      "yaw": -0.7
+    }
+  ],
+  "colliders": [
+    { "minX": 7.88, "maxX": 10.12, "minZ": -3.34, "maxZ": 2.56, "label": "stairs" },
+    { "minX": 7.98, "maxX": 8.38, "minZ": -6.74, "maxZ": -6.34, "label": "gallery:north-west" },
+    { "minX": 10.01, "maxX": 10.35, "minZ": -6.74, "maxZ": -6.34, "label": "gallery:north-east" },
+    { "minX": 10, "maxX": 10.36, "minZ": 3.12, "maxZ": 3.48, "label": "gallery:east-1" },
+    { "minX": 10, "maxX": 10.36, "minZ": 7.48, "maxZ": 7.84, "label": "gallery:east-2" },
+    { "minX": 10, "maxX": 10.36, "minZ": 9.2, "maxZ": 9.56, "label": "gallery:east-3" }
+  ],
+  "gallery": {
+    "foot": [9, 0, 2.22],
+    "width": 2,
+    "steps": 18,
+    "rise": 0.175,
+    "run": 0.3,
+    "northZ": -7.05,
+    "southZ": 9.94,
+    "eastX": 12.53,
+    "roomsX": 11.72,
+    "bays": 5
+  },
+  "extraAssets": [
+    "SM_story_candlestick_L0",
+    "SM_story_bell_clapper_L0",
+    "SM_story_pine_cone_L0"
+  ],
+  "anchors": {
+    "bar": [
+      0,
+      0.95,
+      -3.16
+    ],
+    "hearth": [
+      -10.4,
+      1.2,
+      -5.55
+    ],
+    "tables": [
+      1.9,
+      0.85,
+      2.9
+    ],
+    "door": [
+      3.6,
+      1.5,
+      9.2
+    ],
+    "board": [
+      11.9,
+      1.4,
+      6.9
+    ],
+    "stairs": [
+      9,
+      1.47,
+      2.49
+    ],
+    "window": [
+      -12.1,
+      1.5,
+      2.6
+    ]
+  },
+  "anchorStand": {
+    "bar": [
+      0,
+      -1.65
+    ],
+    "hearth": [
+      -8.25,
+      -3.65
+    ],
+    "tables": [
+      1.9,
+      4.65
+    ],
+    "door": [
+      0,
+      7.2
+    ],
+    "board": [
+      10,
+      5.45
+    ],
+    "stairs": [
+      8.35,
+      7.85
+    ],
+    "window": [
+      -9.7,
+      2.6
+    ]
+  }
+}

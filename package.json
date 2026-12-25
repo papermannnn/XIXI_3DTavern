@@ -1,0 +1,39 @@
+{
+  "name": "xianxia-tavern-3d",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test:contract": "node --test tools/mock-server/contract.test.mjs",
+    "test:new-player": "node tools/probe/new-player-e2e.mjs",
+    "test:wayfarers": "node tools/probe/wayfarers-e2e.mjs",
+    "test:social": "node tools/probe/social-e2e.mjs",
+    "test:party": "node --test tools/probe/party-contract.test.mjs",
+    "test:evidence": "node tools/probe/evidence-e2e.mjs",
+    "test:social-contract": "node --test tools/mock-server/social.contract.test.mjs",
+    "test:entry": "node tools/probe/entry-regression.mjs",
+    "test:roster": "node tools/probe/roster-regression.mjs",
+    "test:market-paths": "node tools/probe/market-paths.mjs",
+    "test:market-forms": "node tools/probe/market-forms-e2e.mjs",
+    "test:market-p3": "node tools/probe/market-p3-e2e.mjs",
+    "test:market-disabled": "node tools/probe/market-disabled-e2e.mjs",
+    "test:market-availability": "node --test tools/probe/market-availability.test.mjs",
+    "test:audio": "node tools/probe/audio-e2e.mjs"
+  },
+  "dependencies": {
+    "three": "^0.171.0",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@types/three": "^0.171.0",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "puppeteer-core": "^23.11.1",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.7",
+    "vue-tsc": "^2.2.0"
+  },
+  "license": "LicenseRef-MITNC-1.1"
+}

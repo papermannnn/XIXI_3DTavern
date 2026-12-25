@@ -1,0 +1,501 @@
+{
+  "scene_id": "skill_school",
+  "label": "Artisans' Hall",
+  "kind": "venue",
+  "shell": null,
+  "floor": "SM_floor_school_L0",
+  "spawn": {
+    "x": 0,
+    "z": 9.4,
+    "yaw": 0
+  },
+  "bounds": {
+    "minX": -12.1,
+    "maxX": 12.1,
+    "minZ": -5.95,
+    "maxZ": 9.65
+  },
+  "tables": [
+    {
+      "key": "work",
+      "label": "案位区",
+      "kind": "round",
+      "center": [
+        0,
+        0,
+        0.4
+      ],
+      "asset": "",
+      "footprint": [
+        1.2,
+        0.6
+      ]
+    }
+  ],
+  "seats": [
+    {
+      "seatKey": "slot:work:-6.6_-1.6",
+      "zone": "table",
+      "tableKey": "work",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        -6.6,
+        0,
+        -0.6500000000000001
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.78
+    },
+    {
+      "seatKey": "slot:work:-2.2_-1.6",
+      "zone": "table",
+      "tableKey": "work",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        -2.2,
+        0,
+        -0.6500000000000001
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.78
+    },
+    {
+      "seatKey": "slot:work:2.2_-1.6",
+      "zone": "table",
+      "tableKey": "work",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        2.2,
+        0,
+        -0.6500000000000001
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.78
+    },
+    {
+      "seatKey": "slot:work:6.6_-1.6",
+      "zone": "table",
+      "tableKey": "work",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        6.6,
+        0,
+        -0.6500000000000001
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.78
+    },
+    {
+      "seatKey": "slot:work:-6.6_2.4",
+      "zone": "table",
+      "tableKey": "work",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        -6.6,
+        0,
+        3.3499999999999996
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.78
+    },
+    {
+      "seatKey": "slot:work:-2.2_2.4",
+      "zone": "table",
+      "tableKey": "work",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        -2.2,
+        0,
+        3.3499999999999996
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.78
+    },
+    {
+      "seatKey": "slot:work:2.2_2.4",
+      "zone": "table",
+      "tableKey": "work",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        2.2,
+        0,
+        3.3499999999999996
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.78
+    },
+    {
+      "seatKey": "slot:work:6.6_2.4",
+      "zone": "table",
+      "tableKey": "work",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        6.6,
+        0,
+        3.3499999999999996
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.78
+    }
+  ],
+  "props": [
+    {
+      "asset": "SM_artisans_shell_L0",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "note": "百艺工坊梁架外壳"
+    },
+    {
+      "asset": "SM_artisan_gate_L0",
+      "pos": [
+        0,
+        0,
+        10.15
+      ],
+      "yaw": 0,
+      "anchor": "door",
+      "note": "百艺阁门楼"
+    },
+    {
+      "asset": "SM_artisan_rack_L0",
+      "pos": [
+        0,
+        0,
+        -6.72
+      ],
+      "yaw": 0,
+      "footprint": [
+        4.9,
+        0.72
+      ],
+      "note": "后场料架·中"
+    },
+    {
+      "asset": "SM_artisan_rack_L0",
+      "pos": [
+        -8.2,
+        0,
+        -6.72
+      ],
+      "yaw": 0,
+      "footprint": [
+        4.9,
+        0.72
+      ],
+      "note": "后场料架·左"
+    },
+    {
+      "asset": "SM_artisan_rack_L0",
+      "pos": [
+        8.2,
+        0,
+        -6.72
+      ],
+      "yaw": 0,
+      "footprint": [
+        4.9,
+        0.72
+      ],
+      "note": "后场料架·右"
+    },
+    {
+      "asset": "SM_artisan_showcase_L0",
+      "pos": [
+        -11.88,
+        0,
+        -4.1
+      ],
+      "yaw": -1.5708,
+      "footprint": [
+        0.75,
+        2.2
+      ],
+      "note": "完成品陈列·左"
+    },
+    {
+      "asset": "SM_artisan_showcase_L0",
+      "pos": [
+        11.88,
+        0,
+        -4.1
+      ],
+      "yaw": 1.5708,
+      "footprint": [
+        0.75,
+        2.2
+      ],
+      "note": "完成品陈列·右"
+    },
+    {
+      "asset": "SM_artisan_partition_L0",
+      "pos": [
+        -4.4,
+        0,
+        0.55
+      ],
+      "yaw": 0,
+      "footprint": [
+        2.35,
+        0.32
+      ],
+      "note": "靛蓝隔断·左"
+    },
+    {
+      "asset": "SM_artisan_partition_L0",
+      "pos": [
+        4.4,
+        0,
+        0.55
+      ],
+      "yaw": 0,
+      "footprint": [
+        2.35,
+        0.32
+      ],
+      "note": "靛蓝隔断·右"
+    },
+    {
+      "asset": "SM_bamboo_L0",
+      "pos": [
+        -11.4,
+        0,
+        -6.35
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "asset": "SM_rock_L0",
+      "pos": [
+        11.4,
+        0,
+        -6.15
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.9,
+        0.8
+      ]
+    },
+    {
+      "asset": "SM_artisan_lamp_L0",
+      "pos": [
+        -6.6,
+        4.32,
+        -0.4
+      ],
+      "yaw": 0,
+      "note": "工坊吊灯"
+    },
+    {
+      "asset": "SM_artisan_lamp_L0",
+      "pos": [
+        -2.2,
+        4.32,
+        -0.4
+      ],
+      "yaw": 0,
+      "note": "工坊吊灯"
+    },
+    {
+      "asset": "SM_artisan_lamp_L0",
+      "pos": [
+        2.2,
+        4.32,
+        -0.4
+      ],
+      "yaw": 0,
+      "note": "工坊吊灯"
+    },
+    {
+      "asset": "SM_artisan_lamp_L0",
+      "pos": [
+        6.6,
+        4.32,
+        -0.4
+      ],
+      "yaw": 0,
+      "note": "工坊吊灯"
+    },
+    {
+      "asset": "SM_artisan_lamp_L0",
+      "pos": [
+        -4.4,
+        4.32,
+        4.8
+      ],
+      "yaw": 0,
+      "note": "工坊吊灯"
+    },
+    {
+      "asset": "SM_artisan_lamp_L0",
+      "pos": [
+        4.4,
+        4.32,
+        4.8
+      ],
+      "yaw": 0,
+      "note": "工坊吊灯"
+    },
+    {
+      "asset": "SM_work_forge_L0",
+      "pos": [
+        -6.6,
+        0,
+        -1.6
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.38,
+        0.74
+      ],
+      "anchor": "tables",
+      "note": "铸器工位"
+    },
+    {
+      "asset": "SM_work_talisman_L0",
+      "pos": [
+        -2.2,
+        0,
+        -1.6
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.38,
+        0.74
+      ],
+      "anchor": "tables",
+      "note": "符篆工位"
+    },
+    {
+      "asset": "SM_work_painting_L0",
+      "pos": [
+        2.2,
+        0,
+        -1.6
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.38,
+        0.74
+      ],
+      "anchor": "tables",
+      "note": "丹青工位"
+    },
+    {
+      "asset": "SM_work_loom_L0",
+      "pos": [
+        6.6,
+        0,
+        -1.6
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.38,
+        0.74
+      ],
+      "anchor": "tables",
+      "note": "织造工位"
+    },
+    {
+      "asset": "SM_work_wood_L0",
+      "pos": [
+        -6.6,
+        0,
+        2.4
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.38,
+        0.74
+      ],
+      "anchor": "tables",
+      "note": "木作工位"
+    },
+    {
+      "asset": "SM_work_jade_L0",
+      "pos": [
+        -2.2,
+        0,
+        2.4
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.38,
+        0.74
+      ],
+      "anchor": "tables",
+      "note": "玉雕工位"
+    },
+    {
+      "asset": "SM_work_music_L0",
+      "pos": [
+        2.2,
+        0,
+        2.4
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.38,
+        0.74
+      ],
+      "anchor": "tables",
+      "note": "琴律工位"
+    },
+    {
+      "asset": "SM_work_incense_L0",
+      "pos": [
+        6.6,
+        0,
+        2.4
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.38,
+        0.74
+      ],
+      "anchor": "tables",
+      "note": "香道工位"
+    }
+  ],
+  "lanterns": [],
+  "beams": [],
+  "tableware": [],
+  "anchors": {
+    "tables": [
+      -2.2,
+      0.95,
+      -1.6
+    ],
+    "door": [
+      0,
+      3.36,
+      10.15
+    ]
+  },
+  "anchorStand": {
+    "tables": [
+      -2.2,
+      -0.05
+    ],
+    "door": [
+      0,
+      8
+    ]
+  }
+}

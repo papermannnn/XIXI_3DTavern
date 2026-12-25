@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender",
+  "scene_id": "venue_kit",
+  "assets": [
+    {
+      "asset_key": "SM_tea_table_L0",
+      "file": "gltf/SM_tea_table_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        1.0,
+        0.55,
+        0.8
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark"
+      ],
+      "triangles": 440,
+      "vertices": 240,
+      "note": "茶桌 1.0×0.8 桌面高0.55"
+    },
+    {
+      "asset_key": "SM_cushion_L0",
+      "file": "gltf/SM_cushion_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        0.5,
+        0.12,
+        0.5
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_cloth",
+        "M_straw"
+      ],
+      "triangles": 280,
+      "vertices": 144,
+      "note": "蒲团 Ø0.5 坐高0.12"
+    },
+    {
+      "asset_key": "SM_tea_set_L0",
+      "file": "gltf/SM_tea_set_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        0.4,
+        0.287,
+        0.4
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_jade",
+        "M_bronze",
+        "M_paper"
+      ],
+      "triangles": 496,
+      "vertices": 266,
+      "note": "茶具 托盘+壶+两杯 0.4×0.4"
+    },
+    {
+      "asset_key": "SM_pool_rim_L0",
+      "file": "gltf/SM_pool_rim_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        3.2,
+        0.45,
+        3.2
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone"
+      ],
+      "triangles": 352,
+      "vertices": 224,
+      "note": "八角石砌泉池 外Ø3.2 内Ø2.6 高0.45"
+    },
+    {
+      "asset_key": "SM_water_L0",
+      "file": "gltf/SM_water_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        2.6,
+        0.06,
+        2.6
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_jade_glow"
+      ],
+      "triangles": 224,
+      "vertices": 114,
+      "note": "池水 Ø2.6 厚0.06 原点在水面"
+    },
+    {
+      "asset_key": "SM_pool_large_L0",
+      "file": "gltf/SM_pool_large_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        8.0,
+        0.45,
+        6.0
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone"
+      ],
+      "triangles": 352,
+      "vertices": 224,
+      "note": "大池 8.0×6.0 高0.45 壁厚0.3 切角"
+    },
+    {
+      "asset_key": "SM_bed_L0",
+      "file": "gltf/SM_bed_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        2.0,
+        0.85,
+        0.9
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood",
+        "M_paper_warm",
+        "M_cloth",
+        "M_paper"
+      ],
+      "triangles": 528,
+      "vertices": 288,
+      "note": "洞府床 2.0×0.9 床面0.45 床头板0.85"
+    },
+    {
+      "asset_key": "SM_desk_L0",
+      "file": "gltf/SM_desk_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        1.2,
+        1.04,
+        0.6
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_ink",
+        "M_paper"
+      ],
+      "triangles": 732,
+      "vertices": 408,
+      "note": "百艺阁案位 1.2×0.6 案面0.78 笔架+卷轴"
+    },
+    {
+      "asset_key": "SM_screen_L0",
+      "file": "gltf/SM_screen_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        1.7981,
+        1.9,
+        0.1977
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_paper"
+      ],
+      "triangles": 696,
+      "vertices": 384,
+      "note": "折叠屏风 1.8×1.9 三扇"
+    },
+    {
+      "asset_key": "SM_bamboo_L0",
+      "file": "gltf/SM_bamboo_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        1.0523,
+        3.2,
+        0.9283
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood_light",
+        "M_jade"
+      ],
+      "triangles": 444,
+      "vertices": 298,
+      "note": "竹丛 5竿 最高3.2 带叶面片"
+    },
+    {
+      "asset_key": "SM_rock_L0",
+      "file": "gltf/SM_rock_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        0.9,
+        0.7,
+        0.8
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone"
+      ],
+      "triangles": 320,
+      "vertices": 162,
+      "note": "景观石 0.9×0.7×0.8 低模多面体"
+    },
+    {
+      "asset_key": "SM_steam_L0",
+      "file": "gltf/SM_steam_L0.glb",
+      "scene_id": "venue_kit",
+      "size_m": [
+        0.9,
+        1.2,
+        0.9
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_paper_glow"
+      ],
+      "triangles": 252,
+      "vertices": 128,
+      "note": "蒸汽柱 Ø0.5→0.9 高1.2 半透明自发光"
+    }
+  ]
+}

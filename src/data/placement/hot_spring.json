@@ -1,0 +1,860 @@
+{
+  "scene_id": "hot_spring",
+  "label": "Spirit Spring",
+  "kind": "venue",
+  "shell": null,
+  "floor": "SM_floor_spring_L0",
+  "spawn": {
+    "x": 0,
+    "z": 9.4,
+    "yaw": 0
+  },
+  "bounds": {
+    "minX": -10.75,
+    "maxX": 10.75,
+    "minZ": -5.8,
+    "maxZ": 9.9
+  },
+  "tables": [
+    {
+      "key": "pool_a",
+      "label": "清泉小池",
+      "kind": "round",
+      "center": [
+        -7,
+        0,
+        -3
+      ],
+      "asset": "SM_pool_rim_L0",
+      "footprint": [
+        3.2,
+        3.2
+      ]
+    },
+    {
+      "key": "pool_b",
+      "label": "温玉小池",
+      "kind": "round",
+      "center": [
+        7,
+        0,
+        -3
+      ],
+      "asset": "SM_pool_rim_L0",
+      "footprint": [
+        3.2,
+        3.2
+      ]
+    },
+    {
+      "key": "pool_big",
+      "label": "大灵泉池",
+      "kind": "round",
+      "center": [
+        0,
+        0,
+        5
+      ],
+      "asset": "SM_pool_large_L0",
+      "footprint": [
+        8,
+        6
+      ]
+    }
+  ],
+  "seats": [
+    {
+      "seatKey": "pool_1_1",
+      "zone": "table",
+      "tableKey": "pool_a",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        -5.62,
+        0,
+        -1.62
+      ],
+      "yaw": 0.7854,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_1_2",
+      "zone": "table",
+      "tableKey": "pool_a",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        -8.38,
+        0,
+        -1.62
+      ],
+      "yaw": -0.7854,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_1_3",
+      "zone": "table",
+      "tableKey": "pool_a",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        -8.38,
+        0,
+        -4.38
+      ],
+      "yaw": -2.3562,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_1_4",
+      "zone": "table",
+      "tableKey": "pool_a",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        -5.62,
+        0,
+        -4.38
+      ],
+      "yaw": 2.3562,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_2_1",
+      "zone": "table",
+      "tableKey": "pool_b",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        8.38,
+        0,
+        -1.62
+      ],
+      "yaw": 0.7854,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_2_2",
+      "zone": "table",
+      "tableKey": "pool_b",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        5.62,
+        0,
+        -1.62
+      ],
+      "yaw": -0.7854,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_2_3",
+      "zone": "table",
+      "tableKey": "pool_b",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        5.62,
+        0,
+        -4.38
+      ],
+      "yaw": -2.3562,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_2_4",
+      "zone": "table",
+      "tableKey": "pool_b",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        8.38,
+        0,
+        -4.38
+      ],
+      "yaw": 2.3562,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_1",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        -3.5,
+        0,
+        1.5
+      ],
+      "yaw": 0.7854,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_2",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        -2.5,
+        0,
+        1.5
+      ],
+      "yaw": 0.6202,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_3",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        -1.5,
+        0,
+        1.5
+      ],
+      "yaw": 0.4049,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_4",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        -0.5,
+        0,
+        1.5
+      ],
+      "yaw": 0.1419,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_5",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        0.5,
+        0,
+        1.5
+      ],
+      "yaw": -0.1419,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_6",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        1.5,
+        0,
+        1.5
+      ],
+      "yaw": -0.4049,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_7",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        2.5,
+        0,
+        1.5
+      ],
+      "yaw": -0.6202,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_8",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        3.5,
+        0,
+        1.5
+      ],
+      "yaw": -0.7854,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_9",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        -3.5,
+        0,
+        8.5
+      ],
+      "yaw": 2.3562,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_10",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        -2.5,
+        0,
+        8.5
+      ],
+      "yaw": 2.5213,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_11",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        -1.5,
+        0,
+        8.5
+      ],
+      "yaw": 2.7367,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_12",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        -0.5,
+        0,
+        8.5
+      ],
+      "yaw": 2.9997,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_13",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        0.5,
+        0,
+        8.5
+      ],
+      "yaw": -2.9997,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_14",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        1.5,
+        0,
+        8.5
+      ],
+      "yaw": -2.7367,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_15",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        2.5,
+        0,
+        8.5
+      ],
+      "yaw": -2.5213,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_16",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        3.5,
+        0,
+        8.5
+      ],
+      "yaw": -2.3562,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_17",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        -4.6,
+        0,
+        3.2
+      ],
+      "yaw": 1.1978,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_18",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        -4.6,
+        0,
+        4.4
+      ],
+      "yaw": 1.4411,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_19",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        -4.6,
+        0,
+        5.6
+      ],
+      "yaw": 1.7005,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_20",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        -4.6,
+        0,
+        6.8
+      ],
+      "yaw": 1.9438,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_21",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        4.6,
+        0,
+        3.2
+      ],
+      "yaw": -1.1978,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_22",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        4.6,
+        0,
+        4.4
+      ],
+      "yaw": -1.4411,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_23",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_cream_L0",
+      "pos": [
+        4.6,
+        0,
+        5.6
+      ],
+      "yaw": -1.7005,
+      "seatY": 0.12,
+      "topY": 0.45
+    },
+    {
+      "seatKey": "pool_3_24",
+      "zone": "table",
+      "tableKey": "pool_big",
+      "asset": "SM_cushion_spring_L0",
+      "pos": [
+        4.6,
+        0,
+        6.8
+      ],
+      "yaw": -1.9438,
+      "seatY": 0.12,
+      "topY": 0.45
+    }
+  ],
+  "props": [
+    {
+      "asset": "SM_spring_cliff_shell_L0",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "note": "灵泉崖壁围合与天然拱门"
+    },
+    {
+      "asset": "SM_spring_far_peaks_L0",
+      "pos": [
+        0,
+        1.2,
+        -11
+      ],
+      "yaw": 0,
+      "note": "拱门外青绿远山"
+    },
+    {
+      "asset": "SM_spring_entry_rock_L0",
+      "pos": [
+        -5.9,
+        0,
+        6.8
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.25,
+        1.25
+      ],
+      "note": "入口苔石左"
+    },
+    {
+      "asset": "SM_spring_entry_rock_L0",
+      "pos": [
+        5.9,
+        0,
+        6.8
+      ],
+      "yaw": 3.1416,
+      "footprint": [
+        1.25,
+        1.25
+      ],
+      "note": "入口苔石右"
+    },
+    {
+      "asset": "SM_pool_rim_L0",
+      "pos": [
+        -7,
+        0,
+        -3
+      ],
+      "yaw": 0,
+      "anchor": "pool",
+      "note": "清泉小池"
+    },
+    {
+      "asset": "SM_pool_rim_L0",
+      "pos": [
+        7,
+        0,
+        -3
+      ],
+      "yaw": 0,
+      "anchor": "pool",
+      "note": "温玉小池"
+    },
+    {
+      "asset": "SM_pool_large_L0",
+      "pos": [
+        0,
+        0,
+        5
+      ],
+      "yaw": 0,
+      "anchor": "pool",
+      "note": "大灵泉池"
+    },
+    {
+      "asset": "SM_spring_rest_L0",
+      "pos": [
+        -7,
+        0,
+        -6
+      ],
+      "yaw": 0,
+      "footprint": [
+        2.88,
+        0.88
+      ],
+      "anchor": "tables",
+      "note": "泉边休息榻"
+    },
+    {
+      "asset": "SM_spring_gate_L0",
+      "pos": [
+        0,
+        0,
+        10.15
+      ],
+      "yaw": 0,
+      "anchor": "door",
+      "note": "灵泉门楼"
+    },
+    {
+      "asset": "SM_bamboo_L0",
+      "pos": [
+        -9.8,
+        0,
+        -5.65
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.82,
+        0.82
+      ]
+    },
+    {
+      "asset": "SM_bamboo_L0",
+      "pos": [
+        9.8,
+        0,
+        -5.65
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.82,
+        0.82
+      ]
+    },
+    {
+      "asset": "SM_bamboo_L0",
+      "pos": [
+        -10,
+        0,
+        4.1
+      ],
+      "yaw": 0.7,
+      "footprint": [
+        0.82,
+        0.82
+      ]
+    },
+    {
+      "asset": "SM_bamboo_L0",
+      "pos": [
+        10,
+        0,
+        4.1
+      ],
+      "yaw": -0.4,
+      "footprint": [
+        0.82,
+        0.82
+      ]
+    },
+    {
+      "asset": "SM_rock_L0",
+      "pos": [
+        -9.6,
+        0,
+        7.9
+      ],
+      "yaw": 0.3,
+      "footprint": [
+        0.9,
+        0.82
+      ]
+    },
+    {
+      "asset": "SM_rock_L0",
+      "pos": [
+        9.6,
+        0,
+        7.9
+      ],
+      "yaw": -0.2,
+      "footprint": [
+        0.9,
+        0.82
+      ]
+    },
+    {
+      "asset": "SM_rock_L0",
+      "pos": [
+        -3.2,
+        0,
+        -6.1
+      ],
+      "yaw": 0.4,
+      "footprint": [
+        0.9,
+        0.82
+      ]
+    },
+    {
+      "asset": "SM_rock_L0",
+      "pos": [
+        3.2,
+        0,
+        -6.1
+      ],
+      "yaw": -0.4,
+      "footprint": [
+        0.9,
+        0.82
+      ]
+    },
+    {
+      "asset": "SM_spring_stone_lantern_L0",
+      "pos": [
+        -10,
+        0,
+        -0.3
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.62,
+        0.62
+      ],
+      "note": "池沿石灯"
+    },
+    {
+      "asset": "SM_spring_stone_lantern_L0",
+      "pos": [
+        -3.55,
+        0,
+        -0.4
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.62,
+        0.62
+      ],
+      "note": "池沿石灯"
+    },
+    {
+      "asset": "SM_spring_stone_lantern_L0",
+      "pos": [
+        3.55,
+        0,
+        -0.4
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.62,
+        0.62
+      ],
+      "note": "池沿石灯"
+    },
+    {
+      "asset": "SM_spring_stone_lantern_L0",
+      "pos": [
+        10,
+        0,
+        -0.3
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.62,
+        0.62
+      ],
+      "note": "池沿石灯"
+    },
+    {
+      "asset": "SM_spring_stone_lantern_L0",
+      "pos": [
+        -9.2,
+        0,
+        7.8
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.62,
+        0.62
+      ],
+      "note": "池沿石灯"
+    },
+    {
+      "asset": "SM_spring_stone_lantern_L0",
+      "pos": [
+        9.2,
+        0,
+        7.8
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.62,
+        0.62
+      ],
+      "note": "池沿石灯"
+    },
+    {
+      "asset": "SM_spring_stone_lantern_L0",
+      "pos": [
+        0,
+        0,
+        -6.05
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.62,
+        0.62
+      ],
+      "note": "池沿石灯"
+    }
+  ],
+  "lanterns": [],
+  "beams": [],
+  "tableware": [],
+  "anchors": {
+    "pool": [
+      0,
+      0.38,
+      5
+    ],
+    "tables": [
+      -7,
+      0.7,
+      -6
+    ],
+    "door": [
+      0,
+      3.4,
+      10.15
+    ]
+  },
+  "anchorStand": {
+    "pool": [
+      0,
+      8.95
+    ],
+    "tables": [
+      -7,
+      -5.05
+    ],
+    "door": [
+      0,
+      8.85
+    ]
+  }
+}

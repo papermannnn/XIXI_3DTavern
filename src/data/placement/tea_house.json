@@ -1,0 +1,933 @@
+{
+  "scene_id": "tea_house",
+  "label": "Cloud Dream Tea House",
+  "kind": "venue",
+  "shell": null,
+  "floor": "SM_floor_tea_L0",
+  "spawn": {
+    "x": 0,
+    "z": 9,
+    "yaw": 0
+  },
+  "bounds": {
+    "minX": -12.15,
+    "maxX": 12.15,
+    "minZ": -6.55,
+    "maxZ": 9.65
+  },
+  "tables": [
+    {
+      "key": "tea_a",
+      "label": "清风桌",
+      "kind": "pair",
+      "center": [
+        -6.6,
+        0,
+        -3
+      ],
+      "asset": "",
+      "footprint": [
+        1.48,
+        0.88
+      ]
+    },
+    {
+      "key": "tea_b",
+      "label": "明月桌",
+      "kind": "round",
+      "center": [
+        0,
+        0,
+        -3.2
+      ],
+      "asset": "",
+      "footprint": [
+        1.24,
+        1.24
+      ]
+    },
+    {
+      "key": "tea_c",
+      "label": "听雨桌",
+      "kind": "round",
+      "center": [
+        6,
+        0,
+        -2.8
+      ],
+      "asset": "",
+      "footprint": [
+        1.24,
+        1.24
+      ]
+    },
+    {
+      "key": "tea_d",
+      "label": "疏影桌",
+      "kind": "round",
+      "center": [
+        -6.3,
+        0,
+        2.7
+      ],
+      "asset": "",
+      "footprint": [
+        1.24,
+        1.24
+      ]
+    },
+    {
+      "key": "tea_e",
+      "label": "松风桌",
+      "kind": "pair",
+      "center": [
+        -0.1,
+        0,
+        2.3
+      ],
+      "asset": "",
+      "footprint": [
+        1.48,
+        0.88
+      ]
+    },
+    {
+      "key": "tea_f",
+      "label": "临水桌",
+      "kind": "pair",
+      "center": [
+        5.9,
+        0,
+        2.9
+      ],
+      "asset": "",
+      "footprint": [
+        1.48,
+        0.88
+      ]
+    }
+  ],
+  "seats": [
+    {
+      "seatKey": "tea_1_1",
+      "zone": "table",
+      "tableKey": "tea_a",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        -7.63,
+        0,
+        -3
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_1_2",
+      "zone": "table",
+      "tableKey": "tea_a",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        -5.57,
+        0,
+        -3
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_1_3",
+      "zone": "table",
+      "tableKey": "tea_a",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        -6.6,
+        0,
+        -3.72
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_1_4",
+      "zone": "table",
+      "tableKey": "tea_a",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        -6.6,
+        0,
+        -2.28
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_2_1",
+      "zone": "table",
+      "tableKey": "tea_b",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        -0.96,
+        0,
+        -3.2
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_2_2",
+      "zone": "table",
+      "tableKey": "tea_b",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        0.96,
+        0,
+        -3.2
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_2_3",
+      "zone": "table",
+      "tableKey": "tea_b",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        0,
+        0,
+        -4.16
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_2_4",
+      "zone": "table",
+      "tableKey": "tea_b",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        0,
+        0,
+        -2.24
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_3_1",
+      "zone": "table",
+      "tableKey": "tea_c",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        5.04,
+        0,
+        -2.8
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_3_2",
+      "zone": "table",
+      "tableKey": "tea_c",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        6.96,
+        0,
+        -2.8
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_3_3",
+      "zone": "table",
+      "tableKey": "tea_c",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        6,
+        0,
+        -3.76
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_3_4",
+      "zone": "table",
+      "tableKey": "tea_c",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        6,
+        0,
+        -1.84
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_4_1",
+      "zone": "table",
+      "tableKey": "tea_d",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        -7.26,
+        0,
+        2.7
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_4_2",
+      "zone": "table",
+      "tableKey": "tea_d",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        -5.34,
+        0,
+        2.7
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_4_3",
+      "zone": "table",
+      "tableKey": "tea_d",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        -6.3,
+        0,
+        1.74
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_4_4",
+      "zone": "table",
+      "tableKey": "tea_d",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        -6.3,
+        0,
+        3.66
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_5_1",
+      "zone": "table",
+      "tableKey": "tea_e",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        -1.13,
+        0,
+        2.3
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_5_2",
+      "zone": "table",
+      "tableKey": "tea_e",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        0.93,
+        0,
+        2.3
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_5_3",
+      "zone": "table",
+      "tableKey": "tea_e",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        -0.1,
+        0,
+        1.58
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_5_4",
+      "zone": "table",
+      "tableKey": "tea_e",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        -0.1,
+        0,
+        3.02
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_6_1",
+      "zone": "table",
+      "tableKey": "tea_f",
+      "asset": "SM_cushion_L0",
+      "pos": [
+        4.87,
+        0,
+        2.9
+      ],
+      "yaw": -1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_6_2",
+      "zone": "table",
+      "tableKey": "tea_f",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        6.93,
+        0,
+        2.9
+      ],
+      "yaw": 1.5708,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_6_3",
+      "zone": "table",
+      "tableKey": "tea_f",
+      "asset": "SM_cushion_jade_L0",
+      "pos": [
+        5.9,
+        0,
+        2.18
+      ],
+      "yaw": 3.1416,
+      "seatY": 0.12,
+      "topY": 0.55
+    },
+    {
+      "seatKey": "tea_6_4",
+      "zone": "table",
+      "tableKey": "tea_f",
+      "asset": "SM_cushion_gold_L0",
+      "pos": [
+        5.9,
+        0,
+        3.62
+      ],
+      "yaw": 0,
+      "seatY": 0.12,
+      "topY": 0.55
+    }
+  ],
+  "props": [
+    {
+      "asset": "SM_tea_house_shell_L0",
+      "pos": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "note": "云梦茶寮木构外壳"
+    },
+    {
+      "asset": "SM_tea_backdrop_L0",
+      "pos": [
+        0,
+        1.22,
+        -7.72
+      ],
+      "yaw": 0,
+      "note": "青绿山水窗景"
+    },
+    {
+      "asset": "SM_tea_front_scene_L0",
+      "pos": [
+        0,
+        0,
+        10.24
+      ],
+      "yaw": 0,
+      "note": "门外庭院远景（石槛/前院/石灯/远山）"
+    },
+    {
+      "asset": "SM_tea_moon_window_L0",
+      "pos": [
+        0,
+        2.82,
+        -7.03
+      ],
+      "yaw": 0,
+      "note": "月洞窗框"
+    },
+    {
+      "asset": "SM_tea_blind_L0",
+      "pos": [
+        -2.72,
+        4.36,
+        -6.86
+      ],
+      "yaw": 0,
+      "note": "竹帘左"
+    },
+    {
+      "asset": "SM_tea_blind_L0",
+      "pos": [
+        2.72,
+        4.36,
+        -6.86
+      ],
+      "yaw": 0,
+      "note": "竹帘右"
+    },
+    {
+      "asset": "SM_tea_window_bench_L0",
+      "pos": [
+        0,
+        0,
+        -6.58
+      ],
+      "yaw": 0,
+      "footprint": [
+        3.75,
+        0.88
+      ],
+      "anchor": "window",
+      "note": "临窗茶榻"
+    },
+    {
+      "asset": "SM_tea_counter_L0",
+      "pos": [
+        -8.5,
+        0,
+        -5.75
+      ],
+      "yaw": 0,
+      "footprint": [
+        3.65,
+        1.2
+      ],
+      "anchor": "tea",
+      "note": "茶博士柜台"
+    },
+    {
+      "asset": "SM_tea_rill_basin_L0",
+      "pos": [
+        10.5,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "footprint": [
+        2.25,
+        9.45
+      ],
+      "note": "临水茶席水渠"
+    },
+    {
+      "asset": "SM_tea_screen_jade_L0",
+      "pos": [
+        -10.55,
+        0,
+        5
+      ],
+      "yaw": 0.24,
+      "footprint": [
+        2.5,
+        0.75
+      ],
+      "note": "青绿茶屏"
+    },
+    {
+      "asset": "SM_tea_screen_jade_L0",
+      "pos": [
+        10.55,
+        0,
+        5.25
+      ],
+      "yaw": -0.2,
+      "footprint": [
+        2.5,
+        0.75
+      ],
+      "note": "青绿茶屏"
+    },
+    {
+      "asset": "SM_tea_gate_L0",
+      "pos": [
+        0,
+        0,
+        10.15
+      ],
+      "yaw": 0,
+      "anchor": "door",
+      "note": "茶寮门楼"
+    },
+    {
+      "asset": "SM_bamboo_L0",
+      "pos": [
+        -11.5,
+        0,
+        -6.2
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "asset": "SM_bamboo_L0",
+      "pos": [
+        11.5,
+        0,
+        -6
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.9,
+        0.9
+      ]
+    },
+    {
+      "asset": "SM_rock_L0",
+      "pos": [
+        -11.4,
+        0,
+        6.65
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.9,
+        0.8
+      ]
+    },
+    {
+      "asset": "SM_rock_L0",
+      "pos": [
+        11.3,
+        0,
+        6.45
+      ],
+      "yaw": 0,
+      "footprint": [
+        0.9,
+        0.8
+      ]
+    },
+    {
+      "asset": "SM_tea_lantern_L0",
+      "pos": [
+        -2.7,
+        4.34,
+        -5.4
+      ],
+      "yaw": 0,
+      "note": "茶席吊灯"
+    },
+    {
+      "asset": "SM_tea_lantern_L0",
+      "pos": [
+        2.7,
+        4.34,
+        -5.4
+      ],
+      "yaw": 0,
+      "note": "茶席吊灯"
+    },
+    {
+      "asset": "SM_tea_lantern_L0",
+      "pos": [
+        -2.7,
+        4.34,
+        5.2
+      ],
+      "yaw": 0,
+      "note": "茶席吊灯"
+    },
+    {
+      "asset": "SM_tea_lantern_L0",
+      "pos": [
+        2.7,
+        4.34,
+        5.2
+      ],
+      "yaw": 0,
+      "note": "茶席吊灯"
+    },
+    {
+      "asset": "SM_tea_lantern_L0",
+      "pos": [
+        0,
+        4.34,
+        -0.1
+      ],
+      "yaw": 0,
+      "note": "茶席吊灯"
+    },
+    {
+      "asset": "SM_tea_lantern_L0",
+      "pos": [
+        0,
+        4.34,
+        9.4
+      ],
+      "yaw": 0,
+      "note": "门内吊灯"
+    },
+    {
+      "asset": "SM_tea_rug_L0",
+      "pos": [
+        -6.4,
+        0.006,
+        -0.15
+      ],
+      "yaw": 0,
+      "note": "茶席地毯"
+    },
+    {
+      "asset": "SM_tea_rug_L0",
+      "pos": [
+        0,
+        0.006,
+        -0.45
+      ],
+      "yaw": 0,
+      "note": "茶席地毯"
+    },
+    {
+      "asset": "SM_tea_rug_L0",
+      "pos": [
+        5.95,
+        0.006,
+        0.05
+      ],
+      "yaw": 0,
+      "note": "茶席地毯"
+    },
+    {
+      "asset": "SM_tea_table_long_L0",
+      "pos": [
+        -6.6,
+        0,
+        -3
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.48,
+        0.88
+      ],
+      "anchor": "tables",
+      "note": "清风桌"
+    },
+    {
+      "asset": "SM_tea_set_L0",
+      "pos": [
+        -6.6,
+        0.565,
+        -3
+      ],
+      "yaw": 0.37,
+      "note": "清风桌 茶具"
+    },
+    {
+      "asset": "SM_tea_table_round_L0",
+      "pos": [
+        0,
+        0,
+        -3.2
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.24,
+        1.24
+      ],
+      "anchor": "tables",
+      "note": "明月桌"
+    },
+    {
+      "asset": "SM_tea_set_L0",
+      "pos": [
+        0,
+        0.565,
+        -3.2
+      ],
+      "yaw": 0.74,
+      "note": "明月桌 茶具"
+    },
+    {
+      "asset": "SM_tea_table_round_L0",
+      "pos": [
+        6,
+        0,
+        -2.8
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.24,
+        1.24
+      ],
+      "anchor": "tables",
+      "note": "听雨桌"
+    },
+    {
+      "asset": "SM_tea_set_L0",
+      "pos": [
+        6,
+        0.565,
+        -2.8
+      ],
+      "yaw": 1.11,
+      "note": "听雨桌 茶具"
+    },
+    {
+      "asset": "SM_tea_table_round_L0",
+      "pos": [
+        -6.3,
+        0,
+        2.7
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.24,
+        1.24
+      ],
+      "anchor": "tables",
+      "note": "疏影桌"
+    },
+    {
+      "asset": "SM_tea_set_L0",
+      "pos": [
+        -6.3,
+        0.565,
+        2.7
+      ],
+      "yaw": 0.18,
+      "note": "疏影桌 茶具"
+    },
+    {
+      "asset": "SM_tea_table_long_L0",
+      "pos": [
+        -0.1,
+        0,
+        2.3
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.48,
+        0.88
+      ],
+      "anchor": "tables",
+      "note": "松风桌"
+    },
+    {
+      "asset": "SM_tea_set_L0",
+      "pos": [
+        -0.1,
+        0.565,
+        2.3
+      ],
+      "yaw": 0.55,
+      "note": "松风桌 茶具"
+    },
+    {
+      "asset": "SM_tea_table_long_L0",
+      "pos": [
+        5.9,
+        0,
+        2.9
+      ],
+      "yaw": 0,
+      "footprint": [
+        1.48,
+        0.88
+      ],
+      "anchor": "tables",
+      "note": "临水桌"
+    },
+    {
+      "asset": "SM_tea_set_L0",
+      "pos": [
+        5.9,
+        0.565,
+        2.9
+      ],
+      "yaw": 0.92,
+      "note": "临水桌 茶具"
+    }
+  ],
+  "lanterns": [],
+  "beams": [],
+  "tableware": [],
+  "anchors": {
+    "tables": [
+      0,
+      0.58,
+      -3.2
+    ],
+    "tea": [
+      -8.5,
+      1.05,
+      -5.75
+    ],
+    "door": [
+      0,
+      3.36,
+      10.15
+    ],
+    "window": [
+      0,
+      0.8,
+      -6.58
+    ]
+  },
+  "anchorStand": {
+    "tables": [
+      0,
+      -1.15
+    ],
+    "tea": [
+      -8.5,
+      -3.75
+    ],
+    "door": [
+      0,
+      8
+    ],
+    "window": [
+      0,
+      -5.05
+    ]
+  },
+  "extraAssets": [
+    "SM_story_candlestick_L0",
+    "SM_story_bell_clapper_L0",
+    "SM_story_pine_cone_L0"
+  ]
+}

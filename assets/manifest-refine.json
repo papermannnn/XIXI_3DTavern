@@ -1,0 +1,1369 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender",
+  "scene_id": "refine_kit",
+  "assets": [
+    {
+      "asset_key": "SM_hall_column_L0",
+      "file": "gltf/SM_hall_column_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.48,
+        4.47,
+        0.72
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone",
+        "M_lacquer",
+        "M_brass",
+        "M_dark",
+        "M_wood"
+      ],
+      "triangles": 332,
+      "vertices": 184,
+      "note": "朱漆立柱与石础 4.4m"
+    },
+    {
+      "asset_key": "SM_hall_entry_beam_L0",
+      "file": "gltf/SM_hall_entry_beam_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        10.8,
+        0.9,
+        0.5575
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_brass_dark",
+        "M_wood",
+        "M_lacquer",
+        "M_gold"
+      ],
+      "triangles": 632,
+      "vertices": 352,
+      "note": "入口横梁+匾额（局部顶=0）"
+    },
+    {
+      "asset_key": "SM_hall_bar_canopy_L0",
+      "file": "gltf/SM_hall_bar_canopy_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        8.8,
+        3.1736,
+        1.55
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood",
+        "M_iron",
+        "M_glow_amber",
+        "M_cinnabar"
+      ],
+      "triangles": 804,
+      "vertices": 450,
+      "note": "吧台雨棚+三盏吊灯（局部顶=0）"
+    },
+    {
+      "asset_key": "SM_hall_runner_L0",
+      "file": "gltf/SM_hall_runner_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        3.1,
+        0.0355,
+        7.4
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_indigo_deep",
+        "M_brass_dark",
+        "M_jade_deep"
+      ],
+      "triangles": 96,
+      "vertices": 64,
+      "note": "靛蓝金边地毯 3.1×7.4"
+    },
+    {
+      "asset_key": "SM_hall_banner_L0",
+      "file": "gltf/SM_hall_banner_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.25,
+        3.015,
+        0.105
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_brass",
+        "M_jade_deep",
+        "M_gold"
+      ],
+      "triangles": 288,
+      "vertices": 156,
+      "note": "青绿宗门壁挂（局部顶=0）"
+    },
+    {
+      "asset_key": "SM_hall_kettle_bench_L0",
+      "file": "gltf/SM_hall_kettle_bench_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.0,
+        0.87,
+        0.62
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_wood_light",
+        "M_iron",
+        "M_brass",
+        "M_terracotta",
+        "M_cinnabar",
+        "M_paper"
+      ],
+      "triangles": 558,
+      "vertices": 301,
+      "note": "炉边温酒案+铁壶"
+    },
+    {
+      "asset_key": "SM_hall_firewood_L0",
+      "file": "gltf/SM_hall_firewood_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.595,
+        0.747,
+        0.88
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_wood_light",
+        "M_dark"
+      ],
+      "triangles": 520,
+      "vertices": 300,
+      "note": "炉边柴堆"
+    },
+    {
+      "asset_key": "SM_floor_tea_L0",
+      "file": "gltf/SM_floor_tea_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        27.6,
+        0.2225,
+        19.8
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_earth_dark",
+        "M_earth",
+        "M_moss_dark",
+        "M_stone",
+        "M_paper_warm"
+      ],
+      "triangles": 1176,
+      "vertices": 784,
+      "note": "茶舍青石/木砖地面 27.6×19.8"
+    },
+    {
+      "asset_key": "SM_tea_house_shell_L0",
+      "file": "gltf/SM_tea_house_shell_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        26.2729,
+        7.1902,
+        19.2
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_plaster",
+        "M_wood",
+        "M_dark",
+        "M_stone",
+        "M_paper_cool",
+        "M_tile_teal",
+        "M_tile_dark",
+        "M_brass_dark"
+      ],
+      "triangles": 5508,
+      "vertices": 3240,
+      "note": "云梦茶寮木构屋架+纸窗+大观景窗"
+    },
+    {
+      "asset_key": "SM_tea_backdrop_L0",
+      "file": "gltf/SM_tea_backdrop_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        12.8,
+        3.98,
+        0.95
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_cloud_shade",
+        "M_jade_soft",
+        "M_jade_deep",
+        "M_cloud",
+        "M_glow_amber",
+        "M_earth_dark",
+        "M_moss_dark"
+      ],
+      "triangles": 372,
+      "vertices": 226,
+      "note": "青绿山水剪影窗景 12×4"
+    },
+    {
+      "asset_key": "SM_tea_front_scene_L0",
+      "file": "gltf/SM_tea_front_scene_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        32.0,
+        5.014,
+        8.4
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_earth",
+        "M_stone",
+        "M_wet_stone",
+        "M_paper_warm2",
+        "M_moss_dark",
+        "M_moss",
+        "M_earth_dark",
+        "M_jade_deep",
+        "M_cloud_shade",
+        "M_jade_soft",
+        "M_cloud",
+        "M_glow_amber"
+      ],
+      "triangles": 1844,
+      "vertices": 1094,
+      "note": "茶寮门外庭院远景：石槛/前院/石灯/远山"
+    },
+    {
+      "asset_key": "SM_tea_moon_window_L0",
+      "file": "gltf/SM_tea_moon_window_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        3.12,
+        3.12,
+        0.16
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_brass_dark"
+      ],
+      "triangles": 464,
+      "vertices": 248,
+      "note": "月洞窗框 Ø3.1"
+    },
+    {
+      "asset_key": "SM_tea_window_bench_L0",
+      "file": "gltf/SM_tea_window_bench_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        3.6,
+        1.29,
+        0.78
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood",
+        "M_jade_deep",
+        "M_paper_cool",
+        "M_cinnabar",
+        "M_paper_warm2",
+        "M_jade",
+        "M_paper",
+        "M_ink"
+      ],
+      "triangles": 762,
+      "vertices": 417,
+      "note": "临窗茶榻+话本+茶具"
+    },
+    {
+      "asset_key": "SM_tea_counter_L0",
+      "file": "gltf/SM_tea_counter_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        3.55,
+        2.365,
+        1.16
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_jade_deep",
+        "M_brass_dark",
+        "M_plaster",
+        "M_jade",
+        "M_terracotta",
+        "M_paper_warm",
+        "M_bronze",
+        "M_iron",
+        "M_ember",
+        "M_paper",
+        "M_lacquer",
+        "M_gold"
+      ],
+      "triangles": 2122,
+      "vertices": 1155,
+      "note": "茶博士柜台+茶罐墙+铜壶"
+    },
+    {
+      "asset_key": "SM_tea_rill_basin_L0",
+      "file": "gltf/SM_tea_rill_basin_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        2.4696,
+        0.46,
+        9.32
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wet_stone",
+        "M_stone_dark",
+        "M_stone",
+        "M_moss",
+        "M_jade",
+        "M_moss_dark",
+        "M_paper_cool"
+      ],
+      "triangles": 1708,
+      "vertices": 936,
+      "note": "临水茶席水渠石沿 2.1×9.2"
+    },
+    {
+      "asset_key": "SM_tea_table_round_L0",
+      "file": "gltf/SM_tea_table_round_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.2237,
+        0.58,
+        1.2237
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_jade_deep",
+        "M_wood_light",
+        "M_dark"
+      ],
+      "triangles": 432,
+      "vertices": 232,
+      "note": "圆形矮茶桌 Ø1.2 高0.55"
+    },
+    {
+      "asset_key": "SM_tea_table_long_L0",
+      "file": "gltf/SM_tea_table_long_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.38,
+        0.5725,
+        0.84
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_jade_deep",
+        "M_dark"
+      ],
+      "triangles": 364,
+      "vertices": 200,
+      "note": "长条茶桌 1.38×0.8 高0.55"
+    },
+    {
+      "asset_key": "SM_tea_screen_jade_L0",
+      "file": "gltf/SM_tea_screen_jade_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        2.6171,
+        2.45,
+        0.1755
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood",
+        "M_paper_cool",
+        "M_jade_soft",
+        "M_brass_dark"
+      ],
+      "triangles": 1116,
+      "vertices": 624,
+      "note": "青绿三扇茶屏 2.6×2.45"
+    },
+    {
+      "asset_key": "SM_tea_lantern_L0",
+      "file": "gltf/SM_tea_lantern_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.4,
+        1.03,
+        0.4
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_iron",
+        "M_glow_amber",
+        "M_dark",
+        "M_cinnabar"
+      ],
+      "triangles": 152,
+      "vertices": 86,
+      "note": "纸灯笼（局部顶=0）"
+    },
+    {
+      "asset_key": "SM_tea_blind_L0",
+      "file": "gltf/SM_tea_blind_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        2.85,
+        1.725,
+        0.0855
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_straw",
+        "M_wood_light",
+        "M_jade_deep"
+      ],
+      "triangles": 560,
+      "vertices": 310,
+      "note": "竹帘 2.7×1.7（局部顶=0）"
+    },
+    {
+      "asset_key": "SM_cushion_jade_L0",
+      "file": "gltf/SM_cushion_jade_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.5,
+        0.12,
+        0.4875
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_jade_soft",
+        "M_straw"
+      ],
+      "triangles": 244,
+      "vertices": 126,
+      "note": "青玉蒲团 Ø0.5"
+    },
+    {
+      "asset_key": "SM_cushion_gold_L0",
+      "file": "gltf/SM_cushion_gold_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.5,
+        0.12,
+        0.4875
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_paper_warm2",
+        "M_brass_dark"
+      ],
+      "triangles": 244,
+      "vertices": 126,
+      "note": "暖金蒲团 Ø0.5"
+    },
+    {
+      "asset_key": "SM_tea_gate_L0",
+      "file": "gltf/SM_tea_gate_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        6.45,
+        4.105,
+        1.005
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_stone",
+        "M_wood",
+        "M_tile_teal",
+        "M_tile_dark",
+        "M_lacquer",
+        "M_gold",
+        "M_iron",
+        "M_glow_amber",
+        "M_cinnabar"
+      ],
+      "triangles": 1024,
+      "vertices": 572,
+      "note": "茶寮入口门楼"
+    },
+    {
+      "asset_key": "SM_tea_rug_L0",
+      "file": "gltf/SM_tea_rug_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        2.95,
+        0.0365,
+        2.94
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_jade_deep",
+        "M_paper_warm",
+        "M_jade_soft"
+      ],
+      "triangles": 72,
+      "vertices": 48,
+      "note": "茶席地毯 2.85×2.85"
+    },
+    {
+      "asset_key": "SM_tea_lotus_L0",
+      "file": "gltf/SM_tea_lotus_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.9239,
+        0.2711,
+        0.7039
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_jade",
+        "M_paper_cool",
+        "M_glow_amber"
+      ],
+      "triangles": 564,
+      "vertices": 302,
+      "note": "水渠睡莲小景"
+    },
+    {
+      "asset_key": "SM_floor_spring_L0",
+      "file": "gltf/SM_floor_spring_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        27.6,
+        0.223,
+        19.8
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_rock_blue",
+        "M_moss_dark",
+        "M_wet_stone",
+        "M_stone"
+      ],
+      "triangles": 1136,
+      "vertices": 752,
+      "note": "灵泉湿石地面 27.6×19.8"
+    },
+    {
+      "asset_key": "SM_spring_cliff_shell_L0",
+      "file": "gltf/SM_spring_cliff_shell_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        27.8387,
+        9.0216,
+        18.6076
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_rock_blue",
+        "M_stone_dark",
+        "M_rock_light",
+        "M_moss_dark",
+        "M_moss",
+        "M_jade_soft"
+      ],
+      "triangles": 2924,
+      "vertices": 1614,
+      "note": "雾中灵泉崖壁围合+天然拱门"
+    },
+    {
+      "asset_key": "SM_spring_far_peaks_L0",
+      "file": "gltf/SM_spring_far_peaks_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        15.0,
+        5.6,
+        0.88
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_rock_blue",
+        "M_jade_deep",
+        "M_moss_dark",
+        "M_cloud"
+      ],
+      "triangles": 156,
+      "vertices": 90,
+      "note": "拱门外青绿远山剪影"
+    },
+    {
+      "asset_key": "SM_spring_entry_rock_L0",
+      "file": "gltf/SM_spring_entry_rock_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.7545,
+        2.944,
+        1.2413
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_rock_blue",
+        "M_rock_light",
+        "M_stone_dark",
+        "M_moss",
+        "M_jade_deep",
+        "M_jade_soft"
+      ],
+      "triangles": 236,
+      "vertices": 142,
+      "note": "入口苔石+竹叶 1.4×2.8"
+    },
+    {
+      "asset_key": "SM_spring_stone_lantern_L0",
+      "file": "gltf/SM_spring_stone_lantern_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.86,
+        2.16,
+        0.9136
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone",
+        "M_glow_amber",
+        "M_brass_dark",
+        "M_moss_dark"
+      ],
+      "triangles": 384,
+      "vertices": 226,
+      "note": "石灯 0.86×2.1 暖芯"
+    },
+    {
+      "asset_key": "SM_spring_rest_L0",
+      "file": "gltf/SM_spring_rest_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        2.8,
+        1.16,
+        0.78
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_jade_deep",
+        "M_stone_dark",
+        "M_jade_soft",
+        "M_paper_cool",
+        "M_paper_warm2",
+        "M_cloud",
+        "M_dark",
+        "M_jade",
+        "M_paper"
+      ],
+      "triangles": 720,
+      "vertices": 390,
+      "note": "泉边休息榻+叠巾+茶具"
+    },
+    {
+      "asset_key": "SM_spring_gate_L0",
+      "file": "gltf/SM_spring_gate_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        6.9,
+        4.35,
+        1.13
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone",
+        "M_wood",
+        "M_dark",
+        "M_tile_teal",
+        "M_tile_dark",
+        "M_lacquer",
+        "M_gold",
+        "M_iron",
+        "M_glow_amber",
+        "M_cinnabar"
+      ],
+      "triangles": 1112,
+      "vertices": 620,
+      "note": "灵泉入口石灯门楼"
+    },
+    {
+      "asset_key": "SM_cushion_spring_L0",
+      "file": "gltf/SM_cushion_spring_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.5,
+        0.12,
+        0.4875
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_jade_soft",
+        "M_brass_dark"
+      ],
+      "triangles": 244,
+      "vertices": 126,
+      "note": "青玉蒲团 Ø0.5"
+    },
+    {
+      "asset_key": "SM_cushion_cream_L0",
+      "file": "gltf/SM_cushion_cream_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.5,
+        0.12,
+        0.4875
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_paper_cool",
+        "M_straw"
+      ],
+      "triangles": 244,
+      "vertices": 126,
+      "note": "月白蒲团 Ø0.5"
+    },
+    {
+      "asset_key": "SM_floor_dorm_L0",
+      "file": "gltf/SM_floor_dorm_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        27.6,
+        0.2125,
+        19.8
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_earth_dark",
+        "M_rock_blue",
+        "M_stone"
+      ],
+      "triangles": 1140,
+      "vertices": 760,
+      "note": "洞廊青灰岩石地面 27.6×19.8"
+    },
+    {
+      "asset_key": "SM_dorm_corridor_shell_L0",
+      "file": "gltf/SM_dorm_corridor_shell_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        14.46,
+        3.83,
+        17.3005
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_rock_blue",
+        "M_dark",
+        "M_stone",
+        "M_stone_dark",
+        "M_rock_light",
+        "M_wood",
+        "M_lacquer",
+        "M_gold"
+      ],
+      "triangles": 4468,
+      "vertices": 2592,
+      "note": "山腹洞廊：12 门洞+隔墙+岩顶"
+    },
+    {
+      "asset_key": "SM_dorm_end_L0",
+      "file": "gltf/SM_dorm_end_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        4.4548,
+        4.2639,
+        0.4784
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_rock_blue",
+        "M_dark",
+        "M_brass_dark",
+        "M_stone_dark",
+        "M_rock_light"
+      ],
+      "triangles": 796,
+      "vertices": 412,
+      "note": "尽头月洞端墙 Ø2.7"
+    },
+    {
+      "asset_key": "SM_dorm_curtain_indigo_L0",
+      "file": "gltf/SM_dorm_curtain_indigo_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.585,
+        2.2241,
+        0.1725
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_indigo",
+        "M_brass_dark",
+        "M_brass",
+        "M_paper_warm2",
+        "M_gold"
+      ],
+      "triangles": 1348,
+      "vertices": 742,
+      "note": "洞室束帘·靛蓝"
+    },
+    {
+      "asset_key": "SM_dorm_curtain_teal_L0",
+      "file": "gltf/SM_dorm_curtain_teal_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.585,
+        2.2241,
+        0.1725
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_jade_deep",
+        "M_brass_dark",
+        "M_brass",
+        "M_paper_warm2",
+        "M_gold"
+      ],
+      "triangles": 1348,
+      "vertices": 742,
+      "note": "洞室束帘·青绿"
+    },
+    {
+      "asset_key": "SM_dorm_curtain_cloth_L0",
+      "file": "gltf/SM_dorm_curtain_cloth_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.585,
+        2.2241,
+        0.1725
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_cloth",
+        "M_brass_dark",
+        "M_brass",
+        "M_paper_warm2",
+        "M_gold"
+      ],
+      "triangles": 1348,
+      "vertices": 742,
+      "note": "洞室束帘·朱褐"
+    },
+    {
+      "asset_key": "SM_dorm_doorplate_L0",
+      "file": "gltf/SM_dorm_doorplate_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.72,
+        0.385,
+        0.1375
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_lacquer",
+        "M_brass_dark",
+        "M_gold",
+        "M_dark"
+      ],
+      "triangles": 300,
+      "vertices": 168,
+      "note": "洞室门牌 0.72×0.39"
+    },
+    {
+      "asset_key": "SM_dorm_niche_L0",
+      "file": "gltf/SM_dorm_niche_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.005,
+        1.405,
+        0.34
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_paper_warm2",
+        "M_wood",
+        "M_brass_dark",
+        "M_glow_amber",
+        "M_paper",
+        "M_jade",
+        "M_paper_cool",
+        "M_cinnabar"
+      ],
+      "triangles": 456,
+      "vertices": 256,
+      "note": "洞室壁龛+暖灯+卷轴"
+    },
+    {
+      "asset_key": "SM_dorm_lantern_L0",
+      "file": "gltf/SM_dorm_lantern_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.328,
+        0.8446,
+        0.328
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_iron",
+        "M_glow_amber",
+        "M_brass_dark",
+        "M_cinnabar"
+      ],
+      "triangles": 152,
+      "vertices": 86,
+      "note": "洞廊小吊灯（局部顶=0）"
+    },
+    {
+      "asset_key": "SM_dorm_sleeper_L0",
+      "file": "gltf/SM_dorm_sleeper_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.315,
+        0.355,
+        0.66
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_paper_warm",
+        "M_ink",
+        "M_indigo_deep",
+        "M_indigo",
+        "M_paper_cool"
+      ],
+      "triangles": 332,
+      "vertices": 180,
+      "note": "静卧剪影+被褥 1.5×0.36×0.7"
+    },
+    {
+      "asset_key": "SM_dorm_shoes_L0",
+      "file": "gltf/SM_dorm_shoes_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.5199,
+        0.15,
+        0.3913
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_straw",
+        "M_indigo",
+        "M_paper_cool"
+      ],
+      "triangles": 264,
+      "vertices": 144,
+      "note": "床前布履一对"
+    },
+    {
+      "asset_key": "SM_dorm_rug_L0",
+      "file": "gltf/SM_dorm_rug_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        2.55,
+        0.04,
+        16.1889
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_indigo_deep",
+        "M_brass_dark",
+        "M_jade_deep",
+        "M_paper_warm2"
+      ],
+      "triangles": 180,
+      "vertices": 120,
+      "note": "洞廊长毯 2.55×15.6"
+    },
+    {
+      "asset_key": "SM_floor_school_L0",
+      "file": "gltf/SM_floor_school_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        27.6,
+        0.2225,
+        19.8
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_earth_dark",
+        "M_wood",
+        "M_wood_light",
+        "M_indigo_deep",
+        "M_brass_dark"
+      ],
+      "triangles": 1104,
+      "vertices": 736,
+      "note": "百艺阁温木地面 27.6×19.8"
+    },
+    {
+      "asset_key": "SM_artisans_shell_L0",
+      "file": "gltf/SM_artisans_shell_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        26.2696,
+        6.6197,
+        19.2
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_plaster",
+        "M_wood",
+        "M_dark",
+        "M_stone",
+        "M_paper_warm2",
+        "M_tile_dark",
+        "M_tile_teal",
+        "M_brass_dark",
+        "M_glow_amber"
+      ],
+      "triangles": 5000,
+      "vertices": 2944,
+      "note": "百艺工坊梁架+纸窗+后墙高窗"
+    },
+    {
+      "asset_key": "SM_artisan_rack_L0",
+      "file": "gltf/SM_artisan_rack_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        4.84,
+        3.19,
+        0.6825
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_earth_dark",
+        "M_dark",
+        "M_wood",
+        "M_cinnabar",
+        "M_jade_soft",
+        "M_brass",
+        "M_paper",
+        "M_terracotta",
+        "M_indigo",
+        "M_paper_warm2",
+        "M_jade_deep",
+        "M_jade",
+        "M_wood_light",
+        "M_earth",
+        "M_lacquer",
+        "M_gold"
+      ],
+      "triangles": 3112,
+      "vertices": 1732,
+      "note": "后场料架 4.8×3.0"
+    },
+    {
+      "asset_key": "SM_artisan_showcase_L0",
+      "file": "gltf/SM_artisan_showcase_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        2.16,
+        2.12,
+        0.705
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood",
+        "M_wood_light",
+        "M_lacquer",
+        "M_bronze",
+        "M_jade_soft",
+        "M_paper",
+        "M_paper_cool",
+        "M_cinnabar",
+        "M_jade_deep",
+        "M_indigo",
+        "M_paper_warm2"
+      ],
+      "triangles": 1078,
+      "vertices": 587,
+      "note": "完成品陈列柜 2.0×2.1"
+    },
+    {
+      "asset_key": "SM_artisan_partition_L0",
+      "file": "gltf/SM_artisan_partition_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        2.32,
+        1.75,
+        0.2275
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_indigo",
+        "M_dark",
+        "M_wood",
+        "M_brass_dark",
+        "M_indigo_deep",
+        "M_brass"
+      ],
+      "triangles": 472,
+      "vertices": 260,
+      "note": "靛蓝布面隔断 2.3×1.8"
+    },
+    {
+      "asset_key": "SM_artisan_lamp_L0",
+      "file": "gltf/SM_artisan_lamp_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        0.58,
+        1.01,
+        0.58
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_iron",
+        "M_brass_dark",
+        "M_brass",
+        "M_glow_amber",
+        "M_cinnabar"
+      ],
+      "triangles": 180,
+      "vertices": 102,
+      "note": "黄铜工坊吊灯（局部顶=0）"
+    },
+    {
+      "asset_key": "SM_artisan_gate_L0",
+      "file": "gltf/SM_artisan_gate_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        5.9,
+        3.99,
+        1.015
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_stone",
+        "M_wood",
+        "M_brass",
+        "M_tile_dark",
+        "M_lacquer",
+        "M_gold",
+        "M_iron",
+        "M_glow_amber",
+        "M_brass_dark",
+        "M_cinnabar"
+      ],
+      "triangles": 1036,
+      "vertices": 580,
+      "note": "百艺阁入口门楼"
+    },
+    {
+      "asset_key": "SM_work_forge_L0",
+      "file": "gltf/SM_work_forge_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.335,
+        2.615,
+        0.66
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood",
+        "M_wood_light",
+        "M_iron",
+        "M_glow_red",
+        "M_brass",
+        "M_gold"
+      ],
+      "triangles": 950,
+      "vertices": 519,
+      "note": "工位·铸器：小炉/铁砧/锤"
+    },
+    {
+      "asset_key": "SM_work_talisman_L0",
+      "file": "gltf/SM_work_talisman_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.2,
+        1.54,
+        0.6
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_wood_light",
+        "M_paper_warm2",
+        "M_cinnabar",
+        "M_ink",
+        "M_jade_deep",
+        "M_paper"
+      ],
+      "triangles": 998,
+      "vertices": 571,
+      "note": "工位·符篆：符架/朱砂/笔"
+    },
+    {
+      "asset_key": "SM_work_painting_L0",
+      "file": "gltf/SM_work_painting_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.2,
+        1.7534,
+        0.6
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_wood_light",
+        "M_paper_cool",
+        "M_jade_soft",
+        "M_jade_deep",
+        "M_cinnabar",
+        "M_paper_warm2",
+        "M_jade"
+      ],
+      "triangles": 948,
+      "vertices": 524,
+      "note": "工位·丹青：画架/山水/颜料"
+    },
+    {
+      "asset_key": "SM_work_loom_L0",
+      "file": "gltf/SM_work_loom_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.28,
+        1.7425,
+        0.7612
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_wood_light",
+        "M_paper_warm2",
+        "M_indigo",
+        "M_paper_cool",
+        "M_cinnabar",
+        "M_jade_soft"
+      ],
+      "triangles": 1052,
+      "vertices": 592,
+      "note": "工位·织造：织机/经线/梭"
+    },
+    {
+      "asset_key": "SM_work_wood_L0",
+      "file": "gltf/SM_work_wood_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.24,
+        1.32,
+        0.6
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood_light",
+        "M_dark",
+        "M_wood",
+        "M_iron",
+        "M_brass_dark",
+        "M_straw"
+      ],
+      "triangles": 1148,
+      "vertices": 630,
+      "note": "工位·木作：台钳/锯/木鸟"
+    },
+    {
+      "asset_key": "SM_work_jade_L0",
+      "file": "gltf/SM_work_jade_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.2403,
+        1.49,
+        0.67
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_dark",
+        "M_wood",
+        "M_wood_light",
+        "M_iron",
+        "M_stone",
+        "M_brass_dark",
+        "M_jade_soft",
+        "M_jade_deep",
+        "M_glow_jade",
+        "M_indigo"
+      ],
+      "triangles": 976,
+      "vertices": 538,
+      "note": "工位·玉雕：磨轮/玉料/玉环"
+    },
+    {
+      "asset_key": "SM_work_music_L0",
+      "file": "gltf/SM_work_music_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.31,
+        1.5225,
+        0.6
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_wood_light",
+        "M_lacquer",
+        "M_paper_warm2",
+        "M_brass",
+        "M_cinnabar",
+        "M_paper",
+        "M_jade_deep"
+      ],
+      "triangles": 1056,
+      "vertices": 596,
+      "note": "工位·琴律：古琴/编钟/音锤"
+    },
+    {
+      "asset_key": "SM_work_incense_L0",
+      "file": "gltf/SM_work_incense_L0.glb",
+      "scene_id": "refine_kit",
+      "size_m": [
+        1.3,
+        1.705,
+        0.6
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_wood",
+        "M_dark",
+        "M_wood_light",
+        "M_bronze",
+        "M_brass",
+        "M_glow_red",
+        "M_cinnabar",
+        "M_jade_deep",
+        "M_brass_dark",
+        "M_paper_warm2",
+        "M_stone",
+        "M_cloud_shade",
+        "M_lacquer"
+      ],
+      "triangles": 1260,
+      "vertices": 696,
+      "note": "工位·香道：铜炉/香盒/挂屏"
+    }
+  ]
+}

@@ -1,0 +1,3205 @@
+{
+  "meta": {
+    "locale": "en",
+    "version": "0.1",
+    "generated_at": "2026-12-18",
+    "generated_by": "tools/i18n/build_glossary.py",
+    "scope": "英文原生实例 v1 核心命名权威（非全量翻译记忆库）",
+    "count": 469,
+    "source": {
+      "tm": "the-backend\\tools\\i18n\\tm.json",
+      "tm_terms": 4027,
+      "entities_scanned": 454,
+      "authored": 83
+    },
+    "by_kind": {
+      "building": 57,
+      "currency": 5,
+      "dungeon": 15,
+      "dungeon_hidden": 34,
+      "faction": 1,
+      "item": 97,
+      "lineage": 4,
+      "loot_profile": 6,
+      "monster": 58,
+      "npc": 3,
+      "place": 41,
+      "rarity_labels": 4,
+      "rarity_loot_labels": 3,
+      "rarity_technique_labels": 4,
+      "realm": 5,
+      "realm_stage_label": 3,
+      "region": 7,
+      "root_affinity": 3,
+      "root_purity": 4,
+      "sign": 8,
+      "spirit_root": 5,
+      "spirit_root_hidden": 4,
+      "technique": 48,
+      "technique_type": 7,
+      "title": 9,
+      "ui": 29,
+      "venue": 3,
+      "world": 1,
+      "world_era": 1
+    },
+    "by_source": {
+      "draft": 67,
+      "tm": 398,
+      "tm-override": 4
+    },
+    "rules": {
+      "language": "US English；xianxia 术语首字母大写（Qi/Dao/Realm）",
+      "naming": "意译优先、人名音译（D7）；同一实体全站同名",
+      "authority": "本文件是英文实例命名的唯一真源；AI 新造名必须查表",
+      "conflict_policy": "tm 冲突时以本文件为准，并在 conflicts 记录原值；旧馆 tm/CONTRACT 不改",
+      "excluded": "物品真解/灵契系列 13 条暂不登记（tm 仍可承担内容翻译）",
+      "signs": "3D 竖幌用短形或图标；最小字号与换行见契约 §7"
+    },
+    "conflicts": [
+      {
+        "zh": "秘境",
+        "tm_or_prev": "Secret Realm",
+        "glossary": "Sanctum",
+        "kind": "ui"
+      },
+      {
+        "zh": "铜钱",
+        "tm_or_prev": "Copper Coin",
+        "glossary": "Copper",
+        "kind": "currency"
+      },
+      {
+        "zh": "妖兽",
+        "tm_or_prev": "Beast",
+        "glossary": "Demonic Beast",
+        "kind": "ui"
+      },
+      {
+        "zh": "丹药",
+        "tm_or_prev": "elixir",
+        "glossary": "Pill",
+        "kind": "ui"
+      }
+    ],
+    "duplicates_across_categories": [
+      {
+        "zh": "酒馆币",
+        "categories": [
+          "currency",
+          "ui"
+        ]
+      },
+      {
+        "zh": "铜钱",
+        "categories": [
+          "currency",
+          "ui"
+        ]
+      },
+      {
+        "zh": "灵石",
+        "categories": [
+          "currency",
+          "ui"
+        ]
+      },
+      {
+        "zh": "凡品",
+        "categories": [
+          "rarity_labels",
+          "rarity_loot_labels"
+        ]
+      },
+      {
+        "zh": "野狼谷",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "山魈洞",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "后山剑崖",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "水脉暗渠",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "万兽谷",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "妖鳞洞",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "兽王领地",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "鹰愁涧",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "坠仙谷",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "碎星原",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "玄古城遗址",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "鼎盛洞天",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "镜湖残殿",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "雷封崖",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "卜骨原",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "乱魔盆地",
+        "categories": [
+          "place",
+          "region"
+        ]
+      },
+      {
+        "zh": "外道据点",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "渊门裂谷",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "蚀碑荒原",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "魔祭坛顶",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "虚无裂隙",
+        "categories": [
+          "dungeon",
+          "place"
+        ]
+      },
+      {
+        "zh": "符箓",
+        "categories": [
+          "technique_type",
+          "ui"
+        ]
+      },
+      {
+        "zh": "阵法",
+        "categories": [
+          "technique_type",
+          "ui"
+        ]
+      },
+      {
+        "zh": "百艺阁",
+        "categories": [
+          "building",
+          "venue"
+        ]
+      },
+      {
+        "zh": "酒馆大堂",
+        "categories": [
+          "building",
+          "venue"
+        ]
+      },
+      {
+        "zh": "灵泉",
+        "categories": [
+          "building",
+          "venue"
+        ]
+      }
+    ],
+    "unregistered_entities": []
+  },
+  "terms": {
+    "万兽山脉": {
+      "en": "Beastmyriad Range",
+      "kind": "region",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "万兽谷": {
+      "en": "Beastmyriad Valley",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "万剑沉渊": {
+      "en": "Abyss of Ten Thousand Swords",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "万木朝宗诀": {
+      "en": "Myriad Woods Homage Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "三昧真火诀": {
+      "en": "Samadhi True Fire Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "上品": {
+      "en": "Superior",
+      "kind": "rarity_loot_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "个人交易市场": {
+      "en": "Personal Market",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "中期": {
+      "en": "Middle",
+      "kind": "realm_stage_label",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "丹井遗泉": {
+      "en": "Remnant Spring of the Elixir Well",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "丹心焚海诀": {
+      "en": "Elixir Heart Sea-Burning Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "丹术": {
+      "en": "Alchemy Art",
+      "kind": "technique_type",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "丹田": {
+      "en": "Dantian",
+      "kind": "ui",
+      "source": "draft",
+      "note": "音译保留；正文首次出现可括注 lower elixir field"
+    },
+    "丹药": {
+      "en": "Pill",
+      "kind": "ui",
+      "source": "tm-override",
+      "note": "tm 为 elixir；UI/物品统一 Pill，长文可用 elixir"
+    },
+    "乘息养风诀": {
+      "en": "Breath-Riding Wind Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "乙木长青诀": {
+      "en": "Woodvine Evergreen Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "九幽阴蛟": {
+      "en": "Nine Abysses Yin Serpent",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "九霄雷音阵": {
+      "en": "Nine Heavens Thunder Sound Formation",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "乱葬古钟": {
+      "en": "Massgrave Bell",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "乱葬盆地": {
+      "en": "Massgrave Basin",
+      "kind": "place",
+      "source": "draft",
+      "note": "由『黑风岭·乱葬盆地』拆出"
+    },
+    "乱魔盆地": {
+      "en": "Chaoscult Basin",
+      "kind": "region",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "place"
+      ]
+    },
+    "乱魔盆地·裂隙边缘": {
+      "en": "Chaoscult Basin · Rift's Edge",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "乱魔血鸦": {
+      "en": "Chaoscult Blood Crow",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "云梦泽": {
+      "en": "Clouddream Marsh",
+      "kind": "place",
+      "source": "draft",
+      "note": "由区域名『云梦泽水系』拆出"
+    },
+    "云梦泽·莲花荡": {
+      "en": "Clouddream Marsh · Lotus Shallows",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "云梦泽水系": {
+      "en": "Clouddream Marsh Waters",
+      "kind": "region",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "云梦茶舍": {
+      "en": "Clouddream Teahouse",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "云铃灵鹿": {
+      "en": "Cloudbell Spirit Deer",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "云阶蛾": {
+      "en": "Cloudstep Moth",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "五行遁形术": {
+      "en": "Five Elements Evasion",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "五雷敕令": {
+      "en": "Five Thunder Edict",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "仙品": {
+      "en": "Immortal",
+      "kind": "rarity_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "仙阶": {
+      "en": "Immortal Grade",
+      "kind": "rarity_technique_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "任务栏": {
+      "en": "Task Board",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "伐木林": {
+      "en": "Lumber Yard",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "体修": {
+      "en": "Body Cultivation",
+      "kind": "technique_type",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "保险局": {
+      "en": "Insurance Office",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "信使快递": {
+      "en": "Courier",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "修为": {
+      "en": "Cultivation",
+      "kind": "ui",
+      "source": "draft",
+      "note": "进度条 Cultivation progress"
+    },
+    "元婴": {
+      "en": "Nascent Soul",
+      "kind": "realm",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "入门吐纳诀": {
+      "en": "Novice Breathing Art",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "兽王血晶": {
+      "en": "Beastking Blood Crystal",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "兽王近卫": {
+      "en": "Beastking's Guard",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "兽王领地": {
+      "en": "Beastking's Domain",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "兽界图卷": {
+      "en": "Beast Realm Scroll",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "兽皮轻甲": {
+      "en": "Beasthide Light Armor",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "军需店": {
+      "en": "Armory",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "冰": {
+      "en": "Ice",
+      "kind": "spirit_root_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "净邪咒": {
+      "en": "Evil-Cleansing Charm",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "凉脉丹": {
+      "en": "Meridian-Cooling Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "凝真": {
+      "en": "Condensed Truth",
+      "kind": "root_purity",
+      "source": "draft",
+      "note": "纯度 2/4；凝真=凝练真元"
+    },
+    "凝神丹": {
+      "en": "Focus Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "凝霜守阙诀": {
+      "en": "Frost Condensing Ward Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "凡俗三镇": {
+      "en": "Three Mortal Towns",
+      "kind": "region",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "凡俗聚落": {
+      "en": "Mortal Settlement",
+      "kind": "loot_profile",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "凡品": {
+      "en": "Common",
+      "kind": "rarity_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "rarity_loot_labels"
+      ]
+    },
+    "凡阶": {
+      "en": "Mortal Grade",
+      "kind": "rarity_technique_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "出发": {
+      "en": "Set Out",
+      "kind": "ui",
+      "source": "draft",
+      "note": "按钮 Set out；名词 departure"
+    },
+    "初期": {
+      "en": "Early",
+      "kind": "realm_stage_label",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "初觉": {
+      "en": "First Awakening",
+      "kind": "root_purity",
+      "source": "draft",
+      "note": "灵根纯度 1/4；旧馆无 tm"
+    },
+    "剑崖埋剑冢": {
+      "en": "Sword-Burial Mound of Sword Cliff",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "剑崖风灵": {
+      "en": "Sword Cliff Wind Spirit",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "剑意残笺": {
+      "en": "Fragment of Sword-Intent Notes",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "剑意灵雀": {
+      "en": "Sword-Intent Sparrow",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "剑诀": {
+      "en": "Sword Art",
+      "kind": "technique_type",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "功法": {
+      "en": "Technique",
+      "kind": "ui",
+      "source": "tm",
+      "note": "功法类型见 technique_type；心法 Heart Method"
+    },
+    "化浊丹": {
+      "en": "Turbidity-Clearing Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "化神": {
+      "en": "Spirit Transformation",
+      "kind": "realm",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "医院": {
+      "en": "Hospital",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "千岛水猿": {
+      "en": "Thousand Isles Water Ape",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "千岛湖": {
+      "en": "Thousand Isles Lake",
+      "kind": "place",
+      "source": "draft",
+      "note": "由『千岛湖·水府遗迹』拆出"
+    },
+    "千岛湖·水府遗迹": {
+      "en": "Thousand Isles Lake · Water Palace Ruins",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "卜骨原": {
+      "en": "Oraclebone Plain",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "卜骨巫祝": {
+      "en": "Oraclebone Shaman",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "却湿丹": {
+      "en": "Dampness-Repelling Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "却阴丸": {
+      "en": "Yin-Repelling Bolus",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "厚土护身": {
+      "en": "Deep Earth Ward",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "双影匕": {
+      "en": "Twin Shadow Daggers",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "古修玉简": {
+      "en": "Ancient Cultivator Jade Slip",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "古修遗墟": {
+      "en": "Ancient Cultivator Ruins",
+      "kind": "loot_profile",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "古修遗迹带": {
+      "en": "Ancient Cultivator Ruins Belt",
+      "kind": "region",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "古城阵图": {
+      "en": "Ancient City Formation Chart",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "古阵残灵": {
+      "en": "Ancient Formation Remnant Spirit",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "同行者": {
+      "en": "Wayfarer",
+      "kind": "ui",
+      "source": "draft",
+      "note": "复数 Wayfarers；系统名 Wayfarers"
+    },
+    "名帖": {
+      "en": "Calling Card",
+      "kind": "ui",
+      "source": "draft",
+      "note": "UI 已用 Calling card；复数 Calling cards"
+    },
+    "后土承天阵": {
+      "en": "Earth Mother Heaven-Bearing Formation",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "后山剑崖": {
+      "en": "Sword Cliff of the Back Mountain",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "后期": {
+      "en": "Late",
+      "kind": "realm_stage_label",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "后院猪圈": {
+      "en": "Backyard Pigsty",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "听曲阁": {
+      "en": "Music Pavilion",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "告示板": {
+      "en": "Notice Board",
+      "kind": "ui",
+      "source": "draft",
+      "note": "按钮文案 Notice board；3D 木牌用 Board"
+    },
+    "噬灵微尘": {
+      "en": "Spirit-Devouring Mote",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "回春丹": {
+      "en": "Rejuvenation Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "回春术": {
+      "en": "Rejuvenation Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "回春露": {
+      "en": "Rejuvenation Dew",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "困灵阵": {
+      "en": "Spirit-Trapping Formation",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "圆木盾": {
+      "en": "Round Wooden Shield",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "土": {
+      "en": "Earth",
+      "kind": "spirit_root",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "地契拓卷": {
+      "en": "Rubbing of a Land Deed",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "地脉石龙": {
+      "en": "Leyline Stone Dragon",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "坊市": {
+      "en": "Market",
+      "kind": "venue",
+      "source": "draft",
+      "note": "场景短标签 Market；地块一律 plot"
+    },
+    "坊市残志": {
+      "en": "Fragmentary Market Annals",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "坠仙剑傀": {
+      "en": "Fallen Immortal Sword Puppet",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "坠仙星核": {
+      "en": "Fallen Immortal's Star Core",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "坠仙谷": {
+      "en": "Fallen Immortal Vale",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "埋名碑录": {
+      "en": "Records of Buried Names",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "基础炼丹": {
+      "en": "Basic Alchemy",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "境界": {
+      "en": "Realm",
+      "kind": "ui",
+      "source": "tm",
+      "note": "Qi Refining / Foundation Establishment / Golden Core / Nascent Soul / Spirit Transformation"
+    },
+    "壮骨丹": {
+      "en": "Bone-Strengthening Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "外域裂隙": {
+      "en": "Outer-Realm Rift",
+      "kind": "loot_profile",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "外道尸傀": {
+      "en": "Heretic Corpse Puppet",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "外道据点": {
+      "en": "Heretic Outpost",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "外门坊市": {
+      "en": "Outer Sect Market",
+      "kind": "place",
+      "source": "draft",
+      "note": "宗门线；v1 不暴露"
+    },
+    "夜行轻衣": {
+      "en": "Nightstrider Light Robe",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "夜间睡岗": {
+      "en": "Night Watch Nap",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "天机织机": {
+      "en": "Heaven's Loom",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "天罡镇煞阵": {
+      "en": "Heavenly Dipper Suppression Formation",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "太白裂岳诀": {
+      "en": "Venus Mountain-Splitting Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "妖兽": {
+      "en": "Demonic Beast",
+      "kind": "ui",
+      "source": "tm-override",
+      "note": "tm 单词条 Beast；正文统一 Demonic Beast，复合名保留 Beast（Beastking）"
+    },
+    "妖兽巢穴": {
+      "en": "Beast Lair",
+      "kind": "loot_profile",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "妖鳞洞": {
+      "en": "Demonscale Cave",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "委托": {
+      "en": "Commission",
+      "kind": "ui",
+      "source": "draft",
+      "note": "复数 Commissions；接单 take a commission"
+    },
+    "嬗变祭坛": {
+      "en": "Transmutation Altar",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "宗门地界": {
+      "en": "Sect Territory",
+      "kind": "loot_profile",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "宗门贡献": {
+      "en": "Sect Contribution",
+      "kind": "currency",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "定乱丹": {
+      "en": "Chaos-Calming Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "定息丹": {
+      "en": "Breath-Steadying Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "定意丹": {
+      "en": "Will-Focusing Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "宝品": {
+      "en": "Treasure",
+      "kind": "rarity_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "宝阶": {
+      "en": "Treasure Grade",
+      "kind": "rarity_technique_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "宿舍楼·单人间": {
+      "en": "Dormitory · Single Room",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "宿舍楼·双人间": {
+      "en": "Dormitory · Double Room",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "宿舍楼·四人间": {
+      "en": "Dormitory · Quad Room",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "寒霜护体": {
+      "en": "Frostward",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "寨主衣冠冢": {
+      "en": "Stockade Chief's Cenotaph",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "封雷真诀": {
+      "en": "True Art of Thunder-Sealing",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "小队": {
+      "en": "Party",
+      "kind": "ui",
+      "source": "draft",
+      "note": "队伍 party；队长 party leader"
+    },
+    "山门": {
+      "en": "Sect Gate",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "山魈洞": {
+      "en": "Mandrill Cave",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "山魈王巢": {
+      "en": "Mandrill King's Nest",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "巡界图": {
+      "en": "Realm-Patrol Map",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "巡逻守卫": {
+      "en": "Patrol Guard",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "工": {
+      "en": "Craft",
+      "kind": "sign",
+      "source": "draft",
+      "note": "短形 C 或锤凿图标"
+    },
+    "市": {
+      "en": "Market",
+      "kind": "sign",
+      "source": "draft",
+      "note": "短形 M 或钱串图标"
+    },
+    "幸运大转盘": {
+      "en": "Lucky Wheel",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "幽光入静诀": {
+      "en": "Glimmer Stillness Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "广寒正脉": {
+      "en": "Cold Moon Orthodox Line",
+      "kind": "lineage",
+      "source": "draft",
+      "note": "tm 缺失；广寒沿用 tm 的 Cold Moon（广寒锁霜阵）"
+    },
+    "广寒锁霜阵": {
+      "en": "Cold Moon Frost-Lock Formation",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "开山斧": {
+      "en": "Mountaincleaver Axe",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "引星契": {
+      "en": "Star-Drawing Pact",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "引气诀": {
+      "en": "Qi-Drawing Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "引火瓶": {
+      "en": "Firestarter Flask",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "引灵木杖": {
+      "en": "Spirit-Drawing Wooden Staff",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "引雷养枢诀": {
+      "en": "Thunder-Drawing Pivot Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "御风诀": {
+      "en": "Wind-Riding Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "心法": {
+      "en": "Heart Method",
+      "kind": "technique_type",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "忘名古简": {
+      "en": "Ancient Slip of Forgotten Names",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "急救药囊": {
+      "en": "Emergency Medicine Pouch",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "悟道室": {
+      "en": "Enlightenment Chamber",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "悬阶": {
+      "en": "Hanging Stair",
+      "kind": "place",
+      "source": "draft",
+      "note": "由『悬阶秘境』拆出"
+    },
+    "悬阶守吏": {
+      "en": "Hanging Stair Warden",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "悬阶秘境": {
+      "en": "Hanging Stair Sanctum",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "戏": {
+      "en": "Stage",
+      "kind": "sign",
+      "source": "draft",
+      "note": "短形 S 或面具图标"
+    },
+    "战役议事厅": {
+      "en": "Campaign Hall",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "战报": {
+      "en": "Expedition Report",
+      "kind": "ui",
+      "source": "draft",
+      "note": "短标签 Report；与行记分开"
+    },
+    "打坐": {
+      "en": "Meditation",
+      "kind": "ui",
+      "source": "draft",
+      "note": ""
+    },
+    "扶摇八荒身": {
+      "en": "Soaring Eight Directions Body",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "护身玉符": {
+      "en": "Protective Jade Talisman",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "拾荒散修": {
+      "en": "Scavenging Rogue Cultivator",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "按摩店": {
+      "en": "Massage Parlor",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "掌册人": {
+      "en": "Keeper",
+      "kind": "ui",
+      "source": "draft",
+      "note": "专指坊市掌册人，首字母大写；与宗门执事区分"
+    },
+    "搬运工": {
+      "en": "Porter",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "攀云绳钩": {
+      "en": "Cloudclimbing Rope Hook",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "收购商行": {
+      "en": "Buyback Exchange",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "敛息术": {
+      "en": "Breath-Concealing Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "无冕终庭": {
+      "en": "Court of the Uncrowned",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "无名": {
+      "en": "Unnamed",
+      "kind": "sign",
+      "source": "draft",
+      "note": "shopSign 兜底；竖幌用 ? 或留白牌"
+    },
+    "旧秘境图": {
+      "en": "Map of an Old Sanctum",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "明光术": {
+      "en": "Brightlight Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "星眸枭": {
+      "en": "Star-Eyed Owl",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "星砂瓶": {
+      "en": "Stardust Flask",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "星轨推演法": {
+      "en": "Star-Track Divination Method",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "暗": {
+      "en": "Dark",
+      "kind": "spirit_root_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "月落寒潭": {
+      "en": "Moonfall Cold Pool",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "月见草清息露": {
+      "en": "Evening Primrose Breath-Clearing Dew",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "木": {
+      "en": "Wood",
+      "kind": "spirit_root",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "木灵生机": {
+      "en": "Woodspirit Vitality",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "术法": {
+      "en": "Spellcraft",
+      "kind": "technique_type",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "松影幽径": {
+      "en": "Pine-Shadow Path",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "松根古洞": {
+      "en": "Old Pine-Root Cave",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "松花养气丹": {
+      "en": "Pine Pollen Qi-Nourishing Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "极品": {
+      "en": "Peerless",
+      "kind": "rarity_loot_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "构装工坊": {
+      "en": "Assembly Workshop",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "栈道暗语帖": {
+      "en": "Plank-Road Cipher Notes",
+      "kind": "item",
+      "source": "draft",
+      "note": "12-15 新内容；栈道=Plank Road，暗语=cipher"
+    },
+    "止痛草": {
+      "en": "Painkilling Herb",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "止血绷带": {
+      "en": "Hemostatic Bandage",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "残湖灵": {
+      "en": "Broken Lake Spirit",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "残火晶": {
+      "en": "Ember Crystal",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "残简禁壁": {
+      "en": "Forbidden Wall of Broken Slips",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "残霜晶": {
+      "en": "Frost Shard Crystal",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "毒藤解药丸": {
+      "en": "Poisonvine Antidote Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "水": {
+      "en": "Water",
+      "kind": "spirit_root",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "水府残醪": {
+      "en": "Water Palace Dregs Wine",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "水府灵枢": {
+      "en": "Water Palace's Spirit Pivot",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "水府遗迹": {
+      "en": "Water Palace Ruins",
+      "kind": "place",
+      "source": "draft",
+      "note": "同上"
+    },
+    "水月莲台": {
+      "en": "Water-Moon Lotus Seat",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "水脉暗渠": {
+      "en": "Watervein Conduit",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "水脉泽国": {
+      "en": "Waterland",
+      "kind": "loot_profile",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "水脉灵鳗": {
+      "en": "Watervein Spirit Eel",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "求购": {
+      "en": "Wanted",
+      "kind": "ui",
+      "source": "draft",
+      "note": "市场页签 Wanted；动词 request to buy"
+    },
+    "江湖相师": {
+      "en": "Wandering Diviner",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "沈砚": {
+      "en": "Shen Yan",
+      "kind": "npc",
+      "source": "draft",
+      "note": "人名音译；宗门线，v1 不暴露"
+    },
+    "沧溟潮音咒": {
+      "en": "Deep Sea Tidecall Charm",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "河湾集": {
+      "en": "Riverbend Market",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "河湾集·废弃渡口": {
+      "en": "Riverbend Market · Abandoned Ferry",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "治疗所": {
+      "en": "Healing House",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "沼泽抗瘴丸": {
+      "en": "Swamp Miasma-Resist Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "洗脚店": {
+      "en": "Foot Spa",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "洞天灵露": {
+      "en": "Grotto-Heaven Spirit Dew",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "洞天鹤妖": {
+      "en": "Grotto-Heaven Crane Demon",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "洞底存薯": {
+      "en": "Cave-Bottom Stored Tubers",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "洞府": {
+      "en": "Cave Dwelling",
+      "kind": "venue",
+      "source": "draft",
+      "note": "场景短标签 Dormitory；住宿玩法统一 Cave Dwelling（勿用 Lodging，避开后端 dorm 口径）"
+    },
+    "流云剑式": {
+      "en": "Drifting Cloud Sword Form",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "浊土碎核": {
+      "en": "Turbid Earth Core Shard",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "浊气巨蟒": {
+      "en": "Miasma Python",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "浊炼残篇": {
+      "en": "Fragment of Turbid Refining",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "测灵草图": {
+      "en": "Spirit-Testing Chart",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "涧底遗录": {
+      "en": "Gorge-Bottom Legacy Record",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "清创药膏": {
+      "en": "Wound-Cleansing Salve",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "清心散": {
+      "en": "Heart-Clearing Powder",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "清络露": {
+      "en": "Meridian-Clearing Dew",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "清识丹": {
+      "en": "Sense-Clearing Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "渊门之瞳": {
+      "en": "Eye of the Abyssgate",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "渊门守将": {
+      "en": "Abyssgate General",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "渊门裂谷": {
+      "en": "Abyssgate Rift",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "渡口沉舟": {
+      "en": "Sunken Boat at the Ferry",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "溪河水鬼": {
+      "en": "Stream Water Ghoul",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "溪鱼干": {
+      "en": "Dried Stream Fish",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "潮律阵图": {
+      "en": "Tide-Law Formation Chart",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "火": {
+      "en": "Fire",
+      "kind": "spirit_root",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灰毛野狼": {
+      "en": "Greyfur Wolf",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵兽": {
+      "en": "Spirit Beast",
+      "kind": "ui",
+      "source": "draft",
+      "note": "妖兽见 Demonic Beast"
+    },
+    "灵兽亲和": {
+      "en": "Beast Affinity",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵兽内丹": {
+      "en": "Spirit Beast Core",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵参木魅": {
+      "en": "Ginseng Wood Wraith",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵品": {
+      "en": "Spirit",
+      "kind": "rarity_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵根": {
+      "en": "Spirit Root",
+      "kind": "ui",
+      "source": "draft",
+      "note": "单系 Metal/Wood/Water/Fire/Earth；隐藏系 Thunder/Ice/Wind/Dark"
+    },
+    "灵气": {
+      "en": "Spirit Qi",
+      "kind": "ui",
+      "source": "draft",
+      "note": "简称 Qi；xianxia 术语统一大写（C4）"
+    },
+    "灵气历": {
+      "en": "Spirit Qi Calendar",
+      "kind": "world_era",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵泉": {
+      "en": "Spirit Spring",
+      "kind": "building",
+      "source": "tm",
+      "note": "场景短标签 Spring",
+      "also": [
+        "venue"
+      ]
+    },
+    "灵犀感应术": {
+      "en": "Spirit-Link Sense",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵石": {
+      "en": "Spirit Stone",
+      "kind": "currency",
+      "source": "tm",
+      "note": "货币/材料同形；不要小写 spirit stone",
+      "also": [
+        "ui"
+      ]
+    },
+    "灵石赌坊": {
+      "en": "Spirit Stone Casino",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵羽箭": {
+      "en": "Spirit Feather Arrow",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵膳堂": {
+      "en": "Spirit Dining Hall",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "灵阶": {
+      "en": "Spirit Grade",
+      "kind": "rarity_technique_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "炭窑": {
+      "en": "Charcoal Kiln",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "炼丹": {
+      "en": "Alchemy",
+      "kind": "ui",
+      "source": "draft",
+      "note": "工坊 Alchemy Workshop"
+    },
+    "炼丹炉": {
+      "en": "Pill Furnace",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "炼体房": {
+      "en": "Body Tempering Room",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "炼器": {
+      "en": "Artificing",
+      "kind": "ui",
+      "source": "draft",
+      "note": "动词 craft；工坊 Artificing Workshop"
+    },
+    "炼气": {
+      "en": "Qi Refining",
+      "kind": "realm",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "炼气·中期": {
+      "en": "Qi Refining · Middle",
+      "kind": "title",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "炼气·初期": {
+      "en": "Qi Refining · Early",
+      "kind": "title",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "炼气·后期": {
+      "en": "Qi Refining · Late",
+      "kind": "title",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "炼金工房": {
+      "en": "Alchemy Workshop",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "炼髓果": {
+      "en": "Marrow-Refining Fruit",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "烧伤膏": {
+      "en": "Burn Salve",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "熔炉杂货铺": {
+      "en": "Forge Supply Shop",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "熔铁坊": {
+      "en": "Smeltery",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "狼王旧巢": {
+      "en": "Old Wolfking's Den",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "狼踪短卷": {
+      "en": "Short Scroll of Wolf Tracks",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "猎风短弓": {
+      "en": "Windhunter Shortbow",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "玄冰封幕": {
+      "en": "Mystic Ice Veil",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "玄古城石灵": {
+      "en": "Mystic Ancient City Stone Spirit",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "玄古城遗址": {
+      "en": "Ruins of the Mystic Ancient City",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "玄夜封灵阵": {
+      "en": "Mystic Night Spirit-Seal Formation",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "玄夜遗典": {
+      "en": "Mystic Night Legacy Codex",
+      "kind": "lineage",
+      "source": "draft",
+      "note": "tm 缺失；玄夜沿用 tm 的 Mystic Night（玄夜封灵阵）"
+    },
+    "玄天护体罡气": {
+      "en": "Mystic Heaven Body Ward",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "玄水心法": {
+      "en": "Darkwater Heart Method",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "玄诚子": {
+      "en": "Xuanchengzi",
+      "kind": "npc",
+      "source": "draft",
+      "note": "人名音译（D7）；宗门线，v1 不暴露"
+    },
+    "玄金蜈王": {
+      "en": "Mystic Gold Centipede King",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "玄铁塔盾": {
+      "en": "Dark Iron Tower Shield",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "玄龟盾法": {
+      "en": "Dark Tortoise Shield Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "珍品": {
+      "en": "Rare",
+      "kind": "rarity_loot_labels",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "生肌丹": {
+      "en": "Flesh-Restoring Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "疗伤室": {
+      "en": "Surgery Room",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "疗养所": {
+      "en": "Sanatorium",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "疾风突进": {
+      "en": "Gale Charge",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "白石镇": {
+      "en": "Whitestone Town",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "白石镇·黑松林": {
+      "en": "Whitestone Town · Blackpine Wood",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "百艺阁": {
+      "en": "Hundred Arts Pavilion",
+      "kind": "building",
+      "source": "tm",
+      "note": "场景短标签 Artisans；匾额缩写 Hundred Arts",
+      "also": [
+        "venue"
+      ]
+    },
+    "百草秘圃": {
+      "en": "Secret Hundred-Herbs Plot",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "相冲": {
+      "en": "Clashing",
+      "kind": "root_affinity",
+      "source": "draft",
+      "note": "相性冲突"
+    },
+    "相契": {
+      "en": "Attuned",
+      "kind": "root_affinity",
+      "source": "draft",
+      "note": "灵根与功法相性；UI 可写 Attuned"
+    },
+    "相安": {
+      "en": "Neutral",
+      "kind": "root_affinity",
+      "source": "draft",
+      "note": "相性中性"
+    },
+    "石壳灵龟": {
+      "en": "Stoneshell Spirit Turtle",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "破邪丹": {
+      "en": "Evil-Breaking Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "破阵符": {
+      "en": "Formation-Breaking Talisman",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "碎星原": {
+      "en": "Shatteredstar Plain",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "碎星岩兽": {
+      "en": "Shatteredstar Rock Beast",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "祭坛根须": {
+      "en": "Altar's Root Tendrils",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "祭坛血獒": {
+      "en": "Altar Blood Mastiff",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "秘境": {
+      "en": "Sanctum",
+      "kind": "ui",
+      "source": "tm-override",
+      "note": "tm 独立词条 Secret Realm、复合名多为 Sanctum；新实例统一 Sanctum（旧馆不改）"
+    },
+    "秘境拾荒队": {
+      "en": "Sanctum Scavenger Team",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "秘境收藏馆": {
+      "en": "Sanctum Collection Hall",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "穿云箭诀": {
+      "en": "Cloudpiercer Arrow Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "突破": {
+      "en": "Breakthrough",
+      "kind": "ui",
+      "source": "draft",
+      "note": "动词 break through；名词大写"
+    },
+    "符箓": {
+      "en": "Talisman Art",
+      "kind": "technique_type",
+      "source": "tm",
+      "note": "单张符 talisman；符箓一道 Talisman Art",
+      "also": [
+        "ui"
+      ]
+    },
+    "筑基": {
+      "en": "Foundation Establishment",
+      "kind": "realm",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "筑基·中期": {
+      "en": "Foundation Establishment · Middle",
+      "kind": "title",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "筑基·初期": {
+      "en": "Foundation Establishment · Early",
+      "kind": "title",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "筑基·后期": {
+      "en": "Foundation Establishment · Late",
+      "kind": "title",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "精力": {
+      "en": "Stamina",
+      "kind": "ui",
+      "source": "tm",
+      "note": "tm 精力/体力均译 Stamina；上限 max Stamina"
+    },
+    "素云道袍": {
+      "en": "Plain Cloud Daoist Robe",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "累计贡献": {
+      "en": "Total Contribution",
+      "kind": "currency",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "纯一": {
+      "en": "Pure Unity",
+      "kind": "root_purity",
+      "source": "draft",
+      "note": "纯度 3/4"
+    },
+    "线索追查处": {
+      "en": "Clue Bureau",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "细鳞甲": {
+      "en": "Fine Scale Armor",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "织星台": {
+      "en": "Starweave Terrace",
+      "kind": "place",
+      "source": "draft",
+      "note": "由『织星台遗址』拆出"
+    },
+    "织星台遗址": {
+      "en": "Ruins of the Starweave Terrace",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "织星回廊": {
+      "en": "Starweave Corridor",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "织星石傀": {
+      "en": "Starweave Stone Golem",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "经脉": {
+      "en": "Meridians",
+      "kind": "ui",
+      "source": "draft",
+      "note": ""
+    },
+    "结算": {
+      "en": "Settlement",
+      "kind": "ui",
+      "source": "draft",
+      "note": "动词用 settle；不要写 Settle ment"
+    },
+    "续骨丹": {
+      "en": "Bone-Mending Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "绮罗裁坊": {
+      "en": "Silk & Brocade Atelier",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "缝潮纪": {
+      "en": "Chronicles of Stitched Tides",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "背包": {
+      "en": "Inventory",
+      "kind": "ui",
+      "source": "draft",
+      "note": "UI 页签 Items；数据层 inventory"
+    },
+    "背尸客": {
+      "en": "Corpse-Bearer",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "腐土阴煞": {
+      "en": "Rotsoil Wraith",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "苏问渠": {
+      "en": "Su Wenqu",
+      "kind": "npc",
+      "source": "draft",
+      "note": "人名音译；宗门线，v1 不暴露"
+    },
+    "英灵碑林": {
+      "en": "Memorial Stele Grove",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "茶": {
+      "en": "Tea",
+      "kind": "sign",
+      "source": "tm",
+      "note": "短形 T 或茶盏图标"
+    },
+    "茶舍": {
+      "en": "Tea House",
+      "kind": "venue",
+      "source": "draft",
+      "note": "场景短标签 Tea House；『云梦茶舍』= Clouddream Teahouse"
+    },
+    "荆棘藤盾": {
+      "en": "Thornvine Shield",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "草灵": {
+      "en": "Grass Spirit",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "草药店": {
+      "en": "Herbalist Shop",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "药": {
+      "en": "Herbs",
+      "kind": "sign",
+      "source": "draft",
+      "note": "短形 H 或药葫芦图标"
+    },
+    "药园": {
+      "en": "Herb Garden",
+      "kind": "place",
+      "source": "draft",
+      "note": "由『药园·百草圃』拆出"
+    },
+    "药园·百草圃": {
+      "en": "Herb Garden · Hundred Herbs Plot",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "莲梦水府": {
+      "en": "Lotusdream Water Palace",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "莲花荡": {
+      "en": "Lotus Shallows",
+      "kind": "place",
+      "source": "draft",
+      "note": "由『云梦泽·莲花荡』拆出"
+    },
+    "藏经墨灵": {
+      "en": "Scripture Pavilion Ink Spirit",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "藏经秘阁": {
+      "en": "Secret Scripture Chamber",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "藏经阁": {
+      "en": "Scripture Pavilion",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "藏经阁试炼": {
+      "en": "Scripture Pavilion Trial",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "藏雷石窟": {
+      "en": "Thunderhoard Grotto",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "虚无之影": {
+      "en": "Shadow of Nothingness",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "虚无裂隙": {
+      "en": "Rift of Nothingness",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "蚀影穿暗术": {
+      "en": "Shadow-Eroding Darkstep",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "蚀文甲虫": {
+      "en": "Erosion Script Beetle",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "蚀碑怨魂": {
+      "en": "Eroded Stele Vengeful Spirit",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "蚀碑荒原": {
+      "en": "Eroded Stele Wastes",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "蜕骨狼坑": {
+      "en": "Bone-Shedding Wolf Pit",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "行记": {
+      "en": "Journal",
+      "kind": "ui",
+      "source": "draft",
+      "note": "页签 Adventure log；单条记录 log entry"
+    },
+    "裂纹风灵石": {
+      "en": "Cracked Wind Spirit Stone",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "裂谷幼螭": {
+      "en": "Rift Whelp",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "裂谷胎宫": {
+      "en": "Rift Womb-Palace",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "裂隙边缘": {
+      "en": "Rift's Edge",
+      "kind": "place",
+      "source": "draft",
+      "note": "由『乱魔盆地·裂隙边缘』拆出"
+    },
+    "裂隙魔修": {
+      "en": "Rift Demonic Cultivator",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "解毒草": {
+      "en": "Antidote Herb",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "许愿池": {
+      "en": "Wishing Pool",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "试炼石傀": {
+      "en": "Trial Stone Golem",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "贡献": {
+      "en": "Contribution",
+      "kind": "ui",
+      "source": "tm",
+      "note": "宗门贡献 Sect Contribution；累计贡献 Total Contribution"
+    },
+    "账房抄写": {
+      "en": "Bookkeeper",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "赌场荷官": {
+      "en": "Casino Dealer",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "赤焰掌": {
+      "en": "Crimson Flame Palm",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "赤睛山魈": {
+      "en": "Redeye Mandrill",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "身法桩": {
+      "en": "Footwork Post",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "轻影小盾": {
+      "en": "Lightshadow Buckler",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "轻身步": {
+      "en": "Lightbody Step",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "辨卷要略": {
+      "en": "Essentials of Scroll Appraisal",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "辨藤图录": {
+      "en": "Illustrated Guide to Vines",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "退湿丹": {
+      "en": "Dampness-Expelling Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "逆水古图": {
+      "en": "Ancient Upstream Map",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "逐雷阴魂": {
+      "en": "Thunder-Chasing Wraith",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "通明": {
+      "en": "Clear Illumination",
+      "kind": "root_purity",
+      "source": "draft",
+      "note": "纯度 4/4"
+    },
+    "遗名册": {
+      "en": "Roster of Lost Names",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "避毒丹": {
+      "en": "Poison-Avoidance Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "避雾符": {
+      "en": "Mist-Warding Talisman",
+      "kind": "item",
+      "source": "draft",
+      "note": "12-15 新内容，tm 未收录"
+    },
+    "酒": {
+      "en": "Wine",
+      "kind": "sign",
+      "source": "draft",
+      "note": "3D 竖幌 88×112/62px；英文用短形 W 或酒杯图标"
+    },
+    "酒馆大堂": {
+      "en": "Tavern Hall",
+      "kind": "building",
+      "source": "tm",
+      "note": "场景短标签 Hall；匾额控制在 4 词内",
+      "also": [
+        "venue"
+      ]
+    },
+    "酒馆币": {
+      "en": "Tavern Coin",
+      "kind": "currency",
+      "source": "tm",
+      "note": "平台币；与 Copper 区分",
+      "also": [
+        "ui"
+      ]
+    },
+    "酒馆服务生": {
+      "en": "Tavern Waiter",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "酒馆老板的雕像": {
+      "en": "Tavern Owner's Statue",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "酿灵石窟": {
+      "en": "Spirit-Brewing Stone Grotto",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "醒神散": {
+      "en": "Wakening Powder",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "采石场": {
+      "en": "Quarry",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "采药术": {
+      "en": "Herb Gathering Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "野狼沟": {
+      "en": "Wild Wolf Ravine",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "野狼祭坛": {
+      "en": "Wild Wolf Altar",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "野狼谷": {
+      "en": "Wild Wolf Vale",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "金": {
+      "en": "Metal",
+      "kind": "spirit_root",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "金丹": {
+      "en": "Golden Core",
+      "kind": "realm",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "金丹·中期": {
+      "en": "Golden Core · Middle",
+      "kind": "title",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "金丹·初期": {
+      "en": "Golden Core · Early",
+      "kind": "title",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "金丹·后期": {
+      "en": "Golden Core · Late",
+      "kind": "title",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "金光诛邪剑诀": {
+      "en": "Golden Radiance Evil-Slaying Sword Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "金芒指": {
+      "en": "Golden Ray Finger",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "钟腹玄堂": {
+      "en": "Mystic Hall in the Bell's Belly",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "铁匠铺": {
+      "en": "Blacksmith",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "铁甲穿山兽": {
+      "en": "Ironclad Burrower",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "铁矿山": {
+      "en": "Iron Mine",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "铁背野猪": {
+      "en": "Ironback Boar",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "铜钱": {
+      "en": "Copper",
+      "kind": "currency",
+      "source": "tm-override",
+      "note": "tm 为 Copper Coin；UI 计价单位统一 Copper，长文可 Copper Coin",
+      "also": [
+        "ui"
+      ]
+    },
+    "铺": {
+      "en": "Shop",
+      "kind": "sign",
+      "source": "draft",
+      "note": "短形 P 或柜台图标；与 Market 区分"
+    },
+    "锁蛟古井": {
+      "en": "Ancient Flooddragon Well",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "镇水渊台": {
+      "en": "Waterquell Abyss Terrace",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "镇魂咒": {
+      "en": "Soul-Calming Charm",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "镜中影": {
+      "en": "Shadow in the Mirror",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "镜心照形法": {
+      "en": "Mirror-Heart Form-Reflecting Art",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "镜湖残殿": {
+      "en": "Mirror Lake's Broken Hall",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "镜灵约": {
+      "en": "Mirror Spirit Covenant",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "镜莲水妖": {
+      "en": "Mirror Lotus Water Sprite",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "镜莲灵使": {
+      "en": "Mirror Lotus Envoy",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "闭息丹": {
+      "en": "Breath-Holding Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "阵法": {
+      "en": "Formation Art",
+      "kind": "technique_type",
+      "source": "tm",
+      "note": "具体阵 formation；阵法一道 Formation Art",
+      "also": [
+        "ui"
+      ]
+    },
+    "陨星遗窟": {
+      "en": "Fallenstar Relic Grotto",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "隐秘拍卖行": {
+      "en": "Secret Auction House",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "雷": {
+      "en": "Thunder",
+      "kind": "spirit_root_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "雷封崖": {
+      "en": "Thunderseal Cliff",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "雷源深处": {
+      "en": "Depths of the Thunder Source",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "雷纹妖鹰": {
+      "en": "Thunder-Marked Demon Eagle",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "雷纹守卫": {
+      "en": "Thunder-Marked Warden",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "雷部真传": {
+      "en": "Thunder Ministry True Lineage",
+      "kind": "lineage",
+      "source": "draft",
+      "note": "tm 缺失；雷部=Thunder Ministry，真传=True Lineage"
+    },
+    "雾泽毒蜂": {
+      "en": "Mistmarsh Poison Wasp",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "雾涧栈道": {
+      "en": "Mistravine Plank Road",
+      "kind": "place",
+      "source": "draft",
+      "note": "12-15 新内容；雾涧=Mistravine，与『雾涧燃瘴香』同源"
+    },
+    "雾涧燃瘴香": {
+      "en": "Mistravine Miasma-Burning Incense",
+      "kind": "item",
+      "source": "draft",
+      "note": "12-15 新内容；与地名『雾涧栈道』同源"
+    },
+    "雾田宁心香": {
+      "en": "Mistfield Calming Incense",
+      "kind": "item",
+      "source": "draft",
+      "note": "12-15 新内容；宁心=calming the heart"
+    },
+    "雾隐坡": {
+      "en": "Mistveil Slope",
+      "kind": "place",
+      "source": "draft",
+      "note": "12-15 新内容；与『雾隐界碑拓』同源"
+    },
+    "雾隐界碑拓": {
+      "en": "Rubbing of the Mistveil Boundary Stele",
+      "kind": "item",
+      "source": "draft",
+      "note": "12-15 新内容；界碑=boundary stele，拓=rubbing"
+    },
+    "青冥秘录": {
+      "en": "Azurevoid Secret Records",
+      "kind": "lineage",
+      "source": "draft",
+      "note": "tm 缺失；青冥=Azure Void，合写 Azurevoid 保持专名感"
+    },
+    "青山宗": {
+      "en": "Azurepeak Sect",
+      "kind": "faction",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "青山宗·山门试炼场": {
+      "en": "Azurepeak Sect · Gate Trial Grounds",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "青岚山脉": {
+      "en": "Azuremist Mountains",
+      "kind": "region",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "青岚山麓·雾隐坡": {
+      "en": "Azuremist Foothills · Mistveil Slope",
+      "kind": "dungeon",
+      "source": "draft",
+      "note": "12-15 新秘境；青岚山麓=Azuremist Foothills，tm 未收录"
+    },
+    "青岚州": {
+      "en": "Azuremist Prefecture",
+      "kind": "world",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "青牛镇": {
+      "en": "Greenbull Town",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "青牛镇·野狼沟": {
+      "en": "Greenbull Town · Wild Wolf Ravine",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "青锋剑": {
+      "en": "Azure Edge Sword",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "青风剑诀": {
+      "en": "Azurewind Sword Art",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "青鳞水蛟": {
+      "en": "Greenscale Water Serpent",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "静心堂": {
+      "en": "Quiet Hall",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "非界星图": {
+      "en": "Otherworld Star Chart",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "风": {
+      "en": "Wind",
+      "kind": "spirit_root_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "风伯开阖阵": {
+      "en": "Wind Lord's Gate Formation",
+      "kind": "technique",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "风狼行迹卷": {
+      "en": "Scroll of Windwolf Trails",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "驱兽符": {
+      "en": "Beast-Repelling Talisman",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "驱风符": {
+      "en": "Wind-Repelling Talisman",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "骨卜獒": {
+      "en": "Bone-Divining Mastiff",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "骨翼蝠": {
+      "en": "Bonewing Bat",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "魔祭司": {
+      "en": "Demonic Priest",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "魔祭坛顶": {
+      "en": "Summit of the Demonic Altar",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "魔祭玄心": {
+      "en": "Mystic Heart of the Demonic Rite",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "鲜花店": {
+      "en": "Flower Shop",
+      "kind": "building",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "鳞壁纹解": {
+      "en": "Scale-Wall Pattern Explanation",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "鹰愁涧": {
+      "en": "Eaglesorrow Gorge",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    },
+    "鹰视丹": {
+      "en": "Eagle Vision Pill",
+      "kind": "item",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "黑松山精": {
+      "en": "Blackpine Sprite",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "黑松林": {
+      "en": "Blackpine Wood",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "黑风寨": {
+      "en": "Blackwind Stockade",
+      "kind": "place",
+      "source": "draft",
+      "note": "由『黑风寨废址』拆出"
+    },
+    "黑风寨废址": {
+      "en": "Ruins of Blackwind Stockade",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "黑风寨残匪": {
+      "en": "Blackwind Stockade Remnant Bandit",
+      "kind": "monster",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "黑风岭": {
+      "en": "Blackwind Ridge",
+      "kind": "place",
+      "source": "draft",
+      "note": "tm 复合名『黑风岭地界』= Blackwind Ridge；单名补登"
+    },
+    "黑风岭·乱葬盆地": {
+      "en": "Blackwind Ridge · Massgrave Basin",
+      "kind": "dungeon",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "黑风岭·雾涧栈道": {
+      "en": "Blackwind Ridge · Mistravine Plank Road",
+      "kind": "dungeon",
+      "source": "draft",
+      "note": "12-15 新秘境；由『黑风岭』+『雾涧栈道』组合，tm 未收录"
+    },
+    "黑风岭地界": {
+      "en": "Blackwind Ridge",
+      "kind": "region",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "黑风秘库": {
+      "en": "Blackwind Vault",
+      "kind": "dungeon_hidden",
+      "source": "tm",
+      "note": "复用 tm 已定译名"
+    },
+    "鼎盛洞天": {
+      "en": "Cauldron Peak Grotto-Heaven",
+      "kind": "place",
+      "source": "tm",
+      "note": "复用 tm 已定译名",
+      "also": [
+        "dungeon"
+      ]
+    }
+  }
+}

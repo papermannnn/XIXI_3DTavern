@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender",
+  "scene_id": "town",
+  "assets": [
+    {
+      "triangles_by_stall": {
+        "books": 59480,
+        "flowers": 88702,
+        "fruit": 123728,
+        "tea": 83100,
+        "wine": 76136
+      },
+      "asset_key": "SM_silk_stalls_L0",
+      "file": "gltf/SM_silk_stalls_L0.glb",
+      "scene_id": "town",
+      "size_m": [
+        2.74,
+        2.776,
+        1.58
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_silk_brass",
+        "M_silk_canopy",
+        "M_silk_fibre",
+        "M_silk_glaze",
+        "M_silk_lamp",
+        "M_silk_walnut"
+      ],
+      "triangles": 249154,
+      "vertices": 183395,
+      "note": "frame + one of fruit/tea/wine/books/flowers; street +Z, counter (0,.93,.44), owner (0,0,-.58), lamp (.98,1.90,.61). Counts cover all six nodes."
+    },
+    {
+      "triangles_by_stall": {
+        "books": 6398,
+        "flowers": 6864,
+        "fruit": 11660,
+        "tea": 8768,
+        "wine": 7472
+      },
+      "asset_key": "SM_silk_stalls_L1",
+      "file": "gltf/SM_silk_stalls_L1.glb",
+      "scene_id": "town",
+      "size_m": [
+        2.74,
+        2.7571,
+        1.58
+      ],
+      "lod": 1,
+      "material_slots": [
+        "M_silk_brass",
+        "M_silk_canopy",
+        "M_silk_fibre",
+        "M_silk_glaze",
+        "M_silk_lamp",
+        "M_silk_walnut"
+      ],
+      "triangles": 27706,
+      "vertices": 24696,
+      "note": "frame + one of fruit/tea/wine/books/flowers; street +Z, counter (0,.93,.44), owner (0,0,-.58), lamp (.98,1.90,.61). Counts cover all six nodes."
+    }
+  ]
+}

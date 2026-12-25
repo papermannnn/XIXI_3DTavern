@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender/build_silk_spring.py",
+  "scene_id": "hot_spring",
+  "assets": [
+    {
+      "asset_key": "SM_silk_spring_L0",
+      "file": "gltf/SM_silk_spring_L0.glb",
+      "scene_id": "hot_spring",
+      "lod": 0,
+      "size_m": [
+        64.0,
+        14.48,
+        28.698
+      ],
+      "vertices": 17174,
+      "bytes": 1143844,
+      "placed_triangles": 49652,
+      "material_slots": [
+        "M_spring_bronze",
+        "M_spring_fern",
+        "M_spring_paper",
+        "M_spring_ridge",
+        "M_spring_schist"
+      ],
+      "triangles": 31698,
+      "parts": {
+        "spring_cliff": 17696,
+        "spring_entry_rock": 770,
+        "spring_lantern": 2864,
+        "spring_peaks": 10368
+      },
+      "bounds": {
+        "spring_cliff": [
+          -14.43,
+          -0.5,
+          -9.881,
+          14.109,
+          10.48,
+          11.9
+        ],
+        "spring_entry_rock": [
+          -0.543,
+          -0.045,
+          -0.453,
+          0.549,
+          2.348,
+          0.608
+        ],
+        "spring_lantern": [
+          -0.508,
+          0.0,
+          -0.508,
+          0.508,
+          2.13,
+          0.508
+        ],
+        "spring_peaks": [
+          -32.0,
+          -4.0,
+          -16.798,
+          32.0,
+          8.91,
+          -7.204
+        ]
+      }
+    },
+    {
+      "asset_key": "SM_silk_spring_L1",
+      "file": "gltf/SM_silk_spring_L1.glb",
+      "scene_id": "hot_spring",
+      "lod": 1,
+      "size_m": [
+        64.0,
+        14.473,
+        28.639
+      ],
+      "vertices": 6705,
+      "bytes": 427096,
+      "placed_triangles": 19062,
+      "material_slots": [
+        "M_spring_bronze",
+        "M_spring_fern",
+        "M_spring_paper",
+        "M_spring_ridge",
+        "M_spring_schist"
+      ],
+      "triangles": 11865,
+      "parts": {
+        "spring_cliff": 6316,
+        "spring_entry_rock": 381,
+        "spring_lantern": 1136,
+        "spring_peaks": 4032
+      },
+      "bounds": {
+        "spring_cliff": [
+          -14.43,
+          -0.5,
+          -9.87,
+          14.108,
+          10.473,
+          11.9
+        ],
+        "spring_entry_rock": [
+          -0.543,
+          -0.045,
+          -0.453,
+          0.549,
+          2.33,
+          0.608
+        ],
+        "spring_lantern": [
+          -0.508,
+          0.0,
+          -0.508,
+          0.508,
+          2.13,
+          0.508
+        ],
+        "spring_peaks": [
+          -32.0,
+          -4.0,
+          -16.739,
+          32.0,
+          8.584,
+          -7.228
+        ]
+      }
+    }
+  ]
+}

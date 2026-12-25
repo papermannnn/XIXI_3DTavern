@@ -1,0 +1,99 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender",
+  "scene_id": "tavern_hall",
+  "assets": [
+    {
+      "asset_key": "SM_adventurer_male_seated_L0",
+      "file": "gltf/SM_adventurer_male_seated_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.5107,
+        1.16,
+        0.727
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_robe",
+        "M_trim",
+        "M_skin",
+        "M_hair",
+        "M_boot",
+        "M_eye",
+        "M_ornament"
+      ],
+      "triangles": 1680,
+      "vertices": 1030,
+      "note": "男性坐姿 头顶1.16 椅面0.46 原点在坐面 双手搭膝"
+    },
+    {
+      "asset_key": "SM_adventurer_female_seated_L0",
+      "file": "gltf/SM_adventurer_female_seated_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.4906,
+        1.16,
+        0.702
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_robe",
+        "M_trim",
+        "M_skin",
+        "M_hair",
+        "M_boot",
+        "M_eye",
+        "M_ornament"
+      ],
+      "triangles": 1732,
+      "vertices": 1060,
+      "note": "女性坐姿 高发髻 四绺披发 步摇 双手搭膝"
+    },
+    {
+      "asset_key": "SM_adventurer_male_stand_L0",
+      "file": "gltf/SM_adventurer_male_stand_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.7324,
+        1.7,
+        0.62
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_robe",
+        "M_trim",
+        "M_skin",
+        "M_hair",
+        "M_boot",
+        "M_eye",
+        "M_ornament"
+      ],
+      "triangles": 1680,
+      "vertices": 1012,
+      "note": "男性站姿 高1.7000 束发冠+两条垂发 丁字步"
+    },
+    {
+      "asset_key": "SM_adventurer_female_stand_L0",
+      "file": "gltf/SM_adventurer_female_stand_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.6862,
+        1.62,
+        0.596
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_robe",
+        "M_trim",
+        "M_skin",
+        "M_hair",
+        "M_boot",
+        "M_eye",
+        "M_ornament"
+      ],
+      "triangles": 1732,
+      "vertices": 1042,
+      "note": "女性站姿 高1.6200 高发髻 四绺披发 步摇"
+    }
+  ]
+}

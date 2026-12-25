@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender/build_jade_bridge.py",
+  "scene_id": "town",
+  "assets": [
+    {
+      "asset_key": "SM_jade_bridge_L0",
+      "file": "gltf/SM_jade_bridge_L0.glb",
+      "scene_id": "town",
+      "size_m": [
+        13.6,
+        5.046,
+        7.4776
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_bridge_limestone",
+        "M_bridge_bronze",
+        "M_bridge_lanternPaper",
+        "M_bridge_thread",
+        "M_bridge_jade",
+        "M_bridge_cinnabar"
+      ],
+      "triangles": 105496,
+      "vertices": 143652,
+      "note": "13.6m clear span +X, 6.4m width; landings at y=0. Set pivot (0,.05,16)."
+    },
+    {
+      "asset_key": "SM_jade_bridge_L1",
+      "file": "gltf/SM_jade_bridge_L1.glb",
+      "scene_id": "town",
+      "size_m": [
+        13.6,
+        5.046,
+        7.4484
+      ],
+      "lod": 1,
+      "material_slots": [
+        "M_bridge_limestone",
+        "M_bridge_bronze",
+        "M_bridge_lanternPaper",
+        "M_bridge_thread",
+        "M_bridge_jade",
+        "M_bridge_cinnabar"
+      ],
+      "triangles": 23888,
+      "vertices": 30886,
+      "note": "13.6m clear span +X, 6.4m width; landings at y=0. Set pivot (0,.05,16)."
+    }
+  ]
+}

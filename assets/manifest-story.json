@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender",
+  "scene_id": "tavern_hall",
+  "assets": [
+    {
+      "asset_key": "SM_story_candlestick_L0",
+      "file": "gltf/SM_story_candlestick_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.16,
+        0.208,
+        0.16
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_bronze",
+        "M_gold",
+        "M_wax",
+        "M_ink"
+      ],
+      "triangles": 476,
+      "vertices": 254,
+      "note": "铜烛台、蜡泪与烛芯"
+    },
+    {
+      "asset_key": "SM_story_bell_clapper_L0",
+      "file": "gltf/SM_story_bell_clapper_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.371,
+        0.096,
+        0.106
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_warm_brass",
+        "M_gold"
+      ],
+      "triangles": 316,
+      "vertices": 164,
+      "note": "横卧钟舌，左环右铜坠"
+    },
+    {
+      "asset_key": "SM_story_pine_cone_L0",
+      "file": "gltf/SM_story_pine_cone_L0.glb",
+      "scene_id": "tavern_hall",
+      "size_m": [
+        0.1458,
+        0.23,
+        0.1458
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_pine_black",
+        "M_pine_scale",
+        "M_frost"
+      ],
+      "triangles": 460,
+      "vertices": 328,
+      "note": "黑松果、交错鳞片与霜尖"
+    }
+  ]
+}

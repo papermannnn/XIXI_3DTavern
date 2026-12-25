@@ -1,0 +1,23 @@
+{
+  "meta": {
+    "note": "CJK 白名单。只登记「确定不面向玩家」的路径/文案；UGC 不在此列（UGC 在运行态/API 扫描里白名单，源码里不应出现）。",
+    "updated_at": "2026-12-18",
+    "owner": "英文实例 P1"
+  },
+  "paths": [
+    "src/data/backendZh.ts"
+  ],
+  "texts": [],
+  "patterns": [],
+  "examples": {
+    "paths": [
+      "src/data/backendZh.ts（旧后端中文枚举键的过渡映射，永不渲染；后端改 code 后删除）"
+    ],
+    "texts": [
+      "管理端固定文案"
+    ],
+    "patterns": [
+      "^\\\\[.*\\\\]$（内部日志前缀，已由脚本自动归类）"
+    ]
+  }
+}

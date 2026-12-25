@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "generated_by": "tools/blender",
+  "scene_id": "town",
+  "assets": [
+    {
+      "asset_key": "SM_facade_locked_L0",
+      "file": "gltf/SM_facade_locked_L0.glb",
+      "scene_id": "town",
+      "size_m": [
+        6.0,
+        1.35,
+        5.0
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone",
+        "M_wood",
+        "M_dark",
+        "M_gold",
+        "M_straw"
+      ],
+      "triangles": 504,
+      "vertices": 288,
+      "note": "未建 石基0.3+四角木桩+木牌 6.0×5.0 高1.35"
+    },
+    {
+      "asset_key": "SM_facade_building_L0",
+      "file": "gltf/SM_facade_building_L0.glb",
+      "scene_id": "town",
+      "size_m": [
+        6.0,
+        4.2,
+        5.0
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone",
+        "M_terracotta",
+        "M_straw",
+        "M_wood"
+      ],
+      "triangles": 528,
+      "vertices": 320,
+      "note": "建造中 脚手架+夯土墙2.2+斜撑 6.0×5.0 高4.20"
+    },
+    {
+      "asset_key": "SM_facade_built_L0",
+      "file": "gltf/SM_facade_built_L0.glb",
+      "scene_id": "town",
+      "size_m": [
+        6.0,
+        4.6,
+        5.0
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone",
+        "M_plaster",
+        "M_dark",
+        "M_wood",
+        "M_bronze",
+        "M_paper",
+        "M_iron",
+        "M_cloth"
+      ],
+      "triangles": 1360,
+      "vertices": 822,
+      "note": "已建成 石基+木骨墙+坡屋顶+双扇门+两窗+灯笼 6.0×5.0 高4.60"
+    },
+    {
+      "asset_key": "SM_facade_upgrading_L0",
+      "file": "gltf/SM_facade_upgrading_L0.glb",
+      "scene_id": "town",
+      "size_m": [
+        6.0,
+        4.8,
+        5.0
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone",
+        "M_plaster",
+        "M_dark",
+        "M_wood",
+        "M_bronze",
+        "M_paper",
+        "M_iron",
+        "M_cloth",
+        "M_straw",
+        "M_cloth_deep"
+      ],
+      "triangles": 1796,
+      "vertices": 1112,
+      "note": "升级中 围挡布+脚手架+屋顶苫布 6.0×5.0 高4.80"
+    },
+    {
+      "asset_key": "SM_plot_stake_L0",
+      "file": "gltf/SM_plot_stake_L0.glb",
+      "scene_id": "town",
+      "size_m": [
+        0.5,
+        1.2,
+        0.5
+      ],
+      "lod": 0,
+      "material_slots": [
+        "M_stone_dark",
+        "M_stone",
+        "M_wood",
+        "M_dark",
+        "M_gold",
+        "M_straw"
+      ],
+      "triangles": 500,
+      "vertices": 284,
+      "note": "地块标桩 木桩+斜挂木牌 0.5×0.5 高1.2"
+    }
+  ]
+}

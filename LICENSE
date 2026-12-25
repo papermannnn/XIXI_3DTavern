@@ -1,6 +1,43 @@
 Copyright (c) 2026 PaperMann (the "Work" licensed below)
 
-The text of the MIT + No Capture License (MITNC-1.1) below is reproduced
+================================================================================
+署名要求 · ATTRIBUTION REQUIREMENT（作者附加条款 / Author Addendum）
+================================================================================
+
+本作品的版权归 PaperMann 所有。除下方 MITNC-1.1 正文第 1 条要求保留的
+版权与许可声明外，作者在此明确附加以下署名条件，作为本许可的组成部分：
+
+1. 任何复制、修改、合并、发布、分发、再许可或销售本作品（或其任何实质
+   部分、衍生作品）时，均须以醒目且诚实的方式保留作者署名
+   "Copyright (c) 2026 PaperMann" 及指向本项目的归属信息。
+2. 不得删除、隐藏、篡改上述署名，也不得通过改名、去署名或暗示作者为
+   该衍生作品背书的方式掩盖作品来源。
+3. 本署名要求须随作品延续至所有再分发副本与衍生作品，不得另行放宽。
+4. 违反本署名要求将同时构成对下方 MITNC-1.1 第 1 条与第 2 条的违反，
+   依该协议相应终止授权；合规的下游接收方权利不受影响。
+
+English:
+The copyright of this Work is owned by PaperMann. In addition to the
+copyright and license notices required by Section 1 of MITNC-1.1 below,
+the author adds the following attribution terms as part of this license:
+
+1. Any copy, modification, merge, publication, distribution, sublicense, or
+   sale of the Work (or any substantial portion or derivative work) must
+   prominently and honestly retain the author attribution
+   "Copyright (c) 2026 PaperMann" and the attribution information pointing
+   to this project.
+2. The attribution must not be removed, hidden, or altered, nor may the
+   origin of the Work be concealed by renaming, de-attribution, or implying
+   that the author endorses a derivative work.
+3. This attribution requirement flows down to all redistributed copies and
+   derivative works and may not be relaxed.
+4. A breach of this attribution requirement also constitutes a breach of
+   Sections 1 and 2 of MITNC-1.1 below, terminating the grant accordingly,
+   without affecting the rights of compliant downstream recipients.
+
+================================================================================
+
+The remainder of this file reproduces the MIT + No Capture License (MITNC-1.1)
 verbatim from https://github.com/the-shop/mitnc (tag v1.1), where
 "Copyright (c) 2026 The Shop" refers to the license text itself.
 SPDX-License-Identifier: LicenseRef-MITNC-1.1

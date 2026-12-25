@@ -1,9 +1,11 @@
 Xianxia Tavern 3D / H5 — Third-Party Notices & Attribution
 ===========================================================
 
-This project is licensed under MITNC-1.1 (see LICENSE). The following
-third-party components are NOT re-licensed by MITNC-1.1; each remains under
-its own original license, which must be respected independently.
+This project is licensed under MITNC-1.1 with an author attribution addendum
+(see LICENSE: "Copyright (c) 2026 PaperMann" must be retained prominently in
+all copies and derivatives and must not be removed, hidden, or altered).
+The following third-party components are NOT re-licensed by MITNC-1.1; each
+remains under its own original license, which must be respected independently.
 
 Runtime dependencies
 --------------------

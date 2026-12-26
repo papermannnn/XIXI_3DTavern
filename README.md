@@ -95,6 +95,30 @@ node tools/mock-server/server.mjs --port 5411
 
 ---
 
+## GitHub Pages 部署
+
+- **站点地址**：<https://papermannnn.github.io/XIXI_3DTavern/>（本仓库 `main` 分支部署，子路径 `/XIXI_3DTavern/`）。
+- **子路径配置**：`vite.config.ts` 默认 `base: process.env.VITE_BASE ?? '/XIXI_3DTavern/'`，`publicDir: 'assets'` 下的 `manifest*.json` 与 `gltf/` 会复制进 `dist/`，前端统一按 `import.meta.env.BASE_URL` 拼接请求，不会打到域名根。本地开发/预览若需根路径，可设 `VITE_BASE=/`（默认 `base` 下 `npm run dev` 地址为 `http://127.0.0.1:5310/XIXI_3DTavern/`，`npm run preview` 为 `http://127.0.0.1:4173/XIXI_3DTavern/`）。
+- **自动发布**：`.github/workflows/deploy-pages.yml` 在推送到 `main` 或手动 `workflow_dispatch` 时执行 `npm ci` → `npm run build` → `upload-pages-artifact`（`dist`）→ `deploy-pages`。
+  - **首次需在 GitHub 设置**：进入本仓库 **Settings → Pages → Build and deployment → Source**，选择 **GitHub Actions**（不要选 Deploy from a branch：仓库根目录 `index.html` 引用 `/src/main.ts`，是 Vite 开发入口，不能直接作为 Pages 站点发布）。
+
+### 离线演示模式限制
+
+- GitHub Pages 只提供 `dist/` 静态文件，**不包含任何后端服务、`/api` 鉴权网关或契约模拟器**。
+- 接口基址保持 `/api/xianxia`（账号接口 `/api`）同源相对路径不变，生产环境需同域鉴权网关；前端不内置任何后端地址或令牌。
+- 无后端时：点击「推门而入」以游客进入本地剧情/离线快照，页面自动降级为「离线演示数据」（`mode = 'offline'`），3D 场景、第一/第二夜本地剧情与本地存档可用，**所有写操作禁用**（不会提交到服务器）。登录、注册与实时联机数据在 Pages 上不可用。
+
+### 本地契约模拟器端口说明
+
+- 契约模拟器默认端口为 **5311**：直接运行 `node tools/mock-server/server.mjs` 只监听本机 `127.0.0.1:5311`，与 dev server 默认代理目标一致。
+- 若按上文快速开始示例运行 `node tools/mock-server/server.mjs --port 5411` 使用 **5411** 端口，需另开终端设置环境变量后再启动 dev server：
+  ```bash
+  XIANXIA_API=http://127.0.0.1:5411 npm run dev
+  ```
+- 模拟器仅绑定 `127.0.0.1` 供本机调试，**请勿暴露到公网**，GitHub Pages 也不会发布它。
+
+---
+
 ## 目录结构
 
 ```

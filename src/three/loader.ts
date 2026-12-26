@@ -37,15 +37,21 @@ const loadLog: { key: string; ms: number; triangles: number }[] = []
 //   manifest-beasts.json  灵兽批次（build_beasts.py）
 //   manifest-refine.json  五景精修批次（build_refine.py）
 //   manifest-story.json   第一夜故事信物（build_story.py）
+/** 把 publicDir 内的相对路径（如 gltf/x.glb）拼到 BASE_URL 下，去掉首尾多余斜杠。 */
+export function assetUrl(path: string): string {
+  const base = import.meta.env.BASE_URL.replace(/\/+$/, '')
+  return `${base}/${path.replace(/^\/+/, '')}`
+}
+
 const MANIFESTS = [
-  '/manifest.json',
-  '/manifest-venue.json',
-  '/manifest-actors.json',
-  '/manifest-facade.json',
-  '/manifest-beasts.json',
-  '/manifest-refine.json',
-  '/manifest-story.json',
-]
+  'manifest.json',
+  'manifest-venue.json',
+  'manifest-actors.json',
+  'manifest-facade.json',
+  'manifest-beasts.json',
+  'manifest-refine.json',
+  'manifest-story.json',
+].map(assetUrl)
 
 export async function loadManifest(): Promise<Map<string, AssetEntry>> {
   if (!manifestPromise) {
@@ -78,7 +84,7 @@ async function loadSource(key: string): Promise<THREE.Object3D> {
   const entry = manifest.get(key)
   if (!entry) throw new Error(`Asset not found in manifest: ${key}`)
   const started = performance.now()
-  const gltf = await new GLTFLoader().loadAsync('/' + entry.file)
+  const gltf = await new GLTFLoader().loadAsync(assetUrl(entry.file))
   const root = gltf.scene
   root.name = key
   root.traverse((obj) => {

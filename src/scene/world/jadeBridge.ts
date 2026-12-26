@@ -1,6 +1,6 @@
 import * as THREE from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
-import type { ManifestFile } from '../../three/loader'
+import { assetUrl, type ManifestFile } from '../../three/loader'
 import { silkFinish } from './silkStalls'
 
 /** Both levels and all embedded maps belong exclusively to one visit to town. */
@@ -32,7 +32,7 @@ export function disposeJadeBridge(root: THREE.Group | null) {
 export async function loadJadeBridge(low: boolean): Promise<THREE.Group | null> {
   if (!silkFinish) return null
   try {
-    const res = await fetch('/manifest-jade-bridge.json')
+    const res = await fetch(assetUrl('manifest-jade-bridge.json'))
     if (!res.ok) throw new Error('bridge manifest: ' + res.status)
     const manifest: ManifestFile = await res.json()
     const loader = new GLTFLoader()
@@ -40,7 +40,7 @@ export async function loadJadeBridge(low: boolean): Promise<THREE.Group | null> 
       const entry = manifest.assets.find(a => a.lod === lod && a.asset_key === 'SM_jade_bridge_L' + lod)
       if (!entry) return null
       try {
-        const { scene } = await loader.loadAsync('/' + entry.file)
+        const { scene } = await loader.loadAsync(assetUrl(entry.file))
         if (!scene.getObjectByName('JadeBridge')) {
           disposeJadeBridge(scene)
           return null

@@ -6,7 +6,7 @@ import { CHROME } from './art-r2-visual.mjs'
 
 const base = new URL(process.argv[2] ?? 'http://127.0.0.1:5652/')
 if (base.protocol !== 'http:' || !['localhost', '127.0.0.1', '[::1]'].includes(base.hostname) ||
-    base.username || base.password || base.pathname !== '/' || base.search || base.hash) throw Error('只接受本机开发服务根地址')
+    base.username || base.password || !base.pathname.endsWith('/') || base.search || base.hash) throw Error('只接受本机开发/预览服务地址（路径以 / 结尾）')
 const out = process.argv[3] ?? 'shots/silk-spring-' + Date.now()
 const selected = process.argv[4] ?? 'matrix'
 if (!['matrix', 'none', 'L0', 'L1', 'both', 'manifest', 'legacy'].includes(selected)) throw Error('未知的灵泉场景测试项')
@@ -15,7 +15,7 @@ const originals = JSON.parse(readFileSync(new URL('../../assets/manifest-refine.
 const oldKeys = ['SM_spring_cliff_shell_L0', 'SM_spring_far_peaks_L0', 'SM_spring_stone_lantern_L0', 'SM_spring_entry_rock_L0']
 const oldCounts = [1, 1, 7, 2]
 const oldFaces = oldKeys.reduce((sum, key, i) => sum + originals.find(a => a.asset_key === key).triangles * oldCounts[i], 0)
-const names = ['/manifest-silk-spring.json', '/gltf/SM_silk_spring_L0.glb', '/gltf/SM_silk_spring_L1.glb']
+const names = ['manifest-silk-spring.json', 'gltf/SM_silk_spring_L0.glb', 'gltf/SM_silk_spring_L1.glb']
 const allCases = [['desktop', 'none'], ['mobile', 'none', true], ['l0-missing', 'L0'], ['both-missing', 'both'],
   ['manifest-missing', 'manifest'], ['mobile-missing', 'L1', true], ['legacy', 'legacy']]
 const cases = selected === 'matrix' ? allCases : [['single', selected, process.argv.includes('--mobile')]]
@@ -102,7 +102,8 @@ async function exercise(browser, [label, fault, mobile = false]) {
     })
     page.on('response', r => {
       const file = new URL(r.url()).pathname
-      if (names.includes(file)) item.requests.push({ file, status: r.status() })
+      const matched = names.find(n => file.endsWith('/' + n))
+      if (matched) item.requests.push({ file: matched, status: r.status() })
     })
     await page.setRequestInterception(true)
     page.on('request', async req => {
@@ -110,7 +111,7 @@ async function exercise(browser, [label, fault, mobile = false]) {
         const url = new URL(req.url())
         if (['data:', 'blob:'].includes(url.protocol)) return await req.continue()
         if (url.origin !== base.origin || url.pathname.startsWith('/api') || !['GET', 'HEAD'].includes(req.method())) return await req.abort('blockedbyclient')
-        if (fail(names.indexOf(url.pathname))) {
+        if (fail(names.findIndex(n => url.pathname.endsWith('/' + n)))) {
           item.injected.push(req.url())
           return await req.respond({ status: 404, contentType: 'text/plain', body: 'intentional test' })
         }

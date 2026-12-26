@@ -1,6 +1,6 @@
 import * as THREE from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
-import type { ManifestFile } from '../../three/loader'
+import { assetUrl, type ManifestFile } from '../../three/loader'
 
 // Only the market owns these assets. Never change the main loader's cached GLBs.
 export const silkFinish = typeof location === 'undefined' || new URLSearchParams(location.search).get('finish') !== 'legacy'
@@ -34,7 +34,7 @@ function release(roots: THREE.Object3D[], variants: THREE.Material[]) {
 export async function loadSilkStalls(low: boolean) {
   if (!silkFinish) return null
   try {
-    const res = await fetch('/manifest-silk.json')
+    const res = await fetch(assetUrl('manifest-silk.json'))
     if (!res.ok) throw new Error('manifest-silk: ' + res.status)
     const manifest: ManifestFile = await res.json()
     const loader = new GLTFLoader()
@@ -43,7 +43,7 @@ export async function loadSilkStalls(low: boolean) {
       const entry = manifest.assets.find(a => a.asset_key === key && a.lod === lod)
       if (!entry) return null
       try {
-        const { scene } = await loader.loadAsync('/' + entry.file)
+        const { scene } = await loader.loadAsync(assetUrl(entry.file))
         if (['frame', ...goods].some(name => !scene.getObjectByName(name))) {
           release([scene], [])
           throw new Error('missing component in ' + key)

@@ -10,8 +10,8 @@ if (process.platform === 'win32' && process.env.npm_lifecycle_event === 'build')
   process.env.TMP = process.env.TEMP = scratch
 }
 
-// assets/ 作为静态根：manifest.json -> /manifest.json，gltf/x.glb -> /gltf/x.glb
-// （与 assets/manifest.json 里 file 字段的写法一致，前端不手写资源路径）
+// assets/ 作为 publicDir 静态根：manifest.json、gltf/x.glb 由前端基于 import.meta.env.BASE_URL 拼接
+// （与 assets/manifest.json 里 file 字段的写法一致，前端不手写带域名根的绝对资源路径）
 //
 // /api 代理到修仙 runtime。**Bearer 令牌只在代理层注入**：
 //   - 客户端代码里没有任何 token（红线：不在浏览器持有凭证）
@@ -25,6 +25,7 @@ const simulator = process.env.VITE_SOCIAL_SIMULATOR === '1' && !API_TOKEN
   && /^http:\/\/127\.0\.0\.1:\d+$/.test(API_TARGET) && AUTH_TARGET === API_TARGET
 
 export default defineConfig({
+  base: process.env.VITE_BASE ?? '/XIXI_3DTavern/',
   plugins: [vue()],
   define: { 'import.meta.env.VITE_SOCIAL_SIMULATOR': JSON.stringify(simulator ? '1' : '0') },
   publicDir: 'assets',

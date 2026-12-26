@@ -1,6 +1,6 @@
 import * as THREE from 'three'
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js'
-import type { ManifestFile } from '../../three/loader'
+import { assetUrl, type ManifestFile } from '../../three/loader'
 import { venueFinishEnabled } from './finish'
 
 const PARTS = ['spring_cliff', 'spring_peaks', 'spring_lantern', 'spring_entry_rock'] as const
@@ -117,7 +117,7 @@ export type SpringSilk = ReturnType<typeof prepare>
 export async function loadSilkSpring(low: boolean): Promise<SpringSilk | null> {
   if (!venueFinishEnabled()) return null
   try {
-    const res = await fetch('/manifest-silk-spring.json')
+    const res = await fetch(assetUrl('manifest-silk-spring.json'))
     if (!res.ok) return null
     const manifest: ManifestFile = await res.json()
     const loader = new GLTFLoader()
@@ -127,7 +127,7 @@ export async function loadSilkSpring(low: boolean): Promise<SpringSilk | null> {
       if (!entry || entry.file !== `gltf/${key}.glb`) continue
       let scene: THREE.Group | undefined
       try {
-        scene = (await loader.loadAsync('/' + entry.file)).scene
+        scene = (await loader.loadAsync(assetUrl(entry.file))).scene
         return prepare(scene, lod)
       } catch (err) {
         if (scene) release(scene)
